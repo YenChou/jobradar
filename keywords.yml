@@ -1195,6 +1195,50 @@ bonus_tags:
       - "chinese new year"
       - "cle anglaise"        # clé anglaise＝扳手
 
+  # 需法文：新加坡的職缺明確要求法文（Yen 在亞洲的特殊優勢）。
+  # 只套用在新加坡的職缺（countries）：法國的職缺本來就要法文，標了也沒意義。
+  # 跟「需中文」一樣會影響收不收：命中就收，即使不屬於任何職類。所以規則要嚴，
+  # 不收單獨的 french（French cuisine、French brand 不是語言要求）。
+  french:
+    label: "需法文"
+    countries: ["SG"]
+    keep_keywords:
+      - "french speaking"
+      - "french-speaking"
+      - "french speaker"
+      - "french speakers"
+      - "speak french"
+      - "speaks french"
+      - "fluent in french"
+      - "fluent french"
+      - "french fluent"
+      - "fluency in french"
+      - "proficient in french"
+      - "proficiency in french"
+      - "native french"
+      - "french native"
+      - "french language"
+      - "spoken french"
+      - "written french"
+      - "business french"
+      - "bilingual french"
+      - "bilingual in french"
+      - "french and english"
+      - "english and french"
+      - "french/english"
+      - "english/french"
+      - "french & english"
+      - "english & french"
+      - "francophone"
+      - "french-language"
+    keep_patterns:
+      # 「Languages: English, French」
+      - '\blang(uage)?s?( [a-z]+)? ?:[^.\n]{0,60}\bfrench\b'
+      # 「French is a plus／required／an advantage」
+      - '\bfrench (is|would be) (a plus|an advantage|advantageous|required|mandatory|essential|preferred)\b'
+      # 「Mandarin and French」「French and Mandarin」
+      - '\b(mandarin|chinese) (and|&|/) french\b|\bfrench (and|&|/) (mandarin|chinese)\b'
+
   # Assistant：職稱屬於 Assistant 職類（入門助理職）就掛。規則就是職類那一套（見上面的 assistant），
   # 這裡只是讓它也能在「標籤」篩選：標籤是「且」，可以跟職類疊著用（Produit ＋ Assistant）。
   assistant_role:
@@ -1433,6 +1477,38 @@ career_pages:
 remote_boost: 6
 west_boost: 10
 other_city_boost: 2
+
+# ── 新加坡（Indeed Singapore、MyCareersFuture）──────────────
+# 職稱跟法國一樣（新加坡用英文），再加上法文能力——在亞洲，會法文是少見的優勢。
+# 職類規則與法國共用；新加坡的職缺地區一律是「新加坡」，「需法文」標籤只套在這裡。
+singapore:
+  search_terms:
+    # 法文能力（排最前面：時間預算不夠時先跳過的是後面的詞）
+    - "French speaking"
+    - "French speaker"
+    - "fluent French"
+    - "French Mandarin"
+    - "bilingual French English"
+    - "French marketing"
+    - "French account manager"
+    - "French customer success"
+    # 主力 A：International Business／Asia
+    - "international business development"
+    - "business development executive"
+    - "import export"
+    - "international account manager"
+    - "key account manager"
+    - "international sales coordinator"
+    - "purchasing executive"
+    - "client relationship manager"
+    # 次要 B：Digital Marketing／Marketing Operations
+    - "marketing operations"
+    - "CRM coordinator"
+    - "digital marketing executive"
+    - "marketing analyst"
+    - "marketing coordinator"
+    - "marketing executive"
+    - "customer success"
 
 # ── 爬蟲搜尋詞（各來源用這些詞去查） ──────────────
 search_terms:

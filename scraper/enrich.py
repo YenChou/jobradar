@@ -41,7 +41,8 @@ def classify(job: dict, cfg: dict) -> dict | None:
     # 附加標籤（影音內容、需中文、國際）先算：「是否明確要求中文」會影響下面兩步
     # ——中文地區國旗放不放行，以及職類全沒中時收不收。比對職稱＋描述，語言要求
     # 常寫在職稱裡（例如 "Marketing Strategy Manager - Mandarin speaker"）。
-    bonus_tags, keep = _bonus_tags(text_n, cfg, desc_n)
+    country = clean_str(job.get("country")) or "FR"
+    bonus_tags, keep = _bonus_tags(text_n, cfg, desc_n, country)
 
     # 1) 硬性排除：Stage/Alternance 與針對其他國家市場的職缺
     if excluded_title(clean_str(job.get("title")), cfg, requires_chinese=keep):
@@ -83,7 +84,7 @@ def classify(job: dict, cfg: dict) -> dict | None:
     work_mode = clean_str(job.get("work_mode")) or _detect_work_mode(text_n) or "onsite"
 
     # 7) 地區加權
-    city, region = detect_region(loc_n, cfg)
+    city, region = ("Singapore", "singapore") if country == "SG" else detect_region(loc_n, cfg)
     if region == "west":
         score += cfg.get("west_boost", 10)
     elif work_mode == "remote":
@@ -101,7 +102,8 @@ def classify(job: dict, cfg: dict) -> dict | None:
         "company": clean_str(job.get("company")),
         "location": clean_str(job.get("location")),
         "city": city,
-        "region": region,  # west / paris / other / unknown
+        "region": region,  # west / paris / other / unknown / singapore
+        "country": country,
         "work_mode": work_mode,  # remote / hybrid / onsite
         "contract": contract,
         "categories": categories,
@@ -165,7 +167,7 @@ def is_english(text_n: str, tag: dict, min_words: int | None = None) -> bool:
     return en >= max(need, 1) and en / (en + fr) >= tag.get("min_ratio", 0.6)
 
 
-def _bonus_tags(text_n: str, cfg: dict, desc_n: str = "") -> tuple[list[str], bool]:
+def _bonus_tags(text_n: str, cfg: dict, desc_n: str = "", country: str = "FR") -> tuple[list[str], bool]:
     """回傳 (命中的標籤 key, 是否不論職類都要收)。
 
     標籤只負責標示，不影響收不收——唯一的例外是 keep_keywords／keep_patterns：
@@ -176,6 +178,8 @@ def _bonus_tags(text_n: str, cfg: dict, desc_n: str = "") -> tuple[list[str], bo
     tags: list[str] = []
     keep = False
     for key, tag in cfg.get("bonus_tags", {}).items():
+        if tag.get("countries") and country not in tag["countries"]:
+            continue   # 只適用某些國家的標籤（新加坡的「需法文」）
         if tag.get("language") == "en":
             if is_english(desc_n, tag):   # 只看內文，職稱常是英文、內文卻是法文
                 tags.append(key)

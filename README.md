@@ -28,6 +28,7 @@ GitHub Actions（每天巴黎 12:00 與 19:00 兩輪）
        ├─ sources/apec.py              APEC（站內搜尋 webservice）
        ├─ sources/isarta.py            Isarta（行銷／傳播職缺板列表頁）
        ├─ sources/hellowork.py         HelloWork（列表走 JobSpy，詳情頁自己抓、有名額上限）
+       ├─ sources/mycareersfuture.py   新加坡 MyCareersFuture（公開 JSON API；Indeed Singapore 共用 indeed_jobspy.py）
        ├─ sources/career_pages.py      公司官網職缺頁：Greenhouse、Lever 的公開 API（公司名單在 keywords.yml）
        ├─ enrich.py                    分類、過濾、加權、去重
        └─ docs/data/jobs.json          （30 天滾動資料）
@@ -39,6 +40,9 @@ keywords.yml                           所有分類與排序規則（改這裡�
 
 ## 網站功能
 
+- **新加坡**：另外抓 Indeed Singapore 與 MyCareersFuture（新加坡政府求職入口，要申請工作簽的
+  職缺雇主得先在這裡刊登）。職稱沿用同一套，加上法文能力的搜尋詞；地區篩選選「新加坡」。
+  「需法文」標籤只標新加坡的職缺，跟「需中文」一樣，明確要求法文的職缺不限職類都收。
 - **篩選**：時間、職類、地區、工作型態、合約、標籤（需中文／國際／英文JD／Assistant／影音內容）、來源、投遞狀態。
 - **英文JD**：職缺內文是用英文寫的（數英文、法文常用虛詞的比例判斷，只看內文不看職稱）。
   跟「國際」不同：法文 JD 寫「anglais courant」是國際，不是英文JD。沒有內文的職缺不判斷。

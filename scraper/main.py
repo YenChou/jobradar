@@ -61,13 +61,15 @@ def load_cfg() -> dict:
 
 
 def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
-    from scraper.sources import apec, career_pages, france_travail, hellowork, indeed_jobspy, isarta, wttj
+    from scraper.sources import (apec, career_pages, france_travail, hellowork, indeed_jobspy, isarta,
+                                 mycareersfuture, wttj)
 
     hours_old = int(os.environ.get("HOURS_OLD", "72"))
     per_term = int(os.environ.get("RESULTS_PER_TERM", "50"))
 
     terms = cfg["search_terms"]
     pages = cfg.get("career_pages") or {}
+    sg_terms = (cfg.get("singapore") or {}).get("search_terms") or []
     net.BLOCKED.clear()   # 各來源被擋時會用 net.report_blocked 登記；main() 寫進 jobs.json
 
     raw: list[dict] = []
@@ -84,6 +86,10 @@ def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
         # 要重新啟用的話，除了這行註冊，還要把 detail_priority()（排詳情頁名額
         # 順序用）加回來——git log 找 remove-fashionjobs 那個 commit。
         ("Isarta", lambda: isarta.fetch(known_urls)),
+        # 新加坡：同一套職類規則，地區一律「新加坡」，另外看「需法文」
+        ("Indeed SG", lambda: indeed_jobspy.fetch(sg_terms, hours_old, per_term, country="Singapore",
+                                                  source="Indeed SG", country_code="SG", time_budget_s=240)),
+        ("MyCareersFuture", lambda: mycareersfuture.fetch(sg_terms, hours_old)),
     ]:
         try:
             batch = fn()
@@ -118,6 +124,14 @@ def local_apec() -> dict | None:
         return None
     log.info("併入本機 APEC 資料：%d 筆（%s）", len(d.get("jobs", [])), d["generated_at"])
     return {"generated_at": d["generated_at"], "jobs": d.get("jobs", [])}
+
+
+def recompute_regions(jobs: list[dict], cfg: dict) -> None:
+    """地區用目前的規則重算（巴黎近郊這類規則更新後，舊職缺不用等重抓就套用）。
+    新加坡的職缺不套法國的地區規則；沒有 country 的是加新加坡之前的舊資料，都是法國。"""
+    for j in jobs:
+        if j.get("location") and j.get("country", "FR") == "FR":
+            j["city"], j["region"] = enrich.detect_region(norm(j["location"]), cfg)
 
 
 def keep_detail_info(j: dict, old: dict) -> None:
@@ -206,10 +220,7 @@ def main() -> int:
                                       requires_chinese="chinese" in (j.get("bonus_tags") or []))
     ]
 
-    # 地區用目前的規則重算（巴黎近郊這類規則更新後，舊職缺不用等重抓就套用）
-    for j in jobs:
-        if j.get("location"):
-            j["city"], j["region"] = enrich.detect_region(norm(j["location"]), cfg)
+    recompute_regions(jobs, cfg)
 
     # 職類衍生的標籤（Assistant）：既有職缺不用等重抓，用職稱補判（只補不刪）
     for key, tag in (cfg.get("bonus_tags") or {}).items():
