@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-02T08:41:06Z",
+ "generated_at": "2026-12-02T14:58:39Z",
  "source_stats": {
-  "Indeed": 3082,
-  "Welcome to the Jungle": 9131,
-  "France Travail": 327,
+  "Indeed": 3293,
+  "Welcome to the Jungle": 9123,
+  "France Travail": 386,
   "APEC": 0,
   "HelloWork": 0,
-  "Greenhouse": 2,
-  "Lever": 0,
-  "Isarta": 131
+  "Greenhouse": 5,
+  "Lever": 1,
+  "Isarta": 133
  },
  "blocked_sources": {
   "APEC": "HTTP 403（DataDome）；整組跳過，剩下 78 個搜尋詞不送"
  },
  "local_sources": {},
- "count": 3633,
- "new_today": 183,
+ "count": 3743,
+ "new_today": 293,
  "jobs": [
   {
    "id": "12b18490635b0302",
@@ -479,6 +479,72 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=e9744f53aa67c1c5"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9bb154ff04a4e35d",
+   "title": "Chargé(e) de Marketing Digital H/F",
+   "company": "Eoz",
+   "location": "Limoges-Fourches, A8, France",
+   "city": "Limoges",
+   "region": "west",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "marketing_produit",
+    "performance_marketing"
+   ],
+   "skills": [
+    "sea",
+    "seo"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 26,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Vous souhaitez mettre vos compétences en marketing digital au service d'une entreprise industrielle en développement ? Vous aimez créer, analyser et donner vie à vos idées ? Chez EOZ, nous vous proposons une alternance de deux ans au cœur de projets variés, pour développer votre expertise et participer activement à la stratégie marketing de l'entreprise. Communication digitale, création de contenu",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=c179105098d69e1d"
+    },
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DMKT"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "59f448b55892a5fc",
+   "title": "Product Marketing Specialist SaaS B2B - Enablement & Launches F/H (CDD / freelance)",
+   "company": "Sellsy",
+   "location": "La Rochelle, NA, France",
+   "city": "La Rochelle",
+   "region": "west",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "gtm",
+    "roadmap",
+    "veille concurrentielle"
+   ],
+   "bonus_tags": [],
+   "score": 26,
+   "date_posted": "2026-12-02",
+   "salary": "40,000–44,000 EUR/yearly",
+   "description_snippet": "**A propos de nous** -------------------- Sellsy est la solution française tout-en-un la plus complète pour piloter la croissance des TPE et PME. Elle centralise marketing, vente, facturation et trésorerie dans un outil simple, intuitif et 100 % conforme, conçu pour faire gagner du temps à toutes les équipes — du dirigeant au commercial, en passant par l’administratif. Notre solution est utilisée ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=24a328e18ffdc55c"
     }
    ],
    "first_seen": "2026-12-02"
@@ -1386,6 +1452,39 @@
     }
    ],
    "first_seen": "2026-11-10"
+  },
+  {
+   "id": "ecab580206c65139",
+   "title": "Assistant Marketing et Communication H/F",
+   "company": "MY KER",
+   "location": "Rennes, A2, France",
+   "city": "Rennes",
+   "region": "west",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "evenementiel",
+    "planning",
+    "reseaux sociaux",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 24,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Stage ou Alternance à pourvoir à partir de janvier 2027 ***1 – Tâches prioritaires*** ***Veille et étude de Marché :*** - Etude de la concurrence et des domaines proches ***Marketing stratégique :*** - Dans le cadre d’un déploiement du dispositif sur d’autres territoires, réaliser une cartographie et une base de données des acteurs du nouveau territoire (médical, médico-social, insertion professio",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=3cbccbb6a02d695c"
+    }
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "47f69245d919a262",
@@ -2851,6 +2950,43 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "86d8281456e9bffa",
+   "title": "Assistant Commercial H/F - EBRA Médias",
+   "company": "Groupe EBRA",
+   "location": "Houdemont, GE, France",
+   "city": "Houdemont",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "evenementiel",
+    "excel",
+    "planning",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 22,
+   "date_posted": "2026-12-02",
+   "salary": "24,000–26,000 EUR/yearly",
+   "description_snippet": "**À propos** ------------ Groupe pluri-média présent sur 23 départements de l’Est de la France, EBRA incarne la proximité à travers ses titres de presse et ses activités diversifiées : solutions de communication, événementiel, édition, … Nos 3200 collaborateurs sont les piliers de nos valeurs et les garants de l’excellence de nos produits et services. Ensemble, nous agissons pour une information e",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=61ab16c2b4a3da38"
+    },
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/ebra/jobs/assistant-commercial-h-f-ebra-medias_houdemont"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "4838a37c9981e9cb",
    "title": "Junior CRO Manager",
    "company": "Ruby Labs",
@@ -3006,7 +3142,7 @@
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=ac66de54c3e3a02c"
+     "url": "https://fr.indeed.com/viewjob?jk=1ad56f0398136a17"
     }
    ],
    "first_seen": "2026-12-01"
@@ -5923,6 +6059,46 @@
    "first_seen": "2026-11-03"
   },
   {
+   "id": "1b606e1aa491d5ce",
+   "title": "Chef de projets marketing digital - SEO (H/F)",
+   "company": "Momento",
+   "location": "Lyon, ARA, France",
+   "city": "Lyon",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations",
+    "performance_marketing"
+   ],
+   "skills": [
+    "acquisition",
+    "conversion",
+    "gestion de projet",
+    "processus",
+    "roi",
+    "sea",
+    "seo",
+    "trafic"
+   ],
+   "bonus_tags": [],
+   "score": 22,
+   "date_posted": "2026-12-01",
+   "salary": "38,000–40,000 EUR/yearly",
+   "description_snippet": "**A propos** ------------ Notre client est un acteur majeur du SaaS B2B dans le secteur de la construction, présent en Europe. Ses solutions aident les professionnels du secteur à digitaliser leurs processus. En forte croissance, le groupe renforce son équipe marketing en France et recrute un(e) Chef de projet marketing digital spécialisé(e) en SEO. **Le poste** ------------ Au sein de l'équipe Ma",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=ab6dc46f2574fe69"
+    },
+    {
+     "name": "France Travail",
+     "url": "https://www.jobposting.pro/emploi-2768008-120"
+    }
+   ],
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "e2102dab62334ba8",
    "title": "Marketing Data Analyst / CRO",
    "company": "Covet",
@@ -5958,6 +6134,132 @@
     }
    ],
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "0e0ee288835c94cb",
+   "title": "Chef(fe) de projet Marketing & Acquisition",
+   "company": "CENTRALESUPELEC EXED",
+   "location": "Gif-sur-Yvette, A8, France",
+   "city": "Gif-Sur-Yvette",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "acquisition",
+    "conversion",
+    "google ads",
+    "meta ads",
+    "roi",
+    "sea",
+    "seo",
+    "tracking",
+    "trafic"
+   ],
+   "bonus_tags": [],
+   "score": 20,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Chef(fe) de projet Marketing & Acquisition (H/F)** Périmètre Inter & Intra Entreprise – CDI – Temps plein Campus de Paris-Saclay (91) À propos de CentraleSupélec Exed CentraleSupélec Exed, acteur majeur de la formation continue, accompagne cadres et dirigeants dans les domaines du management de la transformation, des technologies du digital, de l’excellence opérationnelle et des grands systèmes ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=cfc196c9cc60da5b"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "4cf7472db186a883",
+   "title": "Assistant commercial (H/F)",
+   "company": "Groupement Mousquetaires",
+   "location": "Vert-le-Grand, A8, France",
+   "city": "Vert-Le-Grand",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 20,
+   "date_posted": "2026-12-02",
+   "salary": "33,000–37,000 EUR/yearly",
+   "description_snippet": "**Description de l'entreprise** Le Groupement Mousquetaires, ce sont 7 enseignes de la grande distribution portées haut et fort par plus de 3 100 chefs d’entreprise indépendants ! Ce sont aussi 160 000 collaborateurs mobilisés autour de notre modèle unique de producteurs et commerçants. Et nous en sommes fiers ! Dans toutes les fonctions au service des points de vente, de la logistique à l’immobil",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=f1a8feb3bbb51c89"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "f156bd42a4169e24",
+   "title": "Chargée de marketing et communication - CDI – Caen (Hybride)",
+   "company": "Kanta",
+   "location": "Caen, N, France",
+   "city": "Caen",
+   "region": "west",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 20,
+   "date_posted": "2026-12-02",
+   "salary": "35,000–40,000 EUR/yearly",
+   "description_snippet": "**Qui sommes-nous ?** Nous sommes Kanta, une start-up en pleine croissance au service des experts-comptables. Plus de 1 500 cabinets utilisent déjà notre logiciel SaaS pour simplifier leurs obligations de lutte contre le blanchiment d’argent et structurer leur process d'entrée en relation. Mais notre ambition va bien au-delà : faire de Kanta le point d’entrée des cabinets et les accompagner à chaq",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=69d38aef2a57a734"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "056fc971ae520ee2",
+   "title": "Assistant / Assistante administration des ventes et communication (H/F)",
+   "company": "",
+   "location": "34 - MONTPELLIER",
+   "city": "34 - Montpellier",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "canva",
+    "excel",
+    "reseaux sociaux",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 20,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Nous echerchons un(e) Assistant(e) ADV et Communication. Le poste est principalement consacré au suivi administratif et commercial de programmes immobiliers, notamment de locaux d'activités et de bureaux, avec une contribution complémentaire à la communication digitale. 1. Administration des ventes et suivi commercial - Assurer le suivi des dossiers clients, de la réservation jusqu'à la signature ",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DHRW"
+    }
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "88002befc1e143f9",
@@ -10883,40 +11185,199 @@
    "first_seen": "2026-11-03"
   },
   {
-   "id": "1b606e1aa491d5ce",
-   "title": "Chef de projets marketing digital - SEO (H/F)",
-   "company": "Momento",
-   "location": "Lyon, ARA, France",
-   "city": "Lyon",
+   "id": "d0987c4268eef0f5",
+   "title": "Chef de Produit Marketing Cloud",
+   "company": "Free Pro",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "go-to-market",
+    "positionnement",
+    "roadmap",
+    "veille concurrentielle"
+   ],
+   "bonus_tags": [],
+   "score": 18,
+   "date_posted": "2026-12-02",
+   "salary": "65,000–75,000 EUR/yearly",
+   "description_snippet": "**Description de l'entreprise** **Free Pro offre le meilleur de Free aux entreprises** ! Innovation, prix, liberté, service client, infrastructures, Free Pro répond aux besoins télécoms, IT et cloud de toutes les entreprises, de la TPE au grand groupe, de la PME aux organisations publiques. En proposant des Offres PRO fixes et mobiles simples et ultra-performantes et des Solutions XPR spécifiques,",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=4e0755b009ec8880"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "56b4b5f83ea98adc",
+   "title": "Assistant(e) commercial et SAV H/F",
+   "company": "MAMELET JALLET - CHAUFFAGE PLOMBERIE",
+   "location": "Ploemeur, A2, France",
+   "city": "Ploemeur",
    "region": "other",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
-    "marketing_operations",
-    "performance_marketing"
+    "assistant"
    ],
    "skills": [
-    "acquisition",
-    "conversion",
-    "gestion de projet",
-    "processus",
-    "roi",
-    "sea",
-    "seo",
-    "trafic"
+    "excel",
+    "planning",
+    "reporting"
    ],
-   "bonus_tags": [],
-   "score": 20,
-   "date_posted": "2026-12-01",
-   "salary": "38,000–40,000 EUR/yearly",
-   "description_snippet": "**A propos** ------------ Notre client est un acteur majeur du SaaS B2B dans le secteur de la construction, présent en Europe. Ses solutions aident les professionnels du secteur à digitaliser leurs processus. En forte croissance, le groupe renforce son équipe marketing en France et recrute un(e) Chef de projet marketing digital spécialisé(e) en SEO. **Le poste** ------------ Au sein de l'équipe Ma",
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Nous recherchons un ou une assistant(e) polyvalent (te) dynamique et organisé(e) pour rejoindre notre équipe. Le poste : Assistante commerciale, administrative. Expérience nécessaire en gestion de travaux, gestion des dépannages et des urgences, planning d’intervention des techniciens. Secteur Bâtiment - Travaux. L’Entreprise : Il s’agit d’une entreprise de 14 personnes ayant une activité de trava",
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=ab6dc46f2574fe69"
+     "url": "https://fr.indeed.com/viewjob?jk=caca0f12f9357fbc"
     }
    ],
-   "first_seen": "2026-11-02"
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1cfc5b62e2a9f589",
+   "title": "COORDINATEUR(TRICE) D'ASSISTANT(E) COMMERCIAL(E) H/F",
+   "company": "",
+   "location": "68 - Cernay",
+   "city": "68 - Cernay",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "Intérim",
+   "categories": [
+    "coordination",
+    "assistant"
+   ],
+   "skills": [
+    "coordination",
+    "reseaux sociaux",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Dans le cadre du développement de notre client, nous recherchons un(e) Coordinateur(trice) /d'Assistant(e) Commercial(e) pour rejoindre leur équipe et assurer la coordination des activités commerciales, administratives et de communication. Véritable relais entre la direction, les équipes internes et les interlocuteurs externes, vous jouez un rôle central dans le bon fonctionnement de l'activité et",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.directemploi.com/candidatOffre/57250807?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "5febb2dcc96c1559",
+   "title": "Assistant(e) de Direction et Communication H/F",
+   "company": "",
+   "location": "75 - Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "evenementiel",
+    "reseaux sociaux",
+    "salons",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Poste Rattaché(e) directement à la direction et aux associés du cabinet, vous évoluerez au sein d'un environnement dynamique et collaboratif. Vos missions principales s'articuleront autour de deux axes : Assistanat de direction et juridique : * Gestion de l'agenda d'une associée (rendez-vous, déplacements) et tâches générales d'assistanat (accueil téléphonique, préparation des réunions) ; * Créati",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.directemploi.com/candidatOffre/57250582?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9e216a993e302fd1",
+   "title": "ASSISTANT(E) COMMERCIAL(E) (H/F)",
+   "company": "POIRIER",
+   "location": "95 - BEZONS",
+   "city": "Bezons",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "evenementiel",
+    "planning",
+    "salons",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 2300.0 Euros",
+   "description_snippet": "Vos missions En rejoignant notre équipe, vous ne serez pas \"juste un assistant\". Vous serez partie prenante de notre service commercial (composé de 11 personnes) et jouerez un rôle clé dans la réussite de nos événements: - Accompagner l'équipe dans ses actions quotidiennes avec la gestion et le suivi des dossiers en cours, - Mettre en application la politique commerciale et les processus de l'entr",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DMKV"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "799d7be8384e89b4",
+   "title": "Assistant.e Commercial (H/F)",
+   "company": "MAISON SAINT AIX",
+   "location": "13 - JOUQUES",
+   "city": "13 - Jouques",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "hubspot",
+    "salons",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 2000.0 Euros",
+   "description_snippet": "VOTRE COEUR DE MISSION... Véritable pivot entre nos équipes commerciales, nos clients et nos opérations, vous prenez en main avec autonomie un périmètre complet de tâches propres au Sales Support : Identification de prospects et contacts via le CRM : identifier des listes de clients-cibles et des opportunités commerciales par marché et lancement des campagnes de e-mailing via l'outil CRM (HubSpot)",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DKBG"
+    }
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "255959b88bfee805",
@@ -11012,12 +11473,12 @@
    ],
    "score": 18,
    "date_posted": "2026-12-01",
-   "salary": "37,000–40,000 EUR/yearly",
-   "description_snippet": "**Assistant(e) commercial(e) expérimenté(e) H/F** **PHOCEENNE SAS – GROUPE ALLIED recrute !** Dans le cadre de notre développement, nous recherchons un(e) **Assistant(e) commercial(e) expérimenté(e)** pour assurer le suivi administratif et opérationnel des ventes et accompagner notre équipe commerciale. **Vos missions** * Élaborer et transmettre les devis, offres commerciales et documents contract",
+   "salary": "26,000–30,000 EUR/yearly",
+   "description_snippet": "**Assistant(e) commercial(e) junior H/F** **PHOCEENNE SAS – GROUPE ALLIED recrute !** Dans le cadre de notre activité, nous recherchons un(e) **Assistant(e) commercial(e) junior** pour accompagner notre équipe commerciale et assurer le suivi administratif et commercial de nos clients. **Vos missions** * Répondre aux demandes clients. * Préparer et envoyer les devis et propositions commerciales. * ",
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=70289e9255b6ccae"
+     "url": "https://fr.indeed.com/viewjob?jk=db219bff9fb93d68"
     }
    ],
    "first_seen": "2026-12-02"
@@ -11177,6 +11638,39 @@
     {
      "name": "France Travail",
      "url": "https://www.directemploi.com/candidatOffre/56310779?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "d950af12e09070e3",
+   "title": "Assistant(e) Commercial(e) / Administration des Ventes (H/F)",
+   "company": "TECHNIA",
+   "location": "75 - PARIS",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "salesforce",
+    "salons",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "À propos de TECHNIA France TECHNIA France accompagne les entreprises industrielles dans leur transformation numérique autour des solutions PLM (Product Lifecycle Management) et de la plateforme 3DEXPERIENCE de Dassault Systèmes. Nous intervenons auprès d'acteurs majeurs de l'industrie pour les aider à optimiser leurs processus d'ingénierie, de conception et de gestion du cycle de vie des produits.",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BJKB"
     }
    ],
    "first_seen": "2026-12-02"
@@ -17456,6 +17950,251 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "6bb83eef0d2c1fd6",
+   "title": "Chargé(e) d'accueil donneurs/ Assistant communication F/H",
+   "company": "Établissement Français du Sang",
+   "location": "Clermont-Ferrand, ARA, France",
+   "city": "Clermont-Ferrand",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "planning",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "### **Métier** Prélèvement - Employé Accueil Restauration ### **Intitulé du poste** Chargé(e) d'accueil donneurs/ Assistant communication F/H ### **Contrat** CDI ### **Temps de travail** Temps complet ### **Date de prise de poste envisagée** Dès que possible ### **% Temps de travail** 100% ### **Rémunération** Selon profil ### **Description de la mission** **Rejoignez l’Etablissement Français du S",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=5d58b7140fa729a2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "47e89638d0a4c065",
+   "title": "Assistant(e) commercial(e) H/F",
+   "company": "City Clean",
+   "location": "Saint-Denis, A8, France",
+   "city": "Saint-Denis",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "planning",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "À propos de CITY CLEAN Fondée en 2007, **CITY CLEAN** est une entreprise familiale spécialisée dans le nettoyage professionnel et l’entretien de locaux. Nous accompagnons une clientèle professionnelle issue de différents secteurs et comptons parmi nos clients : Nexity, Cogedim, Foncia, France Alzheimer, Fitness Park, etc. Dans le cadre de notre développement, nous recherchons un(e) **Assistant(e) ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=aaec12526f4f58d3"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "f9fbeedd8fed6691",
+   "title": "Assistant(e) commercial(e) et gestion de site",
+   "company": "GROUPE APPRO",
+   "location": "Le Touquet-Paris-Plage, HDF, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "planning",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**À propos du poste** **Un poste polyvalent au sein d'un site en développement** Dans le cadre de l'ouverture de notre nouveau site au Touquet, vous rejoindrez une structure à taille humaine, composée dans un premier temps d'une équipe de trois collaborateurs. Cette organisation implique une certaine polyvalence dans les missions confiées, avec une diversité d'activités administratives, commercial",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=ab34c492b23e1a10"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e0622199325ecc63",
+   "title": "Offre n°647 Assistante de direction ADV (H/F) [111167]",
+   "company": "ADAPEI Papillons Blancs d'Alsace _ Pôle Travail _ 67",
+   "location": "Duttlenheim, GE, France",
+   "city": "Duttlenheim",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Description de la mission : **Rejoignez une équipe où l'organisation, la relation client et la qualité de service contribuent directement à l'inclusion professionnelle des personnes en situation de handicap.** À l'**Adapei Papillons Blancs d'Alsace**, votre expertise administrative et votre sens de la coordination deviennent de véritables leviers au service de nos activités économiques et de l'acc",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=03167a0d239d2ebc"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "a7507bcff4b83945",
+   "title": "(Native Mandarin & fluent English) KYC Specialist (Crypto, Remote)",
+   "company": "SupportYourApp",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDD",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international",
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Who are we?** **SupportYourApp** is a global Intelligent Support-as-a-Service leader, partnering with tech companies and industry leaders like MasterCard, Calm and MacPaw in 30+ countries since 2010 to deliver secure customer and technical support. We operate globally, supporting clients in 60 languages across diverse industries. So what if you had a chance to be a part of the world’s leading Sa",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=6a44ff08b4105a51"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b461bd69898aa44a",
+   "title": "(Mandarin Native & fluent English) AML Specialist (Crypto, Remote)",
+   "company": "SupportYourApp",
+   "location": "Nice, B8, France",
+   "city": "Nice",
+   "region": "other",
+   "work_mode": "remote",
+   "contract": "CDD",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international",
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Who are we?** **SupportYourApp** is a global Intelligent Support-as-a-Service leader, partnering with tech companies and industry leaders like MasterCard, Calm and MacPaw in 30+ countries since 2010 to deliver secure customer and technical support. We operate globally, supporting clients in 60 languages across diverse industries. So what if you had a chance to be a part of the world’s leading Sa",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=c80e0b2d32edd1e7"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "84335ab8de6319bb",
+   "title": "Assistant commercial polyvalent (H/F)",
+   "company": "SAS IMMO",
+   "location": "68 - MULHOUSE",
+   "city": "68 - Mulhouse",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "planning",
+    "reseaux sociaux"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": "Horaire de 12.51 Euros - A négocier selon profil - et commissions sur prise de rdv",
+   "description_snippet": "*** Poste à pourvoir dès que possible *** Au sein de notre agence immobilière, vos missions sont les suivantes : - Assurer l'accueil physique et téléphonique, - Veiller à la mise à jour des annonces sur le site et les réseaux sociaux, - Créer des contenus images et vidéos valorisant les biens, diffuser sur les réseaux sociaux et tenir à jour les réseaux - Assurer de la téléprospection de clients a",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DBLP"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "71eabb58c0fcf723",
+   "title": "Assistant(e) Commercial(e) (H/F)",
+   "company": "FILIX",
+   "location": "10 - Sainte-Savine",
+   "city": "10 - Sainte-Savine",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "salons",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 2000.0 Euros à 2500.0 Euros - CSE, Prime transport, 13ème mois",
+   "description_snippet": "L'assistant(e) commercial(e) a pour but d'assurer le support administratif et opérationnel de l'activité commerciale afin de garantir la fluidité du traitement des commandes, la satisfaction client et la bonne coordination entre les services internes. Sous la responsabilité du Directeur commercial et marketing, l'assistant(e) commercial(e) contribue à la qualité du service client, au suivi adminis",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "http://app.mytalentplug.com/redirection.aspx?ojid=rxiBe3YpMlfIsXvvQ5DByw=="
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "79361f32ae5a41d7",
    "title": "Coordinateur AH Business France (H/F) - CDI",
    "company": "Boehringer Ingelheim",
@@ -18046,6 +18785,32 @@
     {
      "name": "France Travail",
      "url": "https://www.aplitrak.com/?adid=VGVydGlhaXJlLlFSTWFyc2VpbGxlLjk1MDIyLjY3MDZAZGppZGppLmFwbGl0cmFrLmNvbQ"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "af226d900808b04d",
+   "title": "Customer Success Specialist H/F",
+   "company": "Dougs",
+   "location": "Bron",
+   "city": "Bron",
+   "region": "other",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 16,
+   "date_posted": "2026-11-14",
+   "salary": null,
+   "description_snippet": "Customer Success Specialist H/F",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/dougs/jobs/customer-success-specialist-h-f_bron_DOUGS_4DQ55za"
     }
    ],
    "first_seen": "2026-12-02"
@@ -30325,6 +31090,338 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "2bd0f4e724975aaa",
+   "title": "Assistant Administration des Ventes Export (H/F)",
+   "company": "FAMILLE PIFFAUT VINS & DOMAINES - VEUVE AMBAL",
+   "location": "Montagny-lès-Beaune, BFC, France",
+   "city": "Montagny-Les-Beaune",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "26,000–28,000 EUR/yearly",
+   "description_snippet": "CDI Montagny-lès-Beaune (21) Postulez à cette offre Vous devez être connecté pour postuler. Merci de patienter, votre candidature est en cours de traitement Description du poste Administration / Finance/ RH Interlocuteur(trice) privilégié(e) de nos clients, vous assurez le traitement de leurs commandes (prise de commandes, suivi des commandes en lien avec la production, facturation) et vous contri",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=65daa99db8cf3f87"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "af9efe326010cf07",
+   "title": "Assistant(e) Commercial(e) Véhicules d'Occasions (VO) - BMW & MINI F/H",
+   "company": "PAYS DE LOIRE AUTOMOBILES",
+   "location": "Saint-Herblain, B5, France",
+   "city": "Saint-Herblain",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "2,200–2,500 EUR/monthly",
+   "description_snippet": "**L'entreprise** ---------------- **Distributeur BMW et MINI, Pautric est une entreprise locale solidement implantée en Loire Atlantique (Nantes / Rezé / La Baule),** avec des valeurs fortes de proximité, de transparence et d’expertise. En rejoignant notre équipe, vous travaillerez dans un environnement inspirant, qui valorise la qualité, la performance et la satisfaction client, en bénéficiant d'",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=b4aa45a3c49fe642"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1f4f4806102a55f8",
+   "title": "Assistant ADV Export - CDD H/F",
+   "company": "DELSEY",
+   "location": "Villepinte, A8, France",
+   "city": "Villepinte",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Dans la cadre d'un remplacement, vous intégrez l'équipe ADV pour la partie Export sous la responsabilité de la Directrice ADV. Vous avez comme missions principales : **Gestion des commandes** * Création et mise à jour des comptes clients pour la plupart étrangers (moyen orient, Europe de l’Est, Amérique du sud, etc.) * Traitement des mails et appels téléphoniques (clients / force de vente/ transpo",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=1773b31903195a54"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "baacd26e773c4091",
+   "title": "Délégué Commercial Grands Comptes Bazar (H/F)",
+   "company": "L'Univers NOZ",
+   "location": "Rennes, A2, France",
+   "city": "Rennes",
+   "region": "west",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "45–50 EUR/yearly",
+   "description_snippet": "NOZ, un esprit, des talents - recrute ses futurs collaborateurs ! *Envie de rejoindre un projet ambitieux ?* L'Univers NOZ, leader européen du déstockage, plus de 6800 personnes dans le monde, 360 magasins France, en croissance régulière depuis 1976 et encore plus forte ces deux dernières années. Nous continuons de grandir et de nous développer à l’international avec pour ambition de devenir n°1 m",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=c2902c9639ce8933"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1b2e83165be02b58",
+   "title": "ASSISTANT ADMINISTRATIF ET COMMUNICATION (H/F)",
+   "company": "TENNIS CLUB DE SAINT MAUR",
+   "location": "94 - SUCY-EN-BRIE",
+   "city": "Sucy-En-Brie",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "evenementiel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 1900.0 Euros à 1950.0 Euros",
+   "description_snippet": "Misions administratives : - Mise à jour de la base des données adhérents - Suivi des paiements et relance - Accueil physique et téléphonique - Gestion de la boite mail du club : réponses, tri des mails - Orientation des adhérents (créneaux, cours, évènements) - Création des campagnes de mailing - Mise en avant des offres commerciales - Développement de la visibilité locale - Suivi des inscriptions",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DGPF"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b92712526287108d",
+   "title": "Hôte(sse) de caisse - Assistant(e) commercial(e) et administratif (H/F)",
+   "company": "PROMOCASH AVEC VOUS",
+   "location": "37 - ST PIERRE DES CORPS",
+   "city": "37 - St Pierre Des Corps",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 1992.22 Euros à 1992.23 Euros - 13 ème mois après 1 an d'ancienneté",
+   "description_snippet": "Promocash, enseigne de cash & carry fondée en 1965 et dédiée aux professionnels de la restauration et de l'alimentation, recherche un(e) : Hôte(sse) de caisse - Assistant(e) commercial(e) et administratif(ve) H/F en CDI Vous aimez le contact client et la polyvalence ? Rejoignez une équipe où accueil, organisation et esprit d'équipe rythment le quotidien ! Vous êtes à l'aise avec les chiffres, les ",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DNPB"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "abd60c485a495cc9",
+   "title": "Assistant(e) commercial(e) en assurance de personnes (H/F)",
+   "company": "",
+   "location": "33 - BRUGES",
+   "city": "33 - Bruges",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "Annuel de 24000.0 Euros à 30000.0 Euros - Selon expérience. Prime déplafonnée/Mutuelle & Prévoyance groupe",
+   "description_snippet": "Au sein d'une entreprise à taille humaine, en relation directe avec le dirigeant et le directeur d'agence, vous aurez pour missions : * Gestion clients : - gérer les appels entrants, traiter les demandes des adhérents, les modifications de contrats et SAV - transmettre les devis, factures, prises en charge auprès des compagnies partenaires - filtrer, traiter la boîte mail du cabinet - traiter et l",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DHRB"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e4dd5f735aaa6aa6",
+   "title": "Assistant(e) Commerciale (H/F)",
+   "company": "",
+   "location": "13 - Aix-en-Provence",
+   "city": "13 - Aix-En-Provence",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "Intérim",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Nous recherchons pour l'un de nos clients spécialisé dans l'importation et la distribution de pierre naturelle, situé sur Aix-en-Provence. Un ou une assistant commercial (F/H) en 35H/semaine. Missions principales ? Accueil téléphonique et physique des clients et personnes ? Savoir gérer plusieurs lignes téléphoniques en même temps ? Traiter les demandes de prix, établir les offres, les devis et le",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.directemploi.com/candidatOffre/57247757?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9bf910411a323169",
+   "title": "Assistant(e) Commercial(e) H/F - Villeneuve-la-Guyard",
+   "company": "",
+   "location": "89 - Villeneuve-la-Guyard",
+   "city": "89 - Villeneuve-La-Guyard",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "- Prendre en charge l'ensemble des aspects administratifs d'un portefeuille clients et grands comptes partagé; - Etablir en bonne et due forme les cotations, les devis et la facturation avec contrôle des encours ; - Réaliser les rapports d'audit client - Effectuer les demandes de transport et logistique, le suivi de collecte / livraison ; - Collecter des informations auprès des clients et fourniss",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.directemploi.com/candidatOffre/57240019?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "d328287d6a31a523",
+   "title": "Chargé(e) de marketing digital et communication (H/F)",
+   "company": "CMS4P SERVICES ET TECHNOLOGIES",
+   "location": "75 - PARIS",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "conversion",
+    "sea"
+   ],
+   "bonus_tags": [],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 1897.0 Euros à 2200.0 Euros",
+   "description_snippet": "Offre d'emploi - Chargé(e) de marketing digital et communication Parcours de recrutement : POEI suivie d'une alternance Entreprise : CMS4P Services et Technologies Localisation : Île-de-France Type de parcours :Formation préalable en POEI, suivie d'un contrat en alternance Domaine : Marketing digital - Communication - Développement commercial Présentation de l'opportunité Dans le cadre du développ",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DQMP"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "f758c5c7b65b633d",
+   "title": "Spécialiste Marketing Digital (F/H)",
+   "company": "",
+   "location": "94 - Rungis",
+   "city": "Rungis",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "kpi",
+    "roi"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Notre client, un groupe international, recherche un(e) Spécialiste Marketing Digital pour accompagner sa croissance à travers le développement de son engagement digital, la génération de leads et l'optimisation de ses outils marketing. Ce poste offre l'opportunité d'intervenir sur un large éventail d'actions marketing, de collaborer avec des interlocuteurs variés et de contribuer à la mise en œuvr",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.directemploi.com/candidatOffre/57239654?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "2d728b979a1cd438",
    "title": "Assistant marketing, communication et développement commercial",
    "company": "Footydream",
@@ -34349,7 +35446,7 @@
    ],
    "bonus_tags": [],
    "score": 14,
-   "date_posted": "2026-11-30",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "Traffic Manager (SMA/SEA) - CDI - Paris ### Expérience * Tu prépares Bac +4/5 avec spécialisation dans le marketing digital * Tu as un profil hybride commercial/consultant passionné par le digital ### Tu es la personne qu'il nous faut si : * Tu maîtrises les leviers d'acquisition payante (au moins Google Ads ou Meta Ads - certifications appréciées), à défaut tu es très motivé(e) pour apprendre * T",
    "sources": [
@@ -45713,6 +46810,219 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "0cf84edd73298d25",
+   "title": "Assistant(e) commercial(e) ADV",
+   "company": "ROM AGRI - GROUPE ROMET",
+   "location": "Buzançais, CVL, France",
+   "city": "Buzancais",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "reporting",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": "1,900–2,600 EUR/monthly",
+   "description_snippet": "**Bienvenue chez ROMET - MOREAU** ***Avec 225 collaborateurs, 20 agences réparties en Pays de la Loire et Centre Val-de-Loire, un chiffre d'affaires de 70 millions d'euros, le GROUPE ROMET s'impose comme acteur majeur du machinisme agricole en Pays de la Loire. Entreprise familiale et privée créée en 1959, le GROUPE ROMET est spécialisé dans la vente et la réparation de machines agricoles et distr",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=c8c917e25d56bf17"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ffc103c744fe5016",
+   "title": "CDI -Responsable Grands Comptes F/H",
+   "company": "Vetoquinol",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "crm"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Description de l'entreprise** **\\*\\*Rejoignez Vetoquinol, acteur indépendant et innovant en santé animale depuis plus de 90 ans !\\*\\*** Avec plus de 2500 collaborateurs répartis dans 24 pays, Vetoquinol est un Groupe pharmaceutique vétérinaire en pleine croissance, qui place l’Humain au cœur de sa stratégie. Nous misons sur la compétence, l’implication et l’innovation pour accompagner nos équipe",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=ddabc0ebc464cc6e"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "7179c8384137216b",
+   "title": "Campaign Manager CDD (F/H) - Boulogne-Billancourt",
+   "company": "Hilti Group",
+   "location": "Boulogne-Billancourt, A8, France",
+   "city": "Boulogne-Billancourt",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDD",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [
+    "gestion de projet"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "* Boulogne-Billancourt, Ile-de-France, France * Marketing * Jeunes talents * 22637 **Vos idées construisent l'avenir !** ------------------------------------- Piloter de bout en bout le déploiement des campagnes marketing afin de garantir une exécution efficace, cohérente et orientée business, sur l’ensemble des canaux et points de contact clients. Le poste est à pourvoir dans le cadre d'un CDD de",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=a2e42de34a1e268d"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "db7fafd5892a95ff",
+   "title": "Key Account Manager",
+   "company": "IMI Plc - Legacy Precision",
+   "location": "Strasbourg, GE, France",
+   "city": "Strasbourg",
+   "region": "other",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "crm"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Work type Full Time Sector Industrial Automation Work Environment Remote Reference IPE-713531 Location Strasburg, Grand Est, Francja **IMI plc** ----------- At IMI, we’re not just creating solutions; we’re building careers. So, unlock your potential: do work that matters, grow with us, and be part of a team shaping tomorrow. Here, you can make a real difference – solving complex engineering challe",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=e37bb6ca39ea8983"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "974992985133c728",
+   "title": "Coordinateur export (H/F)",
+   "company": "MANPOWER",
+   "location": "64 - Bordes",
+   "city": "64 - Bordes",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "Intérim",
+   "categories": [
+    "coordination"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": "Horaire de 12.51 Euros",
+   "description_snippet": "L'agence Manpower Pau Industrie Tertiaire recherche pour son client Safran Helicopter Engines, leader mondial de la motorisation aéronautique, un Export Control Manager - Programmes Militaires H/F. En tant qu'Export Control Manager, vous assurez la conformité des programmes militaires aux réglementations nationales et internationales relatives au contrôle des exportations. À ce titre, vous serez a",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DKYW"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "4d44b7ca2dfd970e",
+   "title": "Assistant(e) marketing et communication (H/F)",
+   "company": "JANUS CESSION KONSULT & KAPITALINVEST",
+   "location": "75 - PARIS 07",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "salons"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 2400.0 Euros à 2500.0 Euros",
+   "description_snippet": "Dans une entreprise centenaire spécialisée dans la céramique haut de gamme et la mosaïque, vous serez rattaché(e) à la direction générale et vous aurez la responsabilité des missions suivantes : *Gérer la communication des différentes entreprises en lien avec le webmaster de l'entreprise *Gérer la communication des différentes boutiques : Panneaux directionnels, signalétique, PLV, etc *Réaliser l'",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DNGR"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "4c5205aa2b151b6e",
+   "title": "Assistant(e) du responsable e-commerce (H/F)",
+   "company": "",
+   "location": "75 - Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Contrat : CDI, temps plein, 35 heures par semaine Période d'essai : 1 mois Rémunération : 1 500 € net par mois À propos de nous F10.eu est une boutique en ligne spécialisée dans la vente de matériel informatique et de composants PC. Nous opérons dans toute la France et, dans le cadre de notre développement, nous recherchons un(e) assistant(e) pour accompagner le responsable dans la gestion des com",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DDCQ"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "21e7d9a713611817",
    "title": "Guest Relation & Event Coordinator (H/F)",
    "company": "Evok Collection",
@@ -46068,6 +47378,91 @@
     {
      "name": "France Travail",
      "url": "https://careers.werecruit.io/fr/walter-learning/offres/customer-success-specialist-bf0e9f?utm_source=francetravail&utm_medium=job-board"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "5656d71e5c3c6fa7",
+   "title": "Assistante administrative et commerciale (H/F)",
+   "company": "WBP AUDIT",
+   "location": "Saint-Germain-en-Laye, A8, France",
+   "city": "Saint-Germain-En-Laye",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "planning"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-01",
+   "salary": "2,000–3,200 EUR/monthly",
+   "description_snippet": "Noticee est une jeune PME en croissance de 30 collaborateurs dont les bureaux sont à St Germain en Laye. Noticee est spécialiste de la vérification réglementaire dans les domaines du bâtiment et des transports liés au Certificats d’Economies d’Energie (CEE). **Vous** avez des qualités relationnelles et organisationnelles. Vous êtes à l’aise avec les outils informatiques, dont pack Office. Vous ave",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=9feaf31bb3eb9abb"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "388af43a544db124",
+   "title": "Assistant(e) commercial(e) (H/F)",
+   "company": "ALTER EGO RH",
+   "location": "66 - PERPIGNAN",
+   "city": "66 - Perpignan",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "Intérim",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-01",
+   "salary": "Mensuel de 1900.0 Euros à 2100.0 Euros",
+   "description_snippet": "L'agence Alter Ego recherche pour son client basé à Perpignan Saint-Charles, un(e) Assistant(e) commercial(e) H/F. Vous serez chargé d'assister les commerciaux sur la gestion des commandes clients. A ce titre, vous aurez pour missions : - Connaitre l'ensemble de l'entreprise ainsi que l'organisation du travail pour pouvoir informer le client en connaissances de causes - Gérer une commande, un doss",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CGVP"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "c4a600c8989f0faa",
+   "title": "customer success specialist F/H",
+   "company": "Walter Learning",
+   "location": "Marseille",
+   "city": "Marseille",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 12,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "customer success specialist F/H <p>Vous avez :</p> <ul type=\"disc\"> <li dir=\"ltr\" aria-level=\"1\"> <p dir=\"ltr\" role=\"presentation\">un go&ucirc;t pour la vente, la relation client et les objectifs commerciaux</p> </li> <li dir=\"ltr\" aria-level=\"1\"> <p dir=\"ltr\" role=\"presentation\">une tr&egrave;s bonne capacit&eacute; d&rsquo;&eacute;coute active et de compr&eacute;hension des besoins</p> </li> <li",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/walter-learning/jobs/customer-success-specialist-f-h_marseille_WL_3z6zZ42"
     }
    ],
    "first_seen": "2026-12-02"
@@ -49518,34 +50913,6 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=92adc0e4b9bc181a"
-    }
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "e3dacee52edd333e",
-   "title": "Responsable Mesure et Optimisation Marketing & Communication F/H",
-   "company": "Groupe Covéa",
-   "location": "Levallois-Perret, A8, France",
-   "city": "Levallois-Perret",
-   "region": "paris",
-   "work_mode": "remote",
-   "contract": "CDI",
-   "categories": [
-    "performance_marketing"
-   ],
-   "skills": [
-    "roi"
-   ],
-   "bonus_tags": [],
-   "score": 12,
-   "date_posted": "2026-11-23",
-   "salary": null,
-   "description_snippet": "**Description de l'entreprise** ------------------------------- Le groupe mutualiste Covéa est un leader européen de l’assurance et de la réassurance. Covéa est un acteur financier solide et dynamique, premier assureur en automobile et habitation en France à travers ses trois marques MAAF, MMA, GMF et réassureur mondial de premier plan avec la marque PartnerRe. Acteur économique majeur des territo",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=1f3905ddb60d3db1"
     }
    ],
    "first_seen": "2026-11-23"
@@ -57147,6 +58514,280 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "9b23a14e8ed9ba67",
+   "title": "Responsable Grands Comptes Junior (H/F)",
+   "company": "L'Occitane",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": "42,000–48,000 EUR/yearly",
+   "description_snippet": "**Depuis 1976, L’Occitane révèle la force des plantes de Provence, transformant leurs trésors en expériences sensorielles durables, inspirées par la lumière, la terre et un savoir‑faire unique.** --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- **L’Occi",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=6a675ee75281e105"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "945982fadc822f5c",
+   "title": "Assistant commercial et administratif H/F",
+   "company": "GAUTHEY CHEMINEES",
+   "location": "Aix-en-Provence, B8, France",
+   "city": "Aix-En-Provence",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": "950–1,100 EUR/monthly",
+   "description_snippet": "**À propos du poste** En tant qu’assistant commercial ou assistante commerciale et administrative, vous contribuez au suivi des activités commerciales et au bon déroulement des tâches administratives. Vous assurez un accueil professionnel et un soutien attentif aux client(e)s et à l’équipe. **Responsabilités** * Gérez les tâches d’administration commerciale, classez les documents et tenez les doss",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=db6054b07d868ada"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "d83ffb68f7851ac4",
+   "title": "Franchise Account Manager, Uber Eats, France",
+   "company": "Uber",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**About the role and team** Sales at Uber means navigating ambiguity, earning trust fast, and solving problems that don’t come with a script. As an Account Manager for Global Delivery Partnerships, you will manage some of our most influential and complex national restaurant brands. This is a high-stakes, client-facing role where you bridge the gap between Uber’s global logistics platform and the s",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=53a95ec51e072c91"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "7ab73d5897151505",
+   "title": "Sales Executive F/M",
+   "company": "Répertoire Culinaire",
+   "location": "Macau, NA, France",
+   "city": "Macau",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "business_development"
+   ],
+   "skills": [
+    "pipeline",
+    "prospecting"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": "25,000–28,000 EUR/monthly",
+   "description_snippet": "**The company** --------------- Répertoire Culinaire is specialised in the importation and distribution of high quality food products, either chilled, ambient or frozen. We operates in the United Kingdom, Italy, France, Germany the United Arab Emirates, Hong Kong, Macau, Vietnam, Cambodia,Thailand, Malaysia, Singapore and Australia. Our customer base is composed of Restaurants, Hotels, Independent",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=4bda227b402a51e7"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9947326817e45c9e",
+   "title": "Attaché Commercial/Attachée Commerciale Grands Comptes F/H",
+   "company": "EDF",
+   "location": "Puteaux, A8, France",
+   "city": "Puteaux",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "crm",
+    "portefeuille client",
+    "portefeuille clients"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": "41,000–50,000 EUR/yearly",
+   "description_snippet": "Mise en ligne le 2026-12-02 Type de contrat : CDI Niveau de formation : BAC +4 / BAC +5 Expérience : Débutant Spécialité(s) : Relations clients et développement commercial Pays / Région : France / Ile-de-France Département : Hauts-de-Seine (92) Ville : Puteaux **Description de l'offre** -------------------------- Rejoindre EDF, c'est travailler dans un Groupe qui lutte au quotidien contre le récha",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=f26e52998c15e9b9"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "f723c89ad8496646",
+   "title": "Product Marketing Coordinator",
+   "company": "EF Education First",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "coordination",
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Product Marketing Coordinator * Issu d’une formation en communication / marketing / commerce; * Maîtrise parfaite du français et anglais courant ; * Très bon sens de l'organisation, et rigueur/ sens du détail * Agilité, sens de la priorisation (des changements de dernières minute réguliers) * Expérience à l’international (stages, séjour linguistique, Erasmus, voyages) ; * Ancien élève EF est un pl",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/ef-education-first/jobs/product-marketing-coordinator_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "5529d4ee234ab602",
+   "title": "Growth & Lifecycle Marketing Manager - B2B SaaS",
+   "company": "Letsignit",
+   "location": "Marseille",
+   "city": "Marseille",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer",
+    "performance_marketing"
+   ],
+   "skills": [
+    "tracking",
+    "upsell"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Growth & Lifecycle Marketing Manager - B2B SaaS ### Required Experience * 4+ years in lifecycle, CRM, marketing automation or growth marketing, ideally B2B SaaS. * A hybrid profile: strategy, execution, data and copywriting. * Hands-on with marketing automation tools (HubSpot, Marketo, Intercom or similar). * Comfort with data, tracking and attribution. * Native or fluent French and strong profess",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/letsignit/jobs/growth-lifecycle-marketing-manager-b2b-saas_marseille"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "07364b8436c281ad",
+   "title": "Customer Success - Key Account Manager – Rétention & Expansion · EdTech SaaS",
+   "company": "Alumnforce - Alumni Success Platform",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "account_management",
+    "customer"
+   ],
+   "skills": [
+    "hubspot",
+    "retention",
+    "satisfaction client"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Customer Success - Key Account Manager – Rétention & Expansion · EdTech SaaS **Savoir faire** * Expérience de 3 ans ou plus (Stages, alternances inclus) dans la relation client BtoB d'une solution SaaS (Logiciel) - **Obligatoire** * Connaissances des techniques commerciales et du développement de la satisfaction client (Full cycle) * Anglais professionnel lu, parlé, écrit obligatoire * Réelle aisa",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/alumnforce/jobs/lead-customer-success-manager"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b8d60dea9da0d780",
+   "title": "Assistant / Assistante e-commerce (H/F)",
+   "company": "ENVIE ORLEANS LOIRET",
+   "location": "45 - INGRE",
+   "city": "45 - Ingre",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 1897.35 Euros",
+   "description_snippet": "Au sein de l'association nous vous proposons un contrat à durée déterminée d'insertion de 4 mois renouvelable 5 fois en tant qu'assistant / Assistante e-commerce Cette offre est réservée aux personnes éligibles à l'insertion par l'activité économique (IAE), vous devez vérifier votre éligibilité auprès de votre conseiller référent (France travail, Mission locale, RSA, assistant social.) Sous la res",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DHJV"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "273474c5e6d853e2",
    "title": "Responsable Activation Commerciale et Marketing clients",
    "company": "AkzoNobel",
@@ -57256,34 +58897,6 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=8c6b9779198a8c85"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "5656d71e5c3c6fa7",
-   "title": "Assistante administrative et commerciale (H/F)",
-   "company": "WBP AUDIT",
-   "location": "Saint-Germain-en-Laye, A8, France",
-   "city": "Saint-Germain-En-Laye",
-   "region": "paris",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "assistant"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "assistant_role"
-   ],
-   "score": 10,
-   "date_posted": "2026-12-01",
-   "salary": "2,200–2,700 EUR/monthly",
-   "description_snippet": "Noticee est une jeune PME en croissance de 30 collaborateurs dont les bureaux sont à St Germain en Laye. Noticee est spécialiste de la vérification réglementaire dans les domaines du bâtiment et des transports liés au Certificats d’Economies d’Energie (CEE) et à ce titre est un acteur de la lutte contre la fraude. **Vous** avez des qualités relationnelles et organisationnelles. Vous êtes à l’aise ",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=4baa040bb01a1959"
     }
    ],
    "first_seen": "2026-12-02"
@@ -57590,6 +59203,39 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "5b748ab572aa93ed",
+   "title": "Customer Experience (CX) & Satisfaction Manager",
+   "company": "Evaneos",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "csat",
+    "customer satisfaction",
+    "nps"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-11-26",
+   "salary": null,
+   "description_snippet": "Customer Experience (CX) & Satisfaction Manager **You may be a great fit for this position if:** * You have 5 to 7 years of experience in B2C Customer Insights, B2C Customer Experience, or a satisfaction-focused analytical role, ideally within a marketplace, travel, or services environment. * You've already designed, rolled out, and analyzed customer satisfaction surveys at scale, with a track rec",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/evaneos/jobs/customer-insights-satisfaction-manager_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "e68c967bd6c817d1",
    "title": "CDD 6 mois : Customer Success Manager bilingue EN/FR",
    "company": "NUMA",
@@ -57613,6 +59259,62 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/numa/jobs/customer-success-manager_paris_NUMA_x89JJdA"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e1183b9cf4e6ca9a",
+   "title": "Junior Consultant - China & Asia",
+   "company": "WITH",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "taiwan_apac"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international",
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-11-04",
+   "salary": null,
+   "description_snippet": "Junior Consultant - China & Asia * A degree in Business Administration or Management, Digital Marketing, Communications, or a related field. * Under 2 years of experience in a digital or e-commerce role, either in an agency or on the client side, through internships or an entry-level position. * Strong interest in digital & emerging technologies. Experience or successful projects in this domain ar",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/with/jobs/junior-consultant-china-asia_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "2415bbe71a6113dc",
+   "title": "CRM Spécialist (N/F/H)",
+   "company": "Leboncoin",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "crm"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 10,
+   "date_posted": "2026-10-06",
+   "salary": null,
+   "description_snippet": "CRM Spécialist (N/F/H)",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/leboncoin/jobs/crm-specialist-n-f-h_paris_LEBON_88pMox"
     }
    ],
    "first_seen": "2026-12-02"
@@ -67443,6 +69145,186 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "ad883fe38d79c347",
+   "title": "Chef de produit F/H",
+   "company": "Groupe Loste",
+   "location": "Bédée, A2, France",
+   "city": "Bedee",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "veille concurrentielle"
+   ],
+   "bonus_tags": [],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**L'entreprise** ---------------- LOSTE est un acteur incontournable des circuits alimentaires de proximité qui **fabrique, commercialise et** **distribue des produits frais charcutiers et traiteurs haut de gamme,** de l’apéritif au dessert**,** à destination des professionnels **des métiers de bouche.** Son ambition : **défendre et sauvegarder chaque jour les savoir-faire artisanaux qui tendent à",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=20d640b6d50b7d2a"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "8449cdf3033e7280",
+   "title": "Responsable Marketing Opérationnel - Véhicules F/H",
+   "company": "KNDS",
+   "location": "Versailles, A8, France",
+   "city": "Versailles",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "positionnement",
+    "veille concurrentielle"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Description du poste** ------------------------ ### **Intitulé du poste** Responsable Marketing Opérationnel - Véhicules F/H ### **Description de la mission** Rejoindre KNDS France, c'est bien plus qu'intégrer une entreprise – c'est vivre une aventure humaine et professionnelle unique ! Nous sommes leader dans la conception, la production et le soutien de systèmes de combat terrestres, d'artille",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=bdafcd2a01aead86"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "6301f298651a59c5",
+   "title": "CDI - Responsable ligne de produit USV H/F",
+   "company": "Naval Group",
+   "location": "Ollioules, B8, France",
+   "city": "Ollioules",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "positionnement"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Organisation** ---------------- NAVAL GROUP Acteur international du naval de défense, Naval Group est partenaire des États dans la maîtrise de leur souveraineté maritime. Grâce à des savoir-faire et des moyens industriels exceptionnels, il conçoit, réalise, intègre, maintient en service et modernise des sous-marins, des navires de surface et des drones ainsi que leurs systèmes, leurs armes et le",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=fc380777362b31f4"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ae7557ba96952534",
+   "title": "Product Manager / Product Marketing Manager - Formation et Carrière (H/F)",
+   "company": "QUARKSUP",
+   "location": "75 - Paris 1er Arrondissement",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "go-to-market",
+    "gtm"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Pour accompagner la structuration de notre Product Operating Model, nous recrutons un(e) Product Manager / Product Marketing Manager senior (minimum 8 ans d'expérience) en CDI, en charge du périmètre Formation & Carrière. Rattaché(e) à la Direction Produit, tu es owner de bout en bout de ton périmètre : du cadrage du problème jusqu'à l'adoption réelle par nos clients. Tu travailles en triade avec ",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "http://app.mytalentplug.com/redirection.aspx?ojid=CtwlWla2Ta4BS0/3IzSWhA=="
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "340fe7b51f5d90e5",
+   "title": "Account Manager WMS (H/F)",
+   "company": "CRESCENDO LYON",
+   "location": "69 - GENAS",
+   "city": "69 - Genas",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "fidelisation"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": "Annuel de 38000.0 Euros à 42000.0 Euros",
+   "description_snippet": "Crescendo Lyon Brotteaux, Agence d'Emploi Tertiaire et Cadres, recrute pour le compte de son client, un Account Manager WMS H/F. Notre client est un acteur international de référence dans les solutions de logistique industrielle. Il développe, au sein de sa division logicielle, des solutions innovantes de gestion d'entrepôts (WMS, WES, WCS) permettant aux entreprises d'optimiser leurs flux logisti",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DPBF"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "41eafd94a0a4ae54",
+   "title": "CUSTOMER ACCOUNT MANAGER (F/H)",
+   "company": "",
+   "location": "76 - Gonfreville-l'Orcher",
+   "city": "76 - Gonfreville-L'Orcher",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "crm"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Nous recherchons pour le compte de notre client, groupe spécialisé dans l'aéronautique, un profil Customer Account Manager (H/F). Vos principales missions sont les suivantes : - Traiter et répondre aux diverses sollicitations clients (par email, CRM et utilisation des portails clients spécifiques) - Recevoir et enregistrer les commandes clients via les différents outils informatiques (ERP/EDI, por",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.directemploi.com/candidatOffre/57245665?utm_source=pole-emploi&utm_medium=referral&utm_campaign=Pôle-Emploi"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "fad445fe066e9431",
    "title": "Paid Search Program & Delivery Owner",
    "company": "Hilti Group",
@@ -67659,6 +69541,34 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "17ffcfadbb772c4f",
+   "title": "Gestion d'appel d'offre et marketing digital (H/F)",
+   "company": "SM CONSTRUCTION",
+   "location": "973 - CAYENNE",
+   "city": "973 - Cayenne",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "sea"
+   ],
+   "bonus_tags": [],
+   "score": 8,
+   "date_posted": "2026-11-30",
+   "salary": "Mensuel de 3000.0 Euros à 3500.0 Euros",
+   "description_snippet": "Nous recherchons un(e) chargé(e) d'affaires marketing d'appel d'offre et Chargé(e) marketing. MISSION PRINCIPALE: Développer le chiffre d'affaires de l'entreprise en se concentrant prioritairement sur la conquête des marchés publics et privés via les appels d'offres, tout en menant des actions commerciales et marketing complémentaires pour construire la notoriété et les références de SM CONSTRUCTI",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZMVV"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "c80fdbc145f6e719",
    "title": "Assistant Communication & Événementiel H/F",
    "company": "Hellowork",
@@ -67714,7 +69624,7 @@
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=0fa1fdd892f4072f"
+     "url": "https://fr.indeed.com/viewjob?jk=e8637728c36dc08e"
     }
    ],
    "first_seen": "2026-12-01"
@@ -69262,7 +71172,7 @@
    "score": 8,
    "date_posted": "2026-11-24",
    "salary": null,
-   "description_snippet": "Account Manager H/F <p><u>Ce poste est fait pour vous si :</u></p><ul><li>Vous avez 1 à 2 expériences réussies en vente ou en gestion de comptes, idéalement en SaaS B2B.</li><li>Vous avez <strong>l'esprit chasseur</strong> et savez développer un parc existant.</li><li>Vous êtes <strong>diplomate</strong> : vous savez désamorcer une situation tendue et en faire une opportunité.</li><li>Vous faites ",
+   "description_snippet": "Account Manager H/F <p><u>Ce poste est fait pour vous si :</u></p><ul><li>Vous combinez culture business, sens du client et appétence pour l’IA afin d’identifier de nouveaux leviers de croissance.​</li><li>Curieux(se) et pragmatique, vous savez transformer de nouveaux usages en valeur concrète pour vos clients.​</li><li>Vous avez 1 à 2 expériences réussies en vente ou en gestion de comptes, idéale",
    "sources": [
     {
      "name": "Welcome to the Jungle",
@@ -72138,6 +74048,36 @@
    "first_seen": "2026-11-11"
   },
   {
+   "id": "b57eef9c2818fcd9",
+   "title": "Influence Assistant Talent Manager",
+   "company": "The Lyfe Influence",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "reseaux sociaux"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Influence Assistant Talent Manager **Expérience et qualités :** * Vous avez une première expérience en agence d'influence * Vous êtes étudiant d'une école de communication, commerce ou équivalent universitaire * Vous maîtrisez parfaitement les réseaux sociaux * Organisé(e) et multitâche * Doté d’une belle plume, votre orthographe est impeccable * Vous êtes à l’aise à l’oral et dans les relations h",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/the-lyfe-influence/jobs/talent-manager-influence_paris"
+    }
+   ],
+   "first_seen": "2026-11-10"
+  },
+  {
    "id": "e45d62d5bf8db4a9",
    "title": "Expert(e) en Marketing Automation & IA H/F",
    "company": "Plus que pro",
@@ -72339,36 +74279,6 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/younited-credit/jobs/growth-marketing-manager-btob-f-h_paris_YOUNI_YXDbJzx"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "b57eef9c2818fcd9",
-   "title": "Influence Assistant Talent Manager",
-   "company": "The Lyfe Influence",
-   "location": "Paris",
-   "city": "Paris",
-   "region": "paris",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "assistant"
-   ],
-   "skills": [
-    "reseaux sociaux"
-   ],
-   "bonus_tags": [
-    "assistant_role"
-   ],
-   "score": 8,
-   "date_posted": "2026-11-16",
-   "salary": null,
-   "description_snippet": "Influence Assistant Talent Manager **Expérience et qualités :** * Vous avez une première expérience en agence d'influence * Vous êtes étudiant d'une école de communication, commerce ou équivalent universitaire * Vous maîtrisez parfaitement les réseaux sociaux * Organisé(e) et multitâche * Doté d’une belle plume, votre orthographe est impeccable * Vous êtes à l’aise à l’oral et dans les relations h",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/the-lyfe-influence/jobs/talent-manager-influence_paris"
     }
    ],
    "first_seen": "2026-11-10"
@@ -74841,7 +76751,7 @@
    "score": 6,
    "date_posted": "2026-12-02",
    "salary": null,
-   "description_snippet": "**Altays** Avec 25 ans d'expérience, nous sommes un acteur SIRH français reconnu auprès des ETI et des Grands Comptes. Au programme cette année, des recrutements pour accompagner notre croissance à Paris et Laval. Quelques mots pour décrire notre activité : Nos 600 clients (SNCF, LVMH, EDF, E. Leclerc, Mondial Relay, ...) bénéficient d'une offre adaptée à leurs besoins, tout en restant au coeur de",
+   "description_snippet": "**Altays** Avec **25 ans d'expérience**, nous sommes un acteur **SIRH français** reconnu auprès des ETI et des Grands Comptes. Au programme cette année, des recrutements pour accompagner notre croissance à Paris et Laval. Quelques mots pour décrire notre activité : Nos 600 clients (SNCF, LVMH, EDF, E. Leclerc, Mondial Relay, ...) bénéficient d'une offre adaptée à leurs besoins, tout en restant au ",
    "sources": [
     {
      "name": "Indeed",
@@ -74961,6 +76871,370 @@
     {
      "name": "France Travail",
      "url": "https://www.handicap-job.com/recherche/detail/oid/6733969/data-management-intern-fh-janvier-2027.html"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1da252f00fd49ae5",
+   "title": "Chef de Produit Marketing H/F",
+   "company": "REGILAIT",
+   "location": "Saint-Martin-Belle-Roche, BFC, France",
+   "city": "Saint-Martin-Belle-Roche",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "*Avec plus de 70 ans d’expérience, REGILAIT, filiale des deux premières entreprises coopératives laitières françaises, est le leader incontesté du marché des laits en poudre et un intervenant majeur sur le marché des laits concentrés et des laits infantiles. REGILAIT exporte dans plus de 60 pays dans le monde.* Au sein du service Grand Export, le Chef de Produit Marketing Export assure la gestion ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=f4efdce6d36f16c8"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "372a75737a6b87fa",
+   "title": "Chef de Produit Digital Equipment & Digital Labs Straumann Group France H/F",
+   "company": "Straumann Group",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "positionnement"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Dans le cadre de notre ambition de renforcer notre leadership sur le marché de la dentisterie numérique, nous recherchons un(e) Brand Manager Digital pour piloter le développement et la performance de notre portefeuille de solutions digitales sur le marché français. Rattaché(e) à la Head of Product Management, le/la Brand Manager Digital est responsable de la définition et de l'exécution de la str",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=a9eed99d97fde8c5"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "4c83c3248c1a8228",
+   "title": "CHEF DE PRODUIT CHIMIE – ENTRETIEN & HYGIÈNE (AIDES AUDITIVES) H/F",
+   "company": "MG DÉVELOPPEMENT",
+   "location": "Mauguio, O, France",
+   "city": "Mauguio",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": "30,000–40,000 EUR/yearly",
+   "description_snippet": "**PRÉSENTATION DE L’ENTREPRISE :** Nous concevons, développons, fabriquons et livrons partout dans le monde des solutions d’entretien sur-mesure (hygiène et électronique) pour les aides auditives.Nous travaillons avec les principaux acteurs du marché au niveau mondial. Grâce à notre présence internationale (France, Pittsburgh-America et Singapour-APAC), nous pouvons satisfaire l’ensemble de nos cl",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=273baeb948bcd2f2"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "29368063857737c8",
+   "title": "Chef de produits marketing ORL (h/f)",
+   "company": "LABORATOIRES GILBERT",
+   "location": "Hérouville-Saint-Clair, N, France",
+   "city": "Herouville-Saint-Clair",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": "2,900–2,900 EUR/monthly",
+   "description_snippet": "Type de contrat : CDI Lieu de travail : Hérouville-Saint-Clair Statut : Agent de maîtrise/Bac +3/4 Rémunération : A PARTIR DE 2900.0 BRUT MENSUEL **Détail du poste** ------------------- Depuis plus de 120 ans, le groupe Gilbert s’appuie sur des valeurs fortes d’agilité, de proximité, d’exigence et de pérennité pour concevoir et proposer des solutions de santé respectueuses de l’humain et de son en",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=f890918664444717"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "49c9e31e3c0f1721",
+   "title": "AMD Business Development Manager",
+   "company": "Lenovo",
+   "location": "Rueil-Malmaison, A8, France",
+   "city": "Rueil-Malmaison",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "business_development"
+   ],
+   "skills": [
+    "pipeline"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "### **General Information** Req # WD00109278 Career area: Sales Country/Region: France State: Hauts-de-Seine City: Rueil-Malmaison Date: Wednesday, December 2, 2026 Working time: Full-time **Additional Locations**: * France - Hauts-de-Seine - Rueil-Malmaison ### **Why Work at Lenovo** We are Lenovo. We do what we say. We own what we do. We WOW our customers. Lenovo is a US$83 billion revenue globa",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=92f91606e41ece5e"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "57b88a9b269ded43",
+   "title": "Chef de Projet Digital et Data Marketing (F/H)",
+   "company": "CELIOS",
+   "location": "Puteaux, A8, France",
+   "city": "Puteaux",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [
+    "gestion de projet"
+   ],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Cher Candidat F/H, je m'appelle Tan et je suis ravi que vous ayez vu notre offre. Il n'y a pas de hasard, vous êtes au bon endroit pour découvrir votre prochaine aventure ! Suivez moi pour vous dire qui nous sommes mais aussi le contenu du poste qui peut vous attendre ! C'est parti ! Le Groupe Célios se focalise sur des expertises de haut niveau, pour satisfaire des clients multisectoriels de gran",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=bf673b997c8a766b"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b098b06f0dbf4d78",
+   "title": "Account manager (H/F)",
+   "company": "AkzoNobel",
+   "location": "Le Havre, N, France",
+   "city": "Le Havre",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Depuis 1792, nous fournissons des peintures et revêtements innovants qui ont vocation à mettre de la couleur dans la vie des gens et à protéger ce qui compte le plus pour eux. Notre portefeuille de marques internationales, notamment Dulux, International, Sikkens et Interpon, a la confiance de nos clients à travers le monde. Nous opérons dans plus de 150 pays et nous utilisons notre expertise pour ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=d4269ae2ffcc53cc"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ea16aaa1003822ff",
+   "title": "account manager (f/h) - aix-en-provence",
+   "company": "Randstad",
+   "location": "Aix-en-Provence, B8, France",
+   "city": "Aix-En-Provence",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "détails de l'offre Randstad Digital est un partenaire technologique de référence qui facilite la transformation digitale des entreprises en fournissant des talents, des capacités de production et des solutions packagées dans des domaines spécialisés. Notre expertise vous permet de renforcer votre équipe, tout en vous mettant en relation avec des professionnels qualifiés dans le monde entier qui s'",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=026b60db89cd1920"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "94be83c735d4bfbe",
+   "title": "Key Account Manager en Logistique H/F - (CDI) - Flins (78)",
+   "company": "Gojob",
+   "location": "Flins-sur-Seine, A8, France",
+   "city": "Flins-Sur-Seine",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "fidelisation"
+   ],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Implanté en France et aux Etats-Unis, Gojob est le pionnier du recrutement par l’IA. **Notre mission** : Développer de l’innovation de pointe pour rendre le marché du travail plus fluide et accessible, et accompagner chaque individu avec dignité. Chez Gojob, “We staff instantly, at scale and with care”. Membre de la promotion French Tech 120 (FT120) depuis 2021 & élue au **Next 40 en 2025**, deux ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=7053fc890da74ebc"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "493fa1472692a23f",
+   "title": "Gestionnaire Grands Comptes (ADV) (H/F)",
+   "company": "SYNCHRO DIFFUSION",
+   "location": "Saint-Barthélemy-d'Anjou, B5, France",
+   "city": "Saint-Barthelemy-D'Anjou",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": "28,000–30,000 EUR/yearly",
+   "description_snippet": "**#À propos de nous** Filiale de Mobivia (Norauto, Carter Cash, Midas …), **Synchro Diffusion** est une PME de 80 collaborateurs basée à Saint Barthélemy d’Anjou (Angers / 49), en Espagne (Madrid) et en Asie. Nous sommes spécialisés dans la distribution d'équipements, d'accessoires et de services associés aux professionnels. La satisfaction de nos clients est au cœur de notre métier. Nous les acco",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=28f2036b7d7510ac"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e34f3ddb3741131b",
+   "title": "Chef de produit F/H",
+   "company": "LOSTE",
+   "location": "Bédée",
+   "city": "Bedee",
+   "region": "other",
+   "work_mode": "hybrid",
+   "contract": "CDD",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Chef de produit F/H <ul> <li>Vous &ecirc;tes issu(e) d'une formation sup&eacute;rieure en marketing,</li> <li>Vous b&eacute;n&eacute;ficiez d&rsquo;une exp&eacute;rience de 8 ans sur des postes similaires, id&eacute;alement acquise dans l&rsquo;environnement&nbsp;<strong>agroalimentaire (industrie, grande distribution...)</strong>, ce qui vous permettra d'&ecirc;tre autonome sur votre poste,</li> ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/loste-tradi-france/jobs/chef-de-produit-traiteur-f-h_bedee"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b27c919443bb6d44",
+   "title": "Chef de produit marketing export (H/F)",
+   "company": "REGILAIT",
+   "location": "71 - ST MARTIN BELLE ROCHE",
+   "city": "71 - St Martin Belle Roche",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 35000.0 Euros - 13ème mois, prime vacances, intéressement...",
+   "description_snippet": "Avec plus de 70 ans d'expérience, REGILAIT, filiale des deux premières entreprises coopératives laitières françaises, est le leader incontesté du marché des laits en poudre et un intervenant majeur sur le marché des laits concentrés et des laits infantiles. REGILAIT exporte dans plus de 60 pays dans le monde. Au sein du service Grand Export, le Chef de Produit Marketing Export assure la gestion et",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DGJN"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "022aeca178d2e708",
+   "title": "Ingénieur en automatisme (H/F)",
+   "company": "",
+   "location": "59 - LAMBRES-LEZ-DOUAI",
+   "city": "59 - Lambres-Lez-Douai",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": "Mensuel de 4166.67 Euros",
+   "description_snippet": "3. Missions et responsabilités principales Automatisme et maintenance industrielle - Diagnostiquer et résoudre les dysfonctionnements complexes des équipements automatisés. - Programmer, modifier et optimiser les automates industriels (PLC). - Intervenir sur les interfaces homme-machine (IHM), les systèmes de supervision et les réseaux industriels. - Assurer un support technique auprès des équipes",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DCTB"
     }
    ],
    "first_seen": "2026-12-02"
@@ -75591,6 +77865,93 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "2dcf8c1214648843",
+   "title": "Technical Customer Success Manager",
+   "company": "Wake It Up",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "zendesk"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "Technical Customer Success Manager * Expérience de **+3 ans** dans un rôle similaire (support technique, customer experience, opérations), idéalement dans un environnement SaaS/éditeur logiciel. * Maîtrise avancée de **SQL Server** et des environnements Data. * Formation d’ingénieur ou expérience équivalente, de préférence dans la **supply chain** ou un environnement technique exigeant. * **Langue",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/wake-it-up/jobs/technical-customer-success-manager_paris_WIU_wJQl1DD"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "c0b8a570cb7f39ae",
+   "title": "Customer Success Manager B2B (H/F/X) - Études satisfaction client",
+   "company": "WizVille",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "satisfaction client"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "Customer Success Manager B2B (H/F/X) - Études satisfaction client * Diplômé.e de bac +5 en management, e-business, relation client, marketing ou assimilé * Au moins 3 ans d'expérience en tant que chargé.e d’études en institut d’études ou CSM chez un éditeur logiciel SaaS ou assimilé, idéalement dans le domaine de la relation client, de la satisfaction client ou du marketing * Français : courant * ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/wizville/jobs/customer-success-manager-b2b-h-f-x_paris_WIZVI_eZQzwrL"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "44a0abd5b05209bc",
+   "title": "Analyste CTI expérimenté(e) - Cybersécurité - Toulouse",
+   "company": "Sopra Steria",
+   "location": "Colomiers",
+   "city": "Colomiers",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-11-28",
+   "salary": null,
+   "description_snippet": "Analyste CTI expérimenté(e) - Cybersécurité - Toulouse <p>Diplômé(e) d’une école d’Ingénieur ou équivalent, vous justifiez d<strong>’au moins 3 à 4 ans d’expériences (hors expériences stage et alternance)</strong> dans le domaine de la gestion de la menaces cyber CTI, et plus particulièrement sur les thématiques de détection SOC.</p><p><strong>Votre profil</strong></p><ul><li>Diplômé(e) d&#39;une ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/analyste-cti-experimente-cybersecurite-toulouse_colomiers"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "38e74c2728d6b83d",
    "title": "ASSISTANT COMMUNICATION EXTERNE - REDACTEUR BRAND CONTENT (F/H)",
    "company": "SNCF Connect & Tech",
@@ -75717,8 +78078,8 @@
    "work_mode": "onsite",
    "contract": null,
    "categories": [
-    "marketing_produit",
-    "performance_marketing"
+    "performance_marketing",
+    "marketing_produit"
    ],
    "skills": [
     "kpi",
@@ -77884,6 +80245,34 @@
    "first_seen": "2026-11-24"
   },
   {
+   "id": "e3dacee52edd333e",
+   "title": "Responsable Mesure et Optimisation Marketing & Communication F/H",
+   "company": "Groupe Covéa",
+   "location": "Levallois-Perret, A8, France",
+   "city": "Levallois-Perret",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "roi"
+   ],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Description de l'entreprise** Le groupe mutualiste Covéa est un leader européen de l'assurance et de la réassurance. Covéa est un acteur financier solide et dynamique, premier assureur en automobile et habitation en France à travers ses trois marques MAAF, MMA, GMF et réassureur mondial de premier plan avec la marque PartnerRe. Acteur économique majeur des territoires, grâce à ses 25 000 collabo",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=a84454ba6f1e2e6e"
+    }
+   ],
+   "first_seen": "2026-11-23"
+  },
+  {
    "id": "f394f8a0aa97eca3",
    "title": "Key Account Manager",
    "company": "Agorastore",
@@ -79330,7 +81719,7 @@
    "skills": [],
    "bonus_tags": [],
    "score": 6,
-   "date_posted": "2026-11-30",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "Responsable Marketing Operations F/H <ul> <li dir=\"ltr\" aria-level=\"1\"> <p dir=\"ltr\" role=\"presentation\">Dipl&ocirc;m&eacute;(e) d&rsquo;une grande &eacute;cole de commerce ou d&rsquo;ing&eacute;nieur, ou d&rsquo;un parcours &eacute;quivalent.</p> </li> <li dir=\"ltr\" aria-level=\"1\"> <p dir=\"ltr\" role=\"presentation\">5 &agrave; 8 ans d&rsquo;exp&eacute;rience, id&eacute;alement dans un environnement",
    "sources": [
@@ -82082,6 +84471,36 @@
    "first_seen": "2026-11-10"
   },
   {
+   "id": "784df2019a7288fa",
+   "title": "Chef de projet Digital Asset Management [Luxe-Retail] H/F",
+   "company": "Adone Conseil",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Chef de projet Digital Asset Management [Luxe-Retail] H/F",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/adone/jobs/chef-de-projet-digital-asset-management-luxe-retail-h-f_paris_AC_qQxwop1"
+    },
+    {
+     "name": "Isarta",
+     "url": "https://isarta.fr/?job=77202"
+    }
+   ],
+   "first_seen": "2026-11-10"
+  },
+  {
    "id": "6012d696d8bb528e",
    "title": "Assistant Sales & Marketing",
    "company": "Extreme Agency",
@@ -82295,32 +84714,6 @@
     {
      "name": "Isarta",
      "url": "https://isarta.fr/?job=77213"
-    }
-   ],
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "784df2019a7288fa",
-   "title": "Chef de projet Digital Asset Management [Luxe-Retail] H/F",
-   "company": "Adone Conseil",
-   "location": "Paris (75)",
-   "city": "Paris",
-   "region": "paris",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "marketing_operations"
-   ],
-   "skills": [],
-   "bonus_tags": [],
-   "score": 6,
-   "date_posted": "2026-11-25",
-   "salary": null,
-   "description_snippet": "Chef de projet Digital Asset Management [Luxe-Retail] H/F",
-   "sources": [
-    {
-     "name": "Isarta",
-     "url": "https://isarta.fr/?job=77202"
     }
    ],
    "first_seen": "2026-11-10"
@@ -86604,6 +88997,116 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "d46a0cb63e8c2713",
+   "title": "Social Media Creative & Campaign Manager (H/F)",
+   "company": "LEGEND METAMEDIA",
+   "location": "Paris 17e, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": "35,000–43,000 EUR/yearly",
+   "description_snippet": "Dans le cadre de son expansion et du développement de nouveaux programmes et marques médias, LEGEND souhaite renforcer son équipe Social Media. LEGEND, média n°1 des podcasts en France avec une communauté de plus de 3,8 millions d'abonnés sur YouTube et les réseaux sociaux, recherche son/sa futur(e) Social Media Creative & Campaign Manager.Vous êtes créatif(ve), curieux(se), exigeant(e) et constam",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=222af25cff649394"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "56b0e971ba280e86",
+   "title": "🚀 Customer Success",
+   "company": "C'Evidentia",
+   "location": "Levallois-Perret",
+   "city": "Levallois-Perret",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "🚀 Customer Success Le profil qu'on cherche Ce qu'on regarde en premier, c'est **ton sens du service et ton sang-froid**. Le reste, on te l'apprend. Tu as **plus de 6 mois d'expérience au contact des clients** : service client, customer success, retail, centre d'appels… Tu es **à l'aise au téléphone comme à l'écrit**, et un client mécontent ne te fait pas perdre tes moyens. Tu es **rigoureux(se) et",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/c-evidentia/jobs/customer-success_levallois-perret"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b6852cb04e1badc7",
+   "title": "Customer Success Manager H/F",
+   "company": "TWC - Rosk x Brigad",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Customer Success Manager H/F * **2 à 4 ans d'expérience** minimum en **opérations**, **talent operations** ou **user facing**, idéalement en **start-up ou scale-up**. * Une première expérience en **gestion de projet** : savoir structurer un sujet, embarquer plusieurs équipes et tenir un planning. * Grande **adaptabilité** : à l'aise pour jongler entre run opérationnel, build et scalabilité. * Bon ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/brigad/jobs/customer-success-manager-h-f_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "fdc5873955d7000f",
+   "title": "Account Manager H/F",
+   "company": "HIWAY",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Account Manager H/F **Compétences clés** * Maîtrise des sujets financiers, fiscaux, sociaux et comptables * Excellent relationnel, goût prononcé pour le conseil et sens du service * Proactif, rigoureux, à l'aise dans un environnement digital en évolution rapide * Très bonne compréhension des sujets **comptables, financiers, fiscaux et sociaux** (expérience cabinet appréciée). * * * **🎓 Profil rech",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/hiway/jobs/gestionnaire-de-portefeuille-h-f_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "f8364fca9e842236",
    "title": "Commercial export F&L bio H/F – Europe",
    "company": "Prodiva 3s",
@@ -86885,6 +89388,33 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "b63a65c40521003e",
+   "title": "Cuisinier / Commis de cuisine",
+   "company": "DIMDAN MAIDAN",
+   "location": "Paris 2e, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-01",
+   "salary": "1,900–2,500 EUR/monthly",
+   "description_snippet": "**À propos du poste** L’enseigne de restauration Hongkongaise, nous recherchons un(e) cuisinier ou un(e) commis de cuisine passionné(e) par la gastronomie, intéressé(e) par la cuisine asiatique. Votre sens de l'organisation et votre capacité à travailler sous pression seront des atouts précieux. Au sein de notre cuisine, vous participerez à la préparation de nos spécialités hongkongaises, alliant ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=fd9e8b5768fee070"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "d3a94d01254c5ad6",
    "title": "Assistante du directeur - Direction de l'évènementiel H/F",
    "company": "Mairie de Saint-tropez",
@@ -86911,6 +89441,243 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=e8007c470ca54860"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9254f1f33e7674a2",
+   "title": "Customer Success Manager (H/F)",
+   "company": "Witco",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "Customer Success Manager (H/F)",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/monbuilding/jobs/customer-success-manager-h-f_paris_WITCO_mDkJNbw"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "349bbd5ab94ce4b9",
+   "title": "Customer Success Manager Mid Market",
+   "company": "Modjo",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-28",
+   "salary": null,
+   "description_snippet": "Customer Success Manager Mid Market",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/modjo/jobs/customer-success-manager-mid-market_paris_MODJO_yK118R9"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "bc72df474c60df1b",
+   "title": "Customer Success Manager (France) M/F/Mx",
+   "company": "Trustpair",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-27",
+   "salary": null,
+   "description_snippet": "Customer Success Manager (France) M/F/Mx",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/trustpair/jobs/customer-success-manager-france-m-f-mx_paris_TRUST_9pwVQJ0"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9804ac105ec96c54",
+   "title": "Key Account Manager Fournisseurs - Comptabilité F/H",
+   "company": "Safran",
+   "location": "Malakoff",
+   "city": "Malakoff",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-27",
+   "salary": null,
+   "description_snippet": "Key Account Manager Fournisseurs - Comptabilité F/H",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/safran/jobs/key-account-manager-fournisseurs-comptabilite-f-h_malakoff"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "f7f92d808f886a78",
+   "title": "Analyste CTI expérimenté(e) - Cybersécurité- Ile-de-France",
+   "company": "Sopra Steria",
+   "location": "Courbevoie",
+   "city": "Courbevoie",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-11-27",
+   "salary": null,
+   "description_snippet": "Analyste CTI expérimenté(e) - Cybersécurité- Ile-de-France <p><strong>Votre profil</strong></p><ul><li>Diplômé(e) d&#39;une école d&#39;ingénieurs ou équivalent, vous justifiez au de <strong><u> 5-6 ans au minimum</u></strong> <strong> d’expériences (<u>hors expériences stage et alternance</u>)</strong> dans le domaine de la gestion de la veille de la menaces (CTI) ou sur thématiques mêlant de la ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/sopra-steria/jobs/analyste-cti-experimente-cybersecurite-ile-de-france_courbevoie_SS_pOMoe2K"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9c44ef53d5816ef9",
+   "title": "Customer Success Manager (Key Accounts) - CDI - Paris - H/F/X",
+   "company": "Partoo",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-26",
+   "salary": null,
+   "description_snippet": "Customer Success Manager (Key Accounts) - CDI - Paris - H/F/X",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/partoo/jobs/customer-success-manager-key-accounts-cdi-paris-h-f-x_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "bc8a8f8c32b3122d",
+   "title": "Consultant Customer Success - Grands Comptes",
+   "company": "Lucca",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-24",
+   "salary": null,
+   "description_snippet": "Consultant Customer Success - Grands Comptes <p><b><strong>Avez-vous vu cette personne ?</strong></b><br><br><span>✔ Vous êtes diplômé(e) d’une grande école d’ingénieurs ou de commerce.</span><br><span>✔ Vous avez au moins une première expérience en gestion de projet (dans l’audit, la finance, le marketing, le conseil - management, IT, RH - ou autres domaines).</span><br><span>✔ Vous savez gérer p",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/lucca/jobs/consultant-customer-success-grands-comptes_paris_LUCCA_moJGk8Y"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "c63218ad361627f2",
+   "title": "CSM FR & Spain (Customer Success Manager)",
+   "company": "Loyoly",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-17",
+   "salary": null,
+   "description_snippet": "CSM FR & Spain (Customer Success Manager) * Tu as un très bon niveau de français et d'espagnol à l’oral et à l’écrit * Tu as une première expérience en Customer Success/Sales * Tu as un esprit entrepreneurial et tu aimes les défis * Tu es autonome, fiable, et tu n’hésites pas à communiquer sur les difficultés rencontrées * Tu as une fibre commerciale : vous savez identifier les besoins et proposer",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/loyoly/jobs/csm-junior-fr-spain-customer-success-manager_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "de756d727b32be4c",
+   "title": "CUSTOMER SUCCESS MANAGER – DÉPLOIEMENT SaaS SANTÉ (F/H)",
+   "company": "Euris",
+   "location": "Boulogne-Billancourt",
+   "city": "Boulogne-Billancourt",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-11-16",
+   "salary": null,
+   "description_snippet": "CUSTOMER SUCCESS MANAGER – DÉPLOIEMENT SaaS SANTÉ (F/H) Vous avez environ **3 à 5 ans d’expérience** dans l’accompagnement de clients et le déploiement de solutions SaaS, en tant que Customer Success Manager, consultant(e) fonctionnel(le), chef(fe) de projet client ou responsable de déploiement. Vous avez déjà travaillé chez un éditeur de logiciel ou dans un environnement digital et savez gérer pl",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/euris/jobs/customer-success-manager-deploiement-saas-sante-f-h_boulogne-billancourt"
     }
    ],
    "first_seen": "2026-12-02"
@@ -89607,6 +92374,34 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "ee5c075b032b926a",
+   "title": "CDI - Account Manager (retail) - H/F",
+   "company": "Médiaperformances",
+   "location": "Courbevoie",
+   "city": "Courbevoie",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "CDI - Account Manager (retail) - H/F Issu(e) d’une formation Bac +4/ 5 avec orientation Digital/ E commerce/Marketing/Commercial, vous bénéficiez d’une première expérience dans des postes à dimensions commerciale et digitale, avec idéalement une expérience réussie en tant que chef de projets, business développer, commercial dans la vente de solutions digitales, Category Manager, … Vous avez une bo",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/mediaperformances/jobs/cdi-account-manager-retail-h-f_courbevoie"
+    }
+   ],
+   "first_seen": "2026-11-24"
+  },
+  {
    "id": "f56422da3f3e5bb4",
    "title": "Partner Account Manager Défense H/F/N",
    "company": "OVHcloud",
@@ -89738,34 +92533,6 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=9b703452af119ace"
-    }
-   ],
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "ee5c075b032b926a",
-   "title": "CDI - Account Manager (retail) - H/F",
-   "company": "Médiaperformances",
-   "location": "Courbevoie",
-   "city": "Courbevoie",
-   "region": "paris",
-   "work_mode": "hybrid",
-   "contract": "CDI",
-   "categories": [
-    "account_management"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": 4,
-   "date_posted": "2026-11-25",
-   "salary": null,
-   "description_snippet": "CDI - Account Manager (retail) - H/F Issu(e) d’une formation Bac +4/ 5 avec orientation Digital/ E commerce/Marketing/Commercial, vous bénéficiez d’une première expérience dans des postes à dimensions commerciale et digitale, avec idéalement une expérience réussie en tant que chef de projets, business développer, commercial dans la vente de solutions digitales, Category Manager, … Vous avez une bo",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/mediaperformances/jobs/cdi-account-manager-retail-h-f_courbevoie"
     }
    ],
    "first_seen": "2026-11-24"
@@ -90228,7 +92995,7 @@
    "skills": [],
    "bonus_tags": [],
    "score": 4,
-   "date_posted": "2026-12-01",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "Customer Success Manager",
    "sources": [
@@ -90256,13 +93023,39 @@
     "international"
    ],
    "score": 4,
-   "date_posted": "2026-11-30",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "CDI - Account Manager Sport H/F ### Compétences relationnelles (Soft Skills) * Excellente aisance relationnelle et capacité à créer du lien avec des interlocuteurs de haut niveau (clubs, fédérations, directions marketing) * Forte sensibilité aux enjeux business du sport et à ses spécificités * Esprit analytique, rigueur et sens de l’organisation * Proactivité, autonomie et capacité à gérer plusieu",
    "sources": [
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/klox/jobs/account-manager-csm-musique-sport-culture-stage_paris"
+    }
+   ],
+   "first_seen": "2026-11-23"
+  },
+  {
+   "id": "ff145e945da5e49b",
+   "title": "Key Account Manager",
+   "company": "Rise Up",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Key Account Manager",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/rise-up/jobs/key-account-manager_paris"
     }
    ],
    "first_seen": "2026-11-23"
@@ -90422,32 +93215,6 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/innovorder/jobs/key-account-manager-h-f_paris_INNOV_w0K80W1"
-    }
-   ],
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "ff145e945da5e49b",
-   "title": "Key Account Manager",
-   "company": "Rise Up",
-   "location": "Paris",
-   "city": "Paris",
-   "region": "paris",
-   "work_mode": "hybrid",
-   "contract": "CDI",
-   "categories": [
-    "account_management"
-   ],
-   "skills": [],
-   "bonus_tags": [],
-   "score": 4,
-   "date_posted": "2026-11-24",
-   "salary": null,
-   "description_snippet": "Key Account Manager",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/rise-up/jobs/key-account-manager_paris"
     }
    ],
    "first_seen": "2026-11-23"
@@ -98371,6 +101138,32 @@
    "first_seen": "2026-11-05"
   },
   {
+   "id": "e0ab1d0c43dd789a",
+   "title": "Account Manager",
+   "company": "Rise Up",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Account Manager",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/rise-up/jobs/account-manager_paris_RU_ArLwAQd"
+    }
+   ],
+   "first_seen": "2026-11-04"
+  },
+  {
    "id": "e8c755982aff7652",
    "title": "Technical Account Manager – POS / Retail",
    "company": "JOBGLOBER",
@@ -98392,32 +101185,6 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/jobglober/jobs/technical-account-manager-pos-retail_paris"
-    }
-   ],
-   "first_seen": "2026-11-04"
-  },
-  {
-   "id": "e0ab1d0c43dd789a",
-   "title": "Account Manager",
-   "company": "Rise Up",
-   "location": "Paris",
-   "city": "Paris",
-   "region": "paris",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "account_management"
-   ],
-   "skills": [],
-   "bonus_tags": [],
-   "score": 4,
-   "date_posted": "2026-11-24",
-   "salary": null,
-   "description_snippet": "Account Manager",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/rise-up/jobs/account-manager_paris_RU_ArLwAQd"
     }
    ],
    "first_seen": "2026-11-04"
@@ -99336,6 +102103,143 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "7966118024e8a6d5",
+   "title": "Commercial & Customer Success Manager (H/F)",
+   "company": "Resavoice",
+   "location": "Nice, B8, France",
+   "city": "Nice",
+   "region": "other",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 2,
+   "date_posted": "2026-12-02",
+   "salary": "27,300–80,000 EUR/yearly",
+   "description_snippet": "**Commercial & Customer Success Manager (H/F)** *Tu aimes convaincre, comprendre les gens et voir tes clients réussir ? On devrait bien s'entendre !* *Resavoice recrute son prochain talent commercial !* Chez **Resavoice**, nous avons une conviction : la technologie doit simplifier le quotidien des professionnels de l'hôtellerie, pas le compliquer. **Notre mission ?** Accompagner les hôtels, réside",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=eb9c263eb1166cda"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "166717792b09cfd0",
+   "title": "Key Account Manager",
+   "company": "ASSA ABLOY Group",
+   "location": "Oust-Marest, HDF, France",
+   "city": "Oust-Marest",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Des portes ouvertes pour chacun, chaque jour** ASSA ABLOY, le leader mondial des solutions d'accès, recherche un.e Responsable Grands Comptes, dans le cadre du développement de l’activité OEM et Intégrateurs sur le marché français. Rejoignez notre équipe, et profitez d'une culture qui vous permet de construire une carrière dont vous pouvez être fier. **Que feriez-vous en tant que Key Account Man",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=d11021bdda14418c"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ea7d624b860ea9ce",
+   "title": "Hôtes/Hôtesses d'Accueil VIP (H/F)",
+   "company": "CITY ONE",
+   "location": "Courchevel, ARA, France",
+   "city": "Courchevel",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Entreprise** ============== Fondé en 1991 par Sophie Pécriaux, City One est aujourd’hui un groupe indépendant et leader des métiers de l’accueil. **Poste** ========= Nous recrutons \\*\\*3 profils d'accueil VIP\\*\\* pour une mission au sein d'un pop-up store d'un acteur prestigieux de la vente de produits de luxe de seconde main, situé à Courchevel. Nous recherchons des personnes ayant une excellen",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=6631c4fd6106e41d"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "8e4fdf9a5dfa1092",
+   "title": "Directeur Projet / Prod (Agence & Conseil) – Customer Success Manager",
+   "company": "Furious Squad",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Directeur Projet / Prod (Agence & Conseil) – Customer Success Manager **Nous recherchons une expertise métier, une personnalité et une envie d'évoluer. Pas nécessairement un Customer Success Manager.** ### Les indispensables * Tu justifies d'au moins 5 ans d'expérience au sein d'une agence de communication, d'une agence digitale, d'un cabinet de conseil ou d'une ESN, dans des fonctions de pilotage",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/furious-squad/jobs/directeur-projet-prod-agence-conseil-customer-success-manager_FS_rjm1WDZ"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b2cc7e9932c76d94",
+   "title": "Chef de Projet Digital et Data Marketing (H/F)",
+   "company": "CELIOS TECHNOLOGIES",
+   "location": "92 - Puteaux",
+   "city": "Puteaux",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [
+    "gestion de projet"
+   ],
+   "bonus_tags": [],
+   "score": 2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Contexte de la mission Au sein de la Direction des Systèmes d'Information (DSI) d'un groupe dans la banque et finance, le Chef de Projet Digital et Data Marketing (F/H) interviendra sur un projet stratégique du groupe pour le département Marketing. Le périmètre couvre : * L'ensemble des sites web publics du groupe. * L'intranet. * L'analyse des données marketing. Il sera chargé de coordonner diffé",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DPNZ"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "1be9324be44a7a74",
    "title": "Enterprise Customer Success Manager",
    "company": "Global-e",
@@ -100051,7 +102955,7 @@
    ],
    "bonus_tags": [],
    "score": 2,
-   "date_posted": "2026-11-30",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "Traffic Manager Senior - CDI - Paris ### Expérience * Tu as une expérience en agence de 2 à 5 ans * Tu as déjà mis en place une stratégie d'acquisition de A à Z * Tu es à l'aise dans la relation avec les annonceurs * Tu as un profil de consultant passionné par le digital * Tu as déjà géré des comptes en autonomie sur les différentes plateformes publicitaires ### Tu es la personne qu'il nous faut s",
    "sources": [
@@ -102371,6 +105275,61 @@
    "first_seen": "2026-11-02"
   },
   {
+   "id": "d166ab69c023d1df",
+   "title": "Marketing & Digital Project Manager H/F",
+   "company": "Malherbe Paris",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "At MALHERBE PARIS, we are an independent creative agency at the crossroads of art and commerce. Joining Malherbe means becoming part of a growing team, working on strategic, creative and digital projects for international luxury, beauty and cosmetics brands. The role combines strategic thinking, client consulting and operational project management. You will help brands address their marketing and ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=4b5776e6a7219d08"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "f2ed0753fb76892b",
+   "title": "Analyste CRM (IT) / Freelance",
+   "company": "AdHoc Consult",
+   "location": "Vélizy-Villacoublay, A8, France",
+   "city": "Velizy-Villacoublay",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "crm"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 0,
+   "date_posted": "2026-12-02",
+   "salary": "350–350 EUR/daily",
+   "description_snippet": "Dans le cadre d'un projet d'évolution de solutions CRM/PRM, nous recherchons un Analyste CRM IT pour accompagner notre client dans l'analyse des besoins métiers, la conception fonctionnelle et le suivi des évolutions applicatives. **Vos principales missions seront les suivantes :** Recueillir et analyser les besoins métiers. Concevoir et documenter les solutions fonctionnelles. Rédiger les spécifi",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=3c1f730f6065e75b"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "86b6f1432cae3f2d",
    "title": "Chef d'équipe logistique température dirigée",
    "company": "JD.com",
@@ -102479,6 +105438,58 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=3a71e85c2afd057b"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "53211f944c6ce993",
+   "title": "Customer Success Application (H/F)",
+   "company": "Hello Watt",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 0,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "Customer Success Application (H/F) * Étudiant·e en BTS, licence, master en école de commerce, d’ingénieur ou université, avec une appétence pour le produit et la relation utilisateur. * Excellente communication écrite et orale, capacité à synthétiser clairement des problèmes complexes. * Rigueur, autonomie, sens du détail. * Un plus : une première expérience en startup, relation client, produit ou",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/hello-watt/jobs/customer-success-h-f-stage_paris_HW_m8DMb1e"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "591ef171265339e6",
+   "title": "Customer success - rénovation énergétique (H/F)",
+   "company": "Hello Watt",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 0,
+   "date_posted": "2026-11-30",
+   "salary": null,
+   "description_snippet": "Customer success - rénovation énergétique (H/F) * Formation : Bac + 4 à Bac + 5, école de management, formation relation client... * Tu es empathique, pédagogue et à l’écoute : tu aimes rendre service et vulgariser des informations pour rassurer les clients. * Tu fais preuve de rigueur et d'une grande organisation pour gérer le suivi de plusieurs chantiers en parallèle. * Capable d’apprendre vite,",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/hello-watt/jobs/charge-e-de-relation-client-renovation-energetique_paris"
     }
    ],
    "first_seen": "2026-12-02"
@@ -104793,6 +107804,146 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "515fb2e0edfc2657",
+   "title": "Customer Success Manager Senior - Expert DSI (F/H)",
+   "company": "Abraxio",
+   "location": "Lyon",
+   "city": "Lyon",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -2,
+   "date_posted": "2026-11-27",
+   "salary": null,
+   "description_snippet": "Customer Success Manager Senior - Expert DSI (F/H) **Formation & expérience** * Idéalement Bac+5 avec minimum 10 ans d’expérience dans /ou au service d’une DSI: PMO, RSI, Chef de projet ou consultant IT / IS en ESN. * Bonne maîtrise des enjeux DSI : structuration budgétaire, portefeuille projets, ressources, contrats, reporting… **Compétences & savoir-être** * Très bonne maitrise d'Excel (pour l'i",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/abraxio/jobs/customer-success-manager-senior-expert-dsi-f-h_lyon"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9b81d7358ffd547b",
+   "title": "Senior Customer Success Manager",
+   "company": "Dawex",
+   "location": "Lyon",
+   "city": "Lyon",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -2,
+   "date_posted": "2026-11-26",
+   "salary": null,
+   "description_snippet": "Senior Customer Success Manager * Vous avez plus de 5 ans d’expérience en tant que Customer Success Manager chez un éditeur Enterprise software BtoB * Vous avez une appétence technique qui vous permet d’évoquer le produit et son environnement avec les clients et l’équipe Dawex * Vous savez conduire des analyses sous un angle business et présenter des recommandations convaincantes et claires, à la ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/dawex/jobs/senior-customer-success-manager_DAWEX_bgK6z8q"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "6d1bcc2b42021bad",
+   "title": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Antony (92) , ou Pérols (34) ou Aubagne (13) - ANT206",
+   "company": "Antea Group",
+   "location": "Antony",
+   "city": "Antony",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_project"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Antony (92) , ou Pérols (34) ou Aubagne (13) - ANT206 📘Formation / Expérience : * Bac +5 (ingénieur ou équivalent) en hydrogéologie ou ressources en eau * 5 à 10 ans d’expérience en hydrogéologie, avec une expertise terrain * Expérience en contextes internationaux appréciée 🎡 Compétences et qualités : * Vous possédez ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/antea-france/jobs/chef-de-projet-hydrogeologue-confirme-pour-la-direction-internationale-h-f-a-antony-92-ou-perols-34-ou-aubagne-13-ant206_antony_AG_ex78KWV"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "72920615805dc9f8",
+   "title": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Pérols (34) ou Aubagne (13) ou Antony (92) - ANT206",
+   "company": "Antea Group",
+   "location": "Montpellier",
+   "city": "Montpellier",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_project"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Pérols (34) ou Aubagne (13) ou Antony (92) - ANT206 📘Formation / Expérience : * Bac +5 (ingénieur ou équivalent) en hydrogéologie ou ressources en eau * 5 à 10 ans d’expérience en hydrogéologie, avec une expertise terrain * Expérience en contextes internationaux appréciée 🎡 Compétences et qualités : * Vous possédez un",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/antea-france/jobs/chef-de-projet-hydrogeologue-confirme-pour-la-direction-internationale-h-f-a-perols-34-ou-aubagne-13-ou-antony-92-ant206_montpellier_AG_5NxG9aD"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "a1a3c990f45d923f",
+   "title": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Aubagne (13), Pérols (34) ou Antony (92) - ANT206",
+   "company": "Antea Group",
+   "location": "Aubagne",
+   "city": "Aubagne",
+   "region": "other",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_project"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -2,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Aubagne (13), Pérols (34) ou Antony (92) - ANT206 📘Formation / Expérience : * Bac +5 (ingénieur ou équivalent) en hydrogéologie ou ressources en eau * 5 à 10 ans d’expérience en hydrogéologie, avec une expertise terrain * Expérience en contextes internationaux appréciée 🎡 Compétences et qualités : * Vous possédez une ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/antea-france/jobs/chef-de-projet-hydrogeologue-confirme-pour-la-direction-internationale-h-f-a-aubagne-13-perols-34-ou-antony-92-ant206_aubagne_AG_QDlWDp2"
+    }
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "1e2c2b27988b196e",
    "title": "CDI - Chef de projet Senior Technologie Foundry F/H",
    "company": "STMicroelectronics",
@@ -104925,90 +108076,6 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/isagri/jobs/directeur-d-offres-h-f_beauvais"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "6d1bcc2b42021bad",
-   "title": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Antony (92) , ou Pérols (34) ou Aubagne (13) - ANT206",
-   "company": "Antea Group",
-   "location": "Antony",
-   "city": "Antony",
-   "region": "other",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "international_project"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": -2,
-   "date_posted": "2026-10-30",
-   "salary": null,
-   "description_snippet": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Antony (92) , ou Pérols (34) ou Aubagne (13) - ANT206 📘Formation / Expérience : * Bac +5 (ingénieur ou équivalent) en hydrogéologie ou ressources en eau * 5 à 10 ans d’expérience en hydrogéologie, avec une expertise terrain * Expérience en contextes internationaux appréciée 🎡 Compétences et qualités : * Vous possédez ",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/antea-france/jobs/chef-de-projet-hydrogeologue-confirme-pour-la-direction-internationale-h-f-a-antony-92-ou-perols-34-ou-aubagne-13-ant206_antony_AG_7MaP0Gl"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "72920615805dc9f8",
-   "title": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Pérols (34) ou Aubagne (13) ou Antony (92) - ANT206",
-   "company": "Antea Group",
-   "location": "Montpellier",
-   "city": "Montpellier",
-   "region": "other",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "international_project"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": -2,
-   "date_posted": "2026-10-30",
-   "salary": null,
-   "description_snippet": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Pérols (34) ou Aubagne (13) ou Antony (92) - ANT206 📘Formation / Expérience : * Bac +5 (ingénieur ou équivalent) en hydrogéologie ou ressources en eau * 5 à 10 ans d’expérience en hydrogéologie, avec une expertise terrain * Expérience en contextes internationaux appréciée 🎡 Compétences et qualités : * Vous possédez un",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/antea-france/jobs/chef-de-projet-hydrogeologue-confirme-pour-la-direction-internationale-h-f-a-perols-34-ou-aubagne-13-ou-antony-92-ant206_montpellier_AG_Mb6g1eg"
-    }
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "a1a3c990f45d923f",
-   "title": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Aubagne (13), Pérols (34) ou Antony (92) - ANT206",
-   "company": "Antea Group",
-   "location": "Aubagne",
-   "city": "Aubagne",
-   "region": "other",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "international_project"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": -2,
-   "date_posted": "2026-10-30",
-   "salary": null,
-   "description_snippet": "Chef de Projet - Hydrogéologue confirmé pour la Direction Internationale (H/F) à Aubagne (13), Pérols (34) ou Antony (92) - ANT206 📘Formation / Expérience : * Bac +5 (ingénieur ou équivalent) en hydrogéologie ou ressources en eau * 5 à 10 ans d’expérience en hydrogéologie, avec une expertise terrain * Expérience en contextes internationaux appréciée 🎡 Compétences et qualités : * Vous possédez une ",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/antea-france/jobs/chef-de-projet-hydrogeologue-confirme-pour-la-direction-internationale-h-f-a-aubagne-13-perols-34-ou-antony-92-ant206_aubagne_AG_b8X7wwo"
     }
    ],
    "first_seen": "2026-12-01"
@@ -106021,7 +109088,7 @@
     "international"
    ],
    "score": -2,
-   "date_posted": "2026-11-23",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "Senior Customer Success Manager - Strategic Accounts F/H/X **Profil** **Expérience :** Vous disposez d’au moins 5 ans d’expérience en Customer Success, Account Management dans un environnement SaaS B2B, avec une expérience confirmée sur des comptes complexes ou stratégiques. Vous avez piloté des comptes Enterprise, développé des sponsors de direction et géré des situations complexes de rétention, ",
    "sources": [
@@ -106117,6 +109184,66 @@
     }
    ],
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "5f91eb671c2f12a2",
+   "title": "Director, Campaign Program Management",
+   "company": "Ubisoft",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": -4,
+   "date_posted": "2026-12-02",
+   "salary": null,
+   "description_snippet": "**Company Description** Ubisoft is a global leader in gaming with teams across the world creating original and memorable gaming experiences, from Assassin’s Creed, Rainbow Six to Just Dance and more. We believe diverse perspectives help both players and teams thrive. If you’re passionate about innovation and pushing entertainment boundaries, join our journey and help create the unknown! **Job Desc",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=f497a2ae95b00ef3"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "b02e61288ab2b620",
+   "title": "Head of Product M/F/Mx",
+   "company": "Trustpair",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "go-to-market",
+    "roadmap"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": -4,
+   "date_posted": "2026-12-02",
+   "salary": "85,000–98,000 EUR/yearly",
+   "description_snippet": "**Trustpair stops vendor fraud before it happens.** We're the automated vendor validation platform protecting 600+ enterprise companies worldwide. Since 2017, finance and procurement teams have used Trustpair to eliminate vendor fraud while reclaiming 90% of the time they once spent on manual checks. As vendor fraud grows more sophisticated, we stay ahead by combining deep expertise in financial c",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=dd18615839c72159"
+    }
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "2217f4900b345555",
@@ -106221,6 +109348,118 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/klint-consulting/jobs/chef-de-projet-crm-dynamics-confirme-h-f_levallois-perret"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e0b9ded6f350923c",
+   "title": "Senior Customer Success Manager - Mid Market",
+   "company": "Modjo",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": -4,
+   "date_posted": "2026-11-28",
+   "salary": null,
+   "description_snippet": "Senior Customer Success Manager - Mid Market",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/modjo/jobs/senior-customer-success-manager-mid-market_paris_MODJO_jKY9zQa"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "86a03afaa80eabee",
+   "title": "Senior Customer Success Manager",
+   "company": "Mercateam",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": -4,
+   "date_posted": "2026-11-24",
+   "salary": null,
+   "description_snippet": "Senior Customer Success Manager * 4+ years in B2B SaaS or consulting: you've configured, integrated and taken projects live yourself. You’re not afraid of complexity and can get your hands dirty if needed. It means understanding what deployment team does, what integrations and API are for example. * Experience in a plant (operations, CI, quality, HR/training, Supply). You understand manufacturing ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/mercateam/jobs/senior-customer-success-manager_paris_MERCA_k7Ap8w"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dfc5a8249eac2db8",
+   "title": "Consultant(e) Senior - Stratégie Marketing & Expérience Client (H/F)",
+   "company": "Thinkmarket",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -4,
+   "date_posted": "2026-11-19",
+   "salary": null,
+   "description_snippet": "Consultant(e) Senior - Stratégie Marketing & Expérience Client (H/F) Pour réussir dans ce poste : * Vous êtes diplômé(e) d’un Bac+5, idéalement en école de commerce ou d’ingénieur * Vous avez minimum 5 ans d’expérience post diplôme en cabinet de conseil ou au sein d’un grand compte * Vous avez une forte appétence pour les problématiques de **CX, Data, fidélisation, omnicanalité et performance busi",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/thinkmarket/jobs/consultant-senior-strategie-marketing-experience-client-h-f_paris"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "73b1c71a3e9adcc5",
+   "title": "Head of Marketing",
+   "company": "Swan",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit",
+    "performance_marketing"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": -4,
+   "date_posted": "2026-10-16",
+   "salary": null,
+   "description_snippet": "Head of Marketing **✨ You’re a great match if:** * You have 8+ years of experience in a marketing function including 2 years in payments * Already led a team (managed 4+ people), and are comfortable with people from different cultures and locations * Broad marketing experience including growth marketing, brand, content, events, product marketing * You are structured and execution-oriented, turning",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/swan/jobs/head-of-marketing_paris_SWAN_J19gPJg"
     }
    ],
    "first_seen": "2026-12-02"
@@ -106621,7 +109860,7 @@
     "international"
    ],
    "score": -4,
-   "date_posted": "2026-11-30",
+   "date_posted": "2026-12-02",
    "salary": null,
    "description_snippet": "CDI - Responsable de clientèle / Account Manager / Chef(fe) de Projet - Confirmé(e) - Secteur Éducation ### **Compétences relationnelles (Soft Skills) :** * Excellente aisance relationnelle, capacité à créer du lien avec des interlocuteurs de haut niveau * Sens de l’organisation, rigueur, créativité et esprit d’analyse * Proactivité, autonomie et capacité à gérer plusieurs projets en parallèle * E",
    "sources": [
