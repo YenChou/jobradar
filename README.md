@@ -126,7 +126,11 @@ uv pip install --python .venv/bin/python -r requirements.txt       # Windows：.
   訂閱「API Offres d'emploi v2」→ repo Settings → Secrets and variables → Actions
   設 `FT_CLIENT_ID`、`FT_CLIENT_SECRET`。沒設金鑰時這個來源自動跳過。
 - **排程延遲**：GitHub 的排程可能延遲 10–30 分鐘，屬正常現象。
-- **時間預算**：每個來源都有上限（合計最壞約 69 分鐘），`timeout-minutes: 75`（加了 HelloWork、Greenhouse、Lever 後餘裕變小，建議調到 85）。
+- **時間預算**：每個來源有自己的上限，另外整輪抓取有一個總上限（`main.py` 的 `RUN_BUDGET_MIN`，
+  預設 55 分鐘，也可以用環境變數 `RUN_BUDGET_MIN` 改）。各來源的上限會被「整輪還剩多少時間」截短，
+  時間不夠時排在後面的來源整個跳過（Actions 頁面會警告），所以不管加了多少來源，抓取最多就是 55 分鐘，
+  一定趕得上 workflow 的 `timeout-minutes: 75`，結果都會 commit。**來源在 `scrape_all()` 的順序就是優先順序。**
+  正常一輪約 20 分鐘。
   正常約 10 分鐘；會用到預算代表某個站在異常拖慢。
 - **來源被擋**：403／405／429／503 或挑戰頁（Cloudflare、DataDome）算「被擋」，
   該來源整組收工（判斷在 `net.blocked_reason`）。網站統計列會把它標成黃色的「被擋」，

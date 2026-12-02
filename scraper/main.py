@@ -31,6 +31,11 @@ LOCAL_MAX_AGE_H = 48   # 超過就不併：電腦好幾天沒開時，別把舊�
 # 這一輪併進來的本機資料 → {"generated_at", "count"}；main() 寫進 jobs.json 的 local_sources
 LOCAL_SOURCES: dict[str, dict] = {}
 RETENTION_DAYS = 30
+# 整輪抓取的時間上限（分鐘）。workflow 的 timeout-minutes 是 75：裝套件約 1 分鐘、
+# 分類與 commit 約 2 分鐘，留 55 分鐘給抓取，還有十幾分鐘的餘裕。
+# 時間不夠時，排在後面的來源會被縮短或跳過（來源的順序就是優先順序）。
+RUN_BUDGET_MIN = 55
+MIN_SOURCE_S = 60   # 剩不到這麼多秒就不開始下一個來源
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("chasse")
@@ -74,7 +79,8 @@ def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
 
     raw: list[dict] = []
     stats: dict[str, int] = {}
-    for name, fn in [
+    net.set_run_budget(float(os.environ.get("RUN_BUDGET_MIN", RUN_BUDGET_MIN)) * 60)
+    sources = [
         ("Indeed", lambda: indeed_jobspy.fetch(terms, hours_old, per_term)),
         ("Welcome to the Jungle", lambda: wttj.fetch(terms)),
         ("France Travail", lambda: france_travail.fetch(terms, max_days_old=max(1, hours_old // 24))),
@@ -90,14 +96,25 @@ def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
         ("Indeed SG", lambda: indeed_jobspy.fetch(sg_terms, hours_old, per_term, country="Singapore",
                                                   source="Indeed SG", country_code="SG", time_budget_s=240)),
         ("MyCareersFuture", lambda: mycareersfuture.fetch(sg_terms, hours_old)),
-    ]:
-        try:
-            batch = fn()
-        except Exception as e:  # 一個來源整組失敗也不中斷其他來源
-            log.error("%s 整體失敗: %s", name, e)
-            batch = []
-        stats[name] = len(batch)
-        raw += batch
+    ]
+    try:
+        for i, (name, fn) in enumerate(sources):
+            if net.run_remaining() < MIN_SOURCE_S:
+                skipped = [n for n, _ in sources[i:]]
+                log.warning("整輪時間預算用完，這些來源這輪跳過：%s", "、".join(skipped))
+                print(f"::warning title=時間預算用完::這輪跳過：{'、'.join(skipped)}", flush=True)
+                for n in skipped:
+                    stats[n] = 0
+                break
+            try:
+                batch = fn()
+            except Exception as e:  # 一個來源整組失敗也不中斷其他來源
+                log.error("%s 整體失敗: %s", name, e)
+                batch = []
+            stats[name] = len(batch)
+            raw += batch
+    finally:
+        net.set_run_budget(None)   # 只管抓取這一段；之後的分類、測試不受影響
 
     LOCAL_SOURCES.clear()
     local = local_apec()

@@ -102,16 +102,38 @@ def retry_call(fn, *, what: str, retries: int = RETRY_TOTAL):
                 time.sleep(wait)
 
 
+# 整輪的時間預算（main.scrape_all 設定）。每個來源自己的 Budget 也會被它截短：
+# 來源越加越多，各自的上限加起來早就超過 workflow 的 timeout-minutes，
+# 一旦整個 job 被 GitHub 砍掉，所有來源的結果都不會被 commit。
+# 有了整輪上限，最壞情況就固定是這個數字，不會隨來源數量變長。
+RUN_DEADLINE: float | None = None
+
+
+def set_run_budget(seconds: float | None) -> None:
+    """設定（或用 None 取消）整輪的時間上限。"""
+    global RUN_DEADLINE
+    RUN_DEADLINE = None if seconds is None else time.monotonic() + seconds
+
+
+def run_remaining() -> float:
+    """整輪還剩幾秒；沒設定上限時是無限大。"""
+    return float("inf") if RUN_DEADLINE is None else max(0.0, RUN_DEADLINE - time.monotonic())
+
+
 class Budget:
     """來源層級的時間預算。
 
     只在請求「之前」檢查的話，超出量等於一次請求的長度——而重試讓那個
     長度變成 WORST_CASE_S（約 92 秒），預算就形同虛設。所以 expired()
     預留一次最壞請求的邊際：時間不夠做完下一個請求就直接收工。
+
+    有整輪上限（RUN_DEADLINE）時，取兩者中較早的那個。
     """
 
     def __init__(self, seconds: float, *, margin: float = WORST_CASE_S):
         self.deadline = time.monotonic() + seconds
+        if RUN_DEADLINE is not None:
+            self.deadline = min(self.deadline, RUN_DEADLINE)
         self.margin = margin
 
     def expired(self) -> bool:
