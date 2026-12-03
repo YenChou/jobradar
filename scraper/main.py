@@ -251,6 +251,16 @@ def main() -> int:
                 if key not in tags and enrich.title_in_category(j.get("title", ""), tag["from_category"], cfg):
                     tags.append(key)
 
+    # Freelance 是新加的標籤：既有職缺用職稱與摘要補判（只補不刪），職稱寫 freelance 的合約也改成 Freelance
+    for key, tag in (cfg.get("bonus_tags") or {}).items():
+        if tag.get("from_contract") == "Freelance":
+            for j in jobs:
+                tags = j.setdefault("bonus_tags", [])
+                if key not in tags and enrich.freelance_hint(j.get("title", ""), j.get("description_snippet", ""), tag):
+                    tags.append(key)
+                    if enrich.FREELANCE_TITLE_PAT.search(norm(j.get("title", ""))):
+                        j["contract"] = "Freelance"
+
     # 英文JD 是新加的標籤：之前入庫的職缺沒判斷過，用存下來的摘要補判（只補不刪）。
     # 摘要只有 400 字，所以用較低的門檻（snippet_min_words）。
     en_tag = cfg.get("bonus_tags", {}).get("english_jd")
