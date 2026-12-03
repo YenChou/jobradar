@@ -34,7 +34,9 @@ HEADERS = {
     "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
 }
 PAGE_SIZE = 100
-TIME_BUDGET_S = 120
+# Budget 會預留一次最壞請求（約 92 秒）的邊際：設 120 秒時實際只剩約 28 秒，
+# 2026-12-03 那輪 23 個搜尋詞只跑了 7 個。每個詞約 2 秒（含 1 秒間隔），300 秒很夠。
+TIME_BUDGET_S = 300
 PAUSE_S = 1
 
 

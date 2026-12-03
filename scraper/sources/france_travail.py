@@ -26,14 +26,13 @@ HTTP = session()
 
 PAGE_SIZE = 150  # API 單次上限
 PAGES = 2
-TIME_BUDGET_S = 300
+# 搜尋詞已有一百多個（每個約 1.2 秒）。Budget 會預留一次最壞請求（約 92 秒）的邊際，
+# 實際可用的時間是這個數字減掉邊際。
+TIME_BUDGET_S = 420
 
-# origineOffre：1＝France Travail 自己收的職缺，2＝合作職缺網站轉來的（API 文件：
-# 「collectées par France Travail ou reçues des partenaires」）。APEC 自 2026-10-01 起
-# 擋掉 GitHub Actions 的機房 IP（DataDome），它的職缺若經合作管道進到 France Travail，
-# 透過這個有金鑰、有授權的官方 API 就拿得到——這不是繞過封鎖，是走對方同意的管道。
-# 預設查詢是否已含合作職缺沒有文件可查，所以兩種各查一次，用 id 去重。
-ORIGINS = (None, "2")
+# origineOffre：1＝France Travail 自己收的職缺，2＝合作職缺網站轉來的。一般查詢本來就含
+# 合作職缺（2026-10-07 實測：「CRM」43 筆中 16 筆是合作職缺；另查 origineOffre=2 只多約 5 筆），
+# 所以每個搜尋詞只查一次。APEC 不在合作網站裡，APEC 改由本機抓（scraper/local_apec.py）。
 
 TOKEN_URL = "https://entreprise.francetravail.fr/connexion/oauth2/access_token?realm=%2Fpartenaire"
 SEARCH_URL = "https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search"
@@ -54,29 +53,28 @@ def fetch(search_terms: list[str], max_days_old: int = 7) -> list[dict]:
     seen_ids: set[str] = set()
     origins: collections.Counter = collections.Counter()   # 職缺實際來自哪裡，寫進 log
     budget = Budget(TIME_BUDGET_S)
-    for term in search_terms:
-        for origine in ORIGINS:
+    for i, term in enumerate(search_terms):
+        if budget.expired():
+            # 只警告一次：以前在迴圈裡每個剩下的詞都印一行
+            log.warning("France Travail 時間預算用完，%r 之後的 %d 個搜尋詞跳過", term, len(search_terms) - i)
+            break
+        for page in range(PAGES):
             if budget.expired():
-                log.warning("France Travail 時間預算用完，%r 之後的搜尋詞跳過", term)
                 break
-            label = "合作職缺" if origine == "2" else "全部"
-            for page in range(PAGES):
-                if budget.expired():
-                    break
-                offers = _search(token, term, max_days_old, page, origine)
-                for o in offers:
-                    oid = o.get("id")
-                    if oid in seen_ids:
-                        continue
-                    seen_ids.add(oid)
-                    job = _to_job(o)
-                    origins[_origin_label(o)] += 1
-                    jobs.append(job)
-                log.info("France Travail %r（%s）p%d → %d 筆", term, label, page, len(offers))
-                time.sleep(1)
-                if len(offers) < PAGE_SIZE:
-                    break  # 不足一頁代表沒有下一頁
-    # 這行回答「APEC 的職缺有沒有經 France Travail 進來」
+            offers = _search(token, term, max_days_old, page)
+            for o in offers:
+                oid = o.get("id")
+                if oid in seen_ids:
+                    continue
+                seen_ids.add(oid)
+                job = _to_job(o)
+                origins[_origin_label(o)] += 1
+                jobs.append(job)
+            log.info("France Travail %r p%d → %d 筆", term, page, len(offers))
+            time.sleep(1)
+            if len(offers) < PAGE_SIZE:
+                break  # 不足一頁代表沒有下一頁
+    # 職缺來自 France Travail 自己還是哪個合作網站
     log.info("France Travail 職缺來源分布：%s", dict(origins.most_common()))
     return jobs
 
@@ -100,8 +98,7 @@ def _get_token(client_id: str, client_secret: str) -> str | None:
         return None
 
 
-def _search(token: str, term: str, max_days_old: int, page: int = 0,
-            origine: str | None = None) -> list[dict]:
+def _search(token: str, term: str, max_days_old: int, page: int = 0) -> list[dict]:
     lo = page * PAGE_SIZE
     params = {
         "motsCles": term,
@@ -109,8 +106,6 @@ def _search(token: str, term: str, max_days_old: int, page: int = 0,
         "sort": "0",  # 0=關聯度遞減（1=日期、2=距離）。新鮮度已由 publieeDepuis 把關
         "range": f"{lo}-{lo + PAGE_SIZE - 1}",
     }
-    if origine:
-        params["origineOffre"] = origine
     try:
         r = HTTP.get(
             SEARCH_URL,
