@@ -45,7 +45,7 @@ def classify(job: dict, cfg: dict) -> dict | None:
     bonus_tags, keep = _bonus_tags(text_n, cfg, desc_n, country)
 
     # 1) 硬性排除：Stage/Alternance 與針對其他國家市場的職缺
-    if excluded_title(clean_str(job.get("title")), cfg, requires_chinese=keep):
+    if excluded_title(clean_str(job.get("title")), cfg, requires_chinese=keep, country=country):
         return None
 
     # 2) 分類：職稱優先，職稱沒中用描述補判
@@ -95,6 +95,11 @@ def classify(job: dict, cfg: dict) -> dict | None:
     desc = clean_str(job.get("description"))
     # 公司名缺失時用 URL 當識別，避免不同公司同職稱被誤併
     company_key = clean_str(job.get("company")) or clean_str(job.get("url"))
+    # 國家要算進 id 與去重鍵：同公司、同職稱在巴黎和新加坡各開一個缺是常見的，
+    # 少了國家會被當成同一筆合併（歷史資料也以 id 覆寫）。法國維持原本的鍵，
+    # 既有職缺的 id 不變，瀏覽器裡的投遞狀態與封存才對得上。
+    if country != "FR":
+        company_key = f"{company_key}|{country}"
     return {
         "id": job_id(company_key, job.get("title", "")),
         "_dedupe_key": company_key,
@@ -208,11 +213,12 @@ def keep_regexes(tag: dict) -> list[re.Pattern]:
     return rx
 
 
-def excluded_title(title: str, cfg: dict, requires_chinese: bool = False) -> bool:
+def excluded_title(title: str, cfg: dict, requires_chinese: bool = False, country: str = "FR") -> bool:
     """職稱層級的硬性排除。也用在 main.py 清洗歷史資料，
     所以規則更新後，既有的 jobs.json 也會在下一次執行時被重新過濾。
 
-    requires_chinese：職缺明確要求中文時，職稱裡的中文地區國旗不算「海外市場」。"""
+    requires_chinese：職缺明確要求中文時，職稱裡的中文地區國旗不算「海外市場」。
+    country：職缺所在國家。職稱裡是自己國家的國旗（新加坡職缺標 🇸🇬）不算「海外市場」。"""
     title = clean_str(title)   # 來源可能給 NaN／None，下面有直接對字串做的比對
     title_n = norm(title)
 
@@ -232,12 +238,20 @@ def excluded_title(title: str, cfg: dict, requires_chinese: bool = False) -> boo
     mentions_fr = FR_FLAG in title or re.search(r"\bfrance\b|\bfrancais|\bfr\b", title_n)
     if not mentions_fr:
         for fl in FLAG_PAT.findall(title):
-            if fl != FR_FLAG and not (requires_chinese and fl in ZH_FLAGS):
+            if fl != FR_FLAG and fl != _flag(country) and not (requires_chinese and fl in ZH_FLAGS):
                 return True
         for kw in cfg.get("exclude_title_foreign", []):
             if re.search(rf"\b{re.escape(kw)}\b", title_n):
                 return True
     return False
+
+
+def _flag(country: str) -> str:
+    """國家碼 → 國旗 emoji（"SG" → 🇸🇬）：兩個 regional indicator 字元。"""
+    cc = (country or "").upper()
+    if len(cc) != 2 or not cc.isalpha():
+        return ""
+    return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in cc)
 
 
 def _detect_contract(raw: str, text_n: str) -> str | None:

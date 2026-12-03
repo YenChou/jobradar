@@ -143,6 +143,15 @@ def local_apec() -> dict | None:
     return {"generated_at": d["generated_at"], "jobs": d.get("jobs", [])}
 
 
+def history_keeps(j: dict, cfg: dict, cutoff: str, today: str) -> bool:
+    """歷史職缺留不留：30 天內，而且用「目前的」排除規則仍然不排除（規則更新即回溯生效）。
+    國家要帶進去：新加坡職缺職稱裡的 🇸🇬 不算海外市場，少了它會在下一輪被清掉。"""
+    return ((j.get("first_seen") or today) >= cutoff
+            and not enrich.excluded_title(j.get("title", ""), cfg,
+                                          requires_chinese="chinese" in (j.get("bonus_tags") or []),
+                                          country=j.get("country") or "FR"))
+
+
 def recompute_regions(jobs: list[dict], cfg: dict) -> None:
     """地區用目前的規則重算（巴黎近郊這類規則更新後，舊職缺不用等重抓就套用）。
     新加坡的職缺不套法國的地區規則；沒有 country 的是加新加坡之前的舊資料，都是法國。"""
@@ -230,12 +239,7 @@ def main() -> int:
 
     # 30 天過期下架 + 用「目前的」排除規則重新清洗歷史（規則更新即回溯生效）
     cutoff = (datetime.now(PARIS) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
-    jobs = [
-        j for j in history.values()
-        if (j.get("first_seen") or today) >= cutoff
-        and not enrich.excluded_title(j.get("title", ""), cfg,
-                                      requires_chinese="chinese" in (j.get("bonus_tags") or []))
-    ]
+    jobs = [j for j in history.values() if history_keeps(j, cfg, cutoff, today)]
 
     recompute_regions(jobs, cfg)
 

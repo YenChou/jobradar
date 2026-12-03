@@ -162,6 +162,33 @@ ok(jobs[0]["region"] == "singapore" and jobs[1]["region"] == "paris",
    "重算地區：新加坡的不動，法國的（含沒有 country 的舊資料）照法國規則")
 
 print()
+print("── 新加坡與法國的職缺不能混在一起 ──")
+def job(country, title="Business Development Manager", company="Decathlon"):
+    return enrich.classify({"title": title, "company": company, "location": "Singapore" if country == "SG" else "Paris",
+                            "description": "International clients, export.", "url": f"u-{country}",
+                            "source": "MyCareersFuture" if country == "SG" else "Indeed", "country": country}, cfg)
+fr_job, sg_job = job("FR"), job("SG")
+ok(fr_job["id"] != sg_job["id"], f"同公司同職稱，巴黎與新加坡是兩筆不同的職缺（id {fr_job['id']} / {sg_job['id']}）")
+merged = enrich.dedupe([job("FR"), job("SG")])
+ok(len(merged) == 2 and {m["region"] for m in merged} == {"paris", "singapore"},
+   f"去重不會把兩國的職缺併成一筆 → {len(merged)} 筆")
+ok(job("FR")["id"] == enrich.job_id("Decathlon", "Business Development Manager"),
+   "法國職缺的 id 跟以前一樣（瀏覽器裡的投遞狀態與封存還對得上）")
+
+print()
+print("── 職稱裡自己國家的國旗不算「海外市場」──")
+ok(sg("Business Development Manager 🇸🇬", "International clients.") is not None, "新加坡職缺標 🇸🇬 → 收")
+ok(not enrich.excluded_title("Account Manager 🇸🇬", cfg, country="SG"), "excluded_title：新加坡職缺的 🇸🇬 放行")
+ok(enrich.excluded_title("Account Manager 🇸🇬", cfg), "法國職缺標 🇸🇬 照樣排除（針對海外市場）")
+ok(enrich.excluded_title("Account Manager 🇩🇪", cfg, country="SG"), "新加坡職缺標 🇩🇪 照樣排除")
+sg_hist = {"title": "Account Manager 🇸🇬", "country": "SG", "first_seen": "2026-12-01", "bonus_tags": []}
+ok(main.history_keeps(sg_hist, cfg, "2026-11-01", "2026-12-03"), "歷史資料重新清洗時，新加坡職缺的 🇸🇬 也放行")
+ok(not main.history_keeps({**sg_hist, "country": "FR"}, cfg, "2026-11-01", "2026-12-03"),
+   "歷史資料：法國職缺標 🇸🇬 照樣清掉")
+ok(not main.history_keeps({**sg_hist, "first_seen": "2026-10-01"}, cfg, "2026-11-01", "2026-12-03"),
+   "歷史資料：超過 30 天照樣下架")
+
+print()
 print("全部通過 ✅" if not fail else f"{fail} 項失敗 ❌")
 
 
