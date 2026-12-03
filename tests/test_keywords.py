@@ -273,6 +273,53 @@ plain = run("Chargé de clientèle (H/F)", "Clientèle internationale.")["score"
 ok(run("Chargé de CRM (H/F)")["score"] < plain, "International Business 加分，同一天排在前面")
 ok(list(cfg["categories"])[0] == "international_business", "職類排第一（網站篩選也排第一）")
 
+# ── Freelance 標籤與合約 ──
+print()
+print("── Freelance ──")
+def fl(title, desc="", contract=None):
+    return enrich.classify({"title": title, "company": "A", "location": "Paris", "description": desc,
+                            "url": "u", "source": "Indeed", "contract": contract}, cfg)
+for t in ["freelance marketing", "mission freelance marketing", "traducteur chinois", "chinese translator"]:
+    ok(t in cfg["search_terms"], f"搜尋詞有 {t!r}")
+for title, desc, contract, why in [
+    ("Traffic Manager - Freelance (H/F)", "", None, "職稱寫 freelance"),
+    ("Chargé de CRM (H/F)", "", "freelance", "WTTJ 的合約欄位 freelance"),
+    ("Chargé de CRM (H/F)", "", "contract", "Indeed（JobSpy）的 contract"),
+    ("Chargé de CRM (H/F)", "", "LIB", "France Travail 的 LIB（libéral）"),
+    ("Chargé de CRM (H/F)", "Mission freelance de 6 mois, TJM selon profil.", None, "內文：mission freelance、TJM"),
+    ("Chargé de CRM (H/F)", "Statut auto-entrepreneur ou portage salarial.", None, "內文：auto-entrepreneur"),
+]:
+    r = fl(title, desc, contract)
+    ok(r is not None and "freelance" in r["bonus_tags"] and r["contract"] == "Freelance",
+       f"Freelance（標籤＋合約）：{why} → {r and (r['bonus_tags'], r['contract'])}")
+r = fl("Chargé de CRM (H/F)", "Nous travaillons avec des freelances et des agences.", "CDI")
+ok("freelance" not in r["bonus_tags"] and r["contract"] == "CDI", "只是提到跟 freelances 合作 → 不是接案")
+for desc in ["Cabinet spécialisé pour des postes en CDI et en freelance.",
+             "Nos clients (auto-entrepreneurs, TPE, PME, grands comptes)."]:
+    r = fl("Assistant commercial (H/F)", desc, "CDI")
+    ok(r is None or "freelance" not in r["bonus_tags"], f"招募套話、客戶類型不算接案：{desc}")
+r = fl("Product Marketing Specialist (CDD / freelance)", "", "full_time")
+ok(r["contract"] == "Freelance", "WTTJ 標 full_time 但職稱寫 freelance → 以職稱為準")
+ok(fl("Chargé de CRM (H/F)", "", "full_time")["contract"] == "CDI", "一般的 full_time 照舊是 CDI")
+ok(enrich.freelance_hint("Consultant CRM freelance", "", cfg["bonus_tags"]["freelance"])
+   and not enrich.freelance_hint("Chargé de CRM", "Avec nos freelances.", cfg["bonus_tags"]["freelance"]),
+   "既有職缺用職稱與摘要補判")
+
+print()
+print("── 中文翻譯 ──")
+for title, desc in [("Traducteur chinois-français (H/F)", ""), ("Traductrice freelance anglais/chinois", ""),
+                    ("Interprète mandarin", ""), ("Chinese Translator", ""),
+                    ("Localization Specialist - Chinese", ""), ("Sous-titreur chinois", ""),
+                    ("Traducteur (H/F)", "Traduction de documents techniques du chinois vers le français.")]:
+    r = fl(title, desc)
+    ok(r is not None and "translation" in r["bonus_tags"], f"收、掛中文翻譯：{title} → {r and r['bonus_tags']}")
+r = fl("Traductrice freelance anglais/chinois")
+ok({"translation", "freelance"} <= set(r["bonus_tags"]), "翻譯接案：中文翻譯＋Freelance 兩個標籤")
+for title, desc in [("Traducteur anglais-français", "Traduction juridique."), ("Interprète LSF", ""),
+                    ("Sign Language Interpreter - Chinese", "")]:
+    ok(fl(title, desc) is None, f"不收（沒有中文／手語）：{title}")
+ok("chinese_translation" in cfg["categories"], "中文翻譯用一個職類收進來（網站職類列不顯示，用標籤篩）")
+
 # ── 求職策略的目標職稱：只看職稱，不拿來做描述補判 ──
 print()
 print("── 求職策略的目標職稱 ──")

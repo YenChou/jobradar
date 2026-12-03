@@ -533,6 +533,66 @@ categories:
       - "hubspot"
       - "salesforce"
 
+  # 中文翻譯（不在網站的職類列顯示，用「中文翻譯」標籤篩）：翻譯、口譯、在地化、字幕、
+  # 審稿這類職缺，職稱或內文要有中文。Yen 母語中文、法英專業級，接案常見的工作。
+  # 翻譯職缺多半不屬於行銷職類，所以用一個職類把它收進來，再由 translation 標籤標示。
+  chinese_translation:
+    label: "中文翻譯"
+    title_only: true
+    title_keywords:
+      - "traduct"             # traducteur、traductrice、traduction
+      - "translat"            # translator、translation
+      - "interprete"          # interprète
+      - "interpreter"
+      - "interpretariat"
+      - "localisation"
+      - "localization"
+      - "localisateur"
+      - "localizer"
+      - "transcreation"
+      - "sous-titr"           # sous-titrage、sous-titreur
+      - "subtitl"
+      - "relecteur"
+      - "relectrice"
+      - "proofread"
+      - "post-edit"
+      - "linguist"
+      - "linguiste"
+    require_title:
+      - "chinois"
+      - "chinoise"
+      - "mandarin"
+      - "chinese"
+      - "cantonais"
+      - "cantonese"
+      - "zh"
+      - "中文"
+      - "華語"
+    require_text:
+      - "chinois"
+      - "chinoise"
+      - "mandarin"
+      - "chinese"
+      - "cantonais"
+      - "cantonese"
+      - "中文"
+    exclude_title:
+      - "langue des signes"   # 手語
+      - "lsf"
+      - "sign language"
+    skill_keywords:
+      - "trados"
+      - "memoq"
+      - "smartcat"
+      - "phrase"
+      - "crowdin"
+      - "sous-titrage"
+      - "subtitling"
+      - "localisation"
+      - "glossaire"
+      - "post-edition"
+      - "seo"
+
   # Assistant：入門的助理職（Assistant(e) marketing／communication、Marketing Assistant、
   # Assistant chef de produit、Assistant(e) commercial export⋯），也是第一份全職的常見入口。
   # 「assistant」也涵蓋 assistante、assistant(e)、assistant·e。
@@ -1195,6 +1255,45 @@ bonus_tags:
       - "chinese new year"
       - "cle anglaise"        # clé anglaise＝扳手
 
+  # Freelance：自由接案的職缺。三種來源：
+  # - 合約判斷成 Freelance（from_contract）：職稱寫 freelance，或來源的合約欄位是
+  #   freelance（WTTJ）、contract（Indeed）、LIB（France Travail 的 libéral）
+  # - 內文寫到接案的講法（skill_keywords，子字串）：只收「這個缺是接案」的片語，
+  #   不收單獨的 freelance——「nous travaillons avec des freelances」不代表這個缺是接案
+  freelance:
+    label: "Freelance"
+    from_contract: "Freelance"
+    skill_keywords:
+      # 不收「en freelance」：招募公司的套話「postes en CDI et en freelance」也會中
+      - "mission freelance"
+      - "missions freelance"
+      - "poste freelance"
+      - "contrat freelance"
+      - "statut freelance"
+      - "freelance mission"
+      - "freelance contract"
+      - "freelance position"
+      - "freelance basis"
+      - "statut d'independant"
+      - "statut independant"
+      # 要帶「statut」：「nos clients (auto-entrepreneurs, TPE, PME…)」講的是客戶，不是這個缺
+      - "statut auto-entrepreneur"
+      - "statut d'auto-entrepreneur"
+      - "statut auto entrepreneur"
+      - "statut micro-entrepreneur"
+      - "statut de micro-entrepreneur"
+      - "statut micro entrepreneur"
+      - "portage salarial"
+      - "tjm"
+      - "taux journalier"
+      - "daily rate"
+
+  # 中文翻譯：翻譯、口譯、在地化、字幕、審稿這類職缺，而且要中文（職類 chinese_translation，
+  # 規則見上面）。這類職缺不屬於行銷職類，靠這一類收進來；網站上用這個標籤篩。
+  translation:
+    label: "中文翻譯"
+    from_category: "chinese_translation"
+
   # 需法文：新加坡的職缺明確要求法文（Yen 在亞洲的特殊優勢）。
   # 只套用在新加坡的職缺（countries）：法國的職缺本來就要法文，標了也沒意義。
   # 跟「需中文」一樣會影響收不收：命中就收，即使不屬於任何職類。所以規則要嚴，
@@ -1540,6 +1639,22 @@ search_terms:
   - "international marketing coordinator"
   - "marketing international"
   - "international marketing"
+  # ── Freelance：行銷接案與中文翻譯接案 ──
+  - "freelance marketing"
+  - "mission freelance marketing"
+  - "freelance marketing digital"
+  - "freelance growth marketing"
+  - "freelance CRM"
+  - "consultant marketing freelance"
+  - "freelance traffic manager"
+  - "traducteur chinois"
+  - "traductrice chinois"
+  - "traduction chinois"
+  - "interprète chinois"
+  - "traducteur mandarin"
+  - "freelance traduction chinois"
+  - "chinese translator"
+  - "localisation chinois"
   # ── 其他（原本就有的詞）──
   - "coordinateur marketing"
   # 協調職（Coordinator 職類）：第一份全職的入口

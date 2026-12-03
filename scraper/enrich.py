@@ -23,6 +23,7 @@ ZH_FLAGS = frozenset({"\U0001F1E8\U0001F1F3", "\U0001F1F9\U0001F1FC", "\U0001F1E
 REMOTE_PAT = re.compile(r"\b(remote|teletravail|full remote|100% remote)\b")
 HYBRID_PAT = re.compile(r"\b(hybride|hybrid|teletravail partiel)\b")
 CONTRACT_PAT = re.compile(r"\b(cdi|cdd|interim)\b")
+FREELANCE_TITLE_PAT = re.compile(r"\bfree[- ]?lance\b|\bfreelancer\b")
 # Île-de-France 的郵遞區號（92100）、「(92)」、France Travail 的「92 - Boulogne-Billancourt」
 IDF_CODE_PAT = re.compile(r"\b(75|77|78|91|92|93|94|95)\d{3}\b|\((75|77|78|91|92|93|94|95)\)|^(75|77|78|91|92|93|94|95) - ")
 REUNION_PAT = re.compile(r"\b974\d{0,3}\b|reunion")   # Saint-Denis 也是留尼旺的首府
@@ -76,9 +77,15 @@ def classify(job: dict, cfg: dict) -> dict | None:
         score -= 8
 
     # 5) 合約：來源欄位優先，否則從文字判斷
-    contract = _detect_contract(clean_str(job.get("contract")), text_n)
+    contract = _detect_contract(clean_str(job.get("contract")), text_n, title_n)
+    if not contract and any(cfg["bonus_tags"].get(k, {}).get("from_contract") == "Freelance" for k in bonus_tags):
+        contract = "Freelance"   # 來源沒給合約、內文明講 mission freelance／TJM 的，合約也算 Freelance
     if contract:
         score += 4
+    # 合約判斷成 Freelance 的，也掛 Freelance 標籤（標籤可以跟其他篩選疊著用）
+    for key, tag in cfg.get("bonus_tags", {}).items():
+        if tag.get("from_contract") == contract and contract and key not in bonus_tags:
+            bonus_tags.append(key)
 
     # 6) 工作型態：來源欄位優先，否則從文字判斷；預設 onsite
     work_mode = clean_str(job.get("work_mode")) or _detect_work_mode(text_n) or "onsite"
@@ -133,6 +140,13 @@ def _in_category(cat: dict, title_n: str, desc_n: str, text_n: str) -> bool:
         # 描述補判：標題泛稱（如 "Marketing Specialist"）但描述明確時仍可歸類
         matched = sum(1 for kw in cat["title_keywords"] if kw in desc_n) >= 1 and "marketing" in text_n
     return matched
+
+
+def freelance_hint(title: str, snippet: str, tag: dict) -> bool:
+    """既有職缺補判 Freelance 標籤：職稱寫 freelance，或摘要裡有接案的片語。"""
+    t = norm(title)
+    s = f"{t} \n {norm(snippet)}"
+    return bool(FREELANCE_TITLE_PAT.search(t)) or any(kw in s for kw in tag.get("skill_keywords", []))
 
 
 def title_in_category(title: str, key: str, cfg: dict) -> bool:
@@ -240,11 +254,18 @@ def excluded_title(title: str, cfg: dict, requires_chinese: bool = False) -> boo
     return False
 
 
-def _detect_contract(raw: str, text_n: str) -> str | None:
+def _detect_contract(raw: str, text_n: str, title_n: str = "") -> str | None:
     """raw 必須是已經過 clean_str 的字串——pandas 的 pd.NA 連 `if raw:` 都會
-    拋 TypeError（boolean value of NA is ambiguous）。"""
+    拋 TypeError（boolean value of NA is ambiguous）。
+
+    Freelance 先判斷：職稱寫 freelance 的以職稱為準（WTTJ 常把 freelance 缺標成 full_time）；
+    來源欄位 WTTJ 是 "freelance"、Indeed（JobSpy）是 "contract"、France Travail 是 "LIB"（libéral）。"""
+    if FREELANCE_TITLE_PAT.search(title_n):
+        return "Freelance"
     if raw:
         r = norm(raw)
+        if re.search(r"freelance|independant|liberal|\bcontract\b|^lib$", r):
+            return "Freelance"
         if "cdi" in r or "full" in r or "permanent" in r:
             return "CDI"
         if "cdd" in r or "temporary" in r or "fixed" in r:

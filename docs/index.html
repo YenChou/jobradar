@@ -216,9 +216,12 @@
       <button class="chipbtn" data-g="contract" data-k="CDI" aria-pressed="false">CDI</button>
       <button class="chipbtn" data-g="contract" data-k="CDD" aria-pressed="false">CDD</button>
       <button class="chipbtn" data-g="contract" data-k="Intérim" aria-pressed="false">Intérim</button>
+      <button class="chipbtn" data-g="contract" data-k="Freelance" aria-pressed="false">Freelance</button>
     </div>
     <div class="row" id="row-tag"><span class="lbl">標籤</span>
       <button class="chipbtn" data-g="tag" data-k="chinese" aria-pressed="false" title="明確要求中文的職缺（不限職類，非行銷職缺也收）">需中文</button>
+      <button class="chipbtn" data-g="tag" data-k="freelance" aria-pressed="false" title="自由接案的職缺：合約是 freelance、職稱寫 freelance，或內文寫到 mission freelance／TJM／portage salarial／auto-entrepreneur">Freelance</button>
+      <button class="chipbtn" data-g="tag" data-k="translation" aria-pressed="false" title="翻譯、口譯、在地化、字幕、審稿這類要中文的職缺（不限行銷職類）">中文翻譯</button>
       <button class="chipbtn" data-g="tag" data-k="french" aria-pressed="false" title="新加坡的職缺明確要求法文（只標新加坡的職缺；不限職類，非目標職缺也收）">需法文</button>
       <button class="chipbtn" data-g="tag" data-k="international" aria-pressed="false" title="提到國際環境、英文或中國市場的職缺">國際</button>
       <button class="chipbtn" data-g="tag" data-k="english_jd" aria-pressed="false" title="職缺內文是用英文寫的（依內文判斷；沒有內文的職缺不判斷）">英文JD</button>
@@ -302,7 +305,8 @@ const CATS = {
   community: "Community",
   taiwan_apac: "Taiwan / APAC",
 };
-const BONUS = { video_content: "影音內容", chinese: "需中文", international: "國際", english_jd: "英文JD", assistant_role: "Assistant", french: "需法文" };
+const BONUS = { video_content: "影音內容", chinese: "需中文", international: "國際", english_jd: "英文JD", assistant_role: "Assistant", french: "需法文",
+                freelance: "Freelance", translation: "中文翻譯" };
 const MODES = { remote:"Remote", hybrid:"Hybride", onsite:"Présentiel" };
 
 // ---- localStorage（包 try/catch：私密視窗等情境會擋）----
