@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T18:04:06Z",
+ "generated_at": "2026-12-03T19:30:51Z",
  "source_stats": {
-  "Indeed": 4475,
-  "Welcome to the Jungle": 10678,
-  "France Travail": 455,
+  "Indeed": 4435,
+  "Welcome to the Jungle": 10679,
+  "France Travail": 462,
   "APEC": 0,
   "HelloWork": 0,
-  "Greenhouse": 5,
+  "Greenhouse": 4,
   "Lever": 2,
   "Isarta": 145,
   "Indeed SG": 923,
@@ -16,8 +16,8 @@
   "APEC": "HTTP 403（DataDome）；整組跳過，剩下 111 個搜尋詞不送"
  },
  "local_sources": {},
- "count": 4273,
- "new_today": 606,
+ "count": 4287,
+ "new_today": 620,
  "jobs": [
   {
    "id": "6dd63ca62cad09f7",
@@ -995,6 +995,46 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "b66386063dfc80bc",
+   "title": "Assistant Transaction Banking Sales H/F",
+   "company": "Crédit Agricole",
+   "location": "Montrouge, A8, France",
+   "city": "Montrouge",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "Freelance",
+   "categories": [
+    "international_business",
+    "assistant"
+   ],
+   "skills": [
+    "anglais",
+    "excel",
+    "export",
+    "import",
+    "international",
+    "multiculturel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role",
+    "freelance"
+   ],
+   "score": 32,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "**Description du poste** ------------------------ **Vous cherchez un stage avec une exposition commerciale et internationale ? Alors n'attendez plus et postulez !** **Vous rejoindrez la direction International Trade & Transaction Banking (ITB),** qui est la Banque de Transactions et du Commerce International. Elle regroupe les équipes de Banque Commerciale, Trade Finance, Financement Export et Glo",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=d310ba869dead866"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "9973b39ba6582363",
    "title": "Commercial sédentaire – Cellule Cotations H/F",
    "company": "DGS TRANSPORTS",
@@ -1735,6 +1775,38 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "2e0dff4b5653ecce",
+   "title": "Coordinateur(trice) de congrès médicaux internationaux H/F",
+   "company": "Europa Organisation",
+   "location": "Toulouse, O, France",
+   "city": "Toulouse",
+   "region": "west",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "Freelance",
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "multiculturel"
+   ],
+   "bonus_tags": [
+    "international",
+    "freelance"
+   ],
+   "score": 30,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "### **À propos de nous** Rejoignez une équipe experte et innovante dans une entreprise dynamique et réputée où vous pourrez exprimer tous vos talents ! Europa Organisation est le leader français de la formation et de l’information santé. Notre vocation ? **Contribuer au partage du savoir médical et scientifique. Nos métiers ? Organisateurs de congrès, éditeurs, animateurs de communautés, créateurs",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=31709537f453a3ff"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "32828a03f85f53f8",
    "title": "Chargé(e) de clientèle export H/F",
    "company": "TOYO INK EUROPE SPECIALTY CHEMICALS",
@@ -2356,8 +2428,8 @@
    "work_mode": "onsite",
    "contract": "Freelance",
    "categories": [
-    "international_business",
-    "assistant"
+    "assistant",
+    "international_business"
    ],
    "skills": [
     "excel",
@@ -3656,6 +3728,42 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=6fd3b198246ec1a4"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ffbddc9b60798348",
+   "title": "Assistant commercial Export (H/F)",
+   "company": "PONTHIER",
+   "location": "Objat, NA, France",
+   "city": "Objat",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant",
+    "business_development",
+    "international_business"
+   ],
+   "skills": [
+    "anglais",
+    "export",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 26,
+   "date_posted": "2026-12-03",
+   "salary": "24,000–28,000 EUR/yearly",
+   "description_snippet": "Défendre le fruit gourmand, sain et responsable est la mission que l’entreprise Ponthier s’est donnée. Ponthier s’engage à inspirer et à tirer inspiration de ses collaborateurs, producteurs, clients et partenaires. Les fruits transformés dans ses ateliers contribuent de manière durable au bien-être humain et à la préservation de la nature. Depuis 1946, dans ses ateliers en Corrèze, Ponthier transf",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=89782119a72a5c2a"
     }
    ],
    "first_seen": "2026-12-03"
@@ -5550,12 +5658,49 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "7cb57ea30251c1aa",
+   "title": "Responsable des Ventes Export - Nutrition Animale (H/F) Proximité Rennes (35)",
+   "company": "Lactalis",
+   "location": "Bourgbarré, A2, France",
+   "city": "Bourgbarre",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "anglais",
+    "import",
+    "international",
+    "multiculturel",
+    "negociation",
+    "salons"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 24,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "Avec plus de 50 ans d’expérience dans la transformation du lait et du sérum, Lactalis Ingredients a développé son expertise technologique et reste l’un des précurseurs de l’industrie des ingrédients laitiers. Avec ses 18 sites de production dans le monde entier, nos collaborateurs s’emploient à répondre aux enjeux d’une alimentation saine et accessible à tous. Chaque année, Lactalis Ingredients co",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=a6a2f1ec35791533"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "409f680c5a138aac",
    "title": "Assistant.e Commercial.e Réparations",
    "company": "Diehl Gruppe",
    "location": "Toulouse, O, France",
    "city": "Toulouse",
    "region": "west",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
@@ -8936,6 +9081,43 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "1c251816da276433",
+   "title": "Responsable services clients export (H/F)",
+   "company": "KAIHROS CONSULTING",
+   "location": "Contres, CVL, France",
+   "city": "Contres",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "anglais",
+    "export",
+    "sap"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 22,
+   "date_posted": "2026-11-30",
+   "salary": "45,000–55,000 EUR/yearly",
+   "description_snippet": "**A propos** ------------ Notre client est une entreprise française forte de plus de 1800 gourmands passionnés. Elle est aussi la marque préférée des français et a l'ambition de devenir un des leaders mondiaux dans son domaine. Son développement et sa croissance repose également sur une stratégie industrielle et commerciale qui vise à innover, à proposer des produits de qualité et à faire preuve d",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=10f42287cab19ed8"
+    },
+    {
+     "name": "France Travail",
+     "url": "https://www.jobposting.pro/emploi-2766736-120"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "59a1395d4b10a2d1",
    "title": "AREA SALES MANAGER FERMENTIS EMEA - INDUSTRIAL ACCOUNTS - SECTEUR BOISSONS FERMENTEES (H/F)",
    "company": "Lesaffre",
@@ -9314,6 +9496,7 @@
    "location": "Rennes, A2, France",
    "city": "Rennes",
    "region": "west",
+   "country": "FR",
    "work_mode": "remote",
    "contract": "CDI",
    "categories": [
@@ -12864,39 +13047,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "1c251816da276433",
-   "title": "Responsable services clients export (H/F)",
-   "company": "KAIHROS CONSULTING",
-   "location": "41 - Oisly",
-   "city": "41 - Oisly",
-   "region": "other",
-   "country": "FR",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "international_business"
-   ],
-   "skills": [
-    "anglais",
-    "export",
-    "sap"
-   ],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": 20,
-   "date_posted": "2026-12-01",
-   "salary": null,
-   "description_snippet": "Notre client est une entreprise française forte de plus de 1800 gourmands passionnés. Elle est aussi la marque préférée des français et a l'ambition de devenir un des leaders mondiaux dans son domaine. Son développement et sa croissance repose également sur une stratégie industrielle et commerciale qui vise à innover, à proposer des produits de qualité et à faire preuve d'agilité. L'entreprise dis",
-   "sources": [
-    {
-     "name": "France Travail",
-     "url": "https://www.jobposting.pro/emploi-2766736-120"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "a2a6435ff2d84bac",
    "title": "GESTIONNAIRE ACHAT",
    "company": "TEXDECOR",
@@ -13702,6 +13852,39 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/lacoste/jobs/intership-emea-sales-assistant_paris-16e-arrondissement"
+    }
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "bc8f28e8767c8c71",
+   "title": "Assistant(e) administratif(ve) et communication digitale - Organisme de formation - FREELANCE - 30h/mois - Distanciel - Landes (40)",
+   "company": "OPTIMADMIN",
+   "location": "Landes, NA, France",
+   "city": "Landes",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "remote",
+   "contract": "Freelance",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "canva",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "freelance",
+    "assistant_role"
+   ],
+   "score": 20,
+   "date_posted": "2026-12-01",
+   "salary": null,
+   "description_snippet": "OPTIMADMIN propose des services d'assistance administrative et comptable aux entreprises. **Description du poste** ------------------------ **Le poste** Un cabinet d'accompagnement des dirigeants et des entreprises, organisme de formation certifié Qualiopi, recherche un(e) assistant(e) pour prendre en charge le suivi administratif de ses dossiers de formation et la mise en forme de sa communicatio",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=968aba1d42f4cbcb"
     }
    ],
    "first_seen": "2026-12-02"
@@ -26431,6 +26614,7 @@
    "location": "Fontenay-sous-Bois, A8, France",
    "city": "Fontenay-Sous-Bois",
    "region": "paris",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
@@ -26921,6 +27105,73 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "51ba8f35ba312b13",
+   "title": "Assistant chef de produit (H/F)",
+   "company": "MANPOWER FRANCE",
+   "location": "69 - Lyon 7e Arrondissement",
+   "city": "69 - Lyon 7E Arrondissement",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "Intérim",
+   "categories": [
+    "marketing_produit",
+    "assistant"
+   ],
+   "skills": [
+    "reporting",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-03",
+   "salary": "Horaire de 14.2 Euros",
+   "description_snippet": "Manpower LYON PHARMA recherche pour son client, un acteur du secteur de l'Industrie pharmaceutique, un Assistant chef de produit à Lyon 7ème (H/F) Mission principale Gérer le surcroit d'activité lié au lancement des produits maladies rares, en soutenant l'équipe Marketing et Ventes de la BU Maladies rares dans l'ensemble des activités opérationnelles et administratives du lancement, afin d'assurer",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GCCV"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "29a5c2103033115f",
+   "title": "Assistant(e) commercial(e) ADV - Administration des ventes F/H - HAPPY JOB BORDEAUX",
+   "company": "HAPPY JOB BORDEAUX",
+   "location": "33 - Saint-Loubès",
+   "city": "33 - Saint-Loubes",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "Intérim",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "Pour le compte d'un acteur de l'agroalimentaire (boulangerie-pâtisserie industrielle), nous recherchons un(e) Assistant(e) commercial(e) ADV. Vous gérez les aspects administratifs du cycle de vente, de la commande jusqu'au suivi du paiement. Vous êtes l'interlocuteur(trice) des clients et des transporteurs, et vous travaillez en lien étroit avec les responsables commerciaux, la production, la qual",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://careers.werecruit.io/fr/happy-job/offres/assistante-commerciale-adv--administration-des-ventes-16bba6?utm_source=francetravail&utm_medium=job-board"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "cb884f63cfbc811a",
    "title": "ASSISTANT ADMINISTRATIF et de COMMUNICATION (H/F)",
    "company": "Association LA CARAVELLE",
@@ -27087,6 +27338,7 @@
    "location": "La Châtre, CVL, France",
    "city": "La Chatre",
    "region": "other",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
@@ -28188,8 +28440,9 @@
    "location": "Duttlenheim, GE, France",
    "city": "Duttlenheim",
    "region": "other",
+   "country": "FR",
    "work_mode": "onsite",
-   "contract": "CDI",
+   "contract": "Freelance",
    "categories": [
     "assistant"
    ],
@@ -28198,7 +28451,8 @@
     "suivi"
    ],
    "bonus_tags": [
-    "assistant_role"
+    "assistant_role",
+    "freelance"
    ],
    "score": 16,
    "date_posted": "2026-12-02",
@@ -28402,38 +28656,6 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=615da416fc6a32d3"
-    }
-   ],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "bc8f28e8767c8c71",
-   "title": "Assistant(e) administratif(ve) et communication digitale - Organisme de formation - FREELANCE - 30h/mois - Distanciel - Landes (40)",
-   "company": "OPTIMADMIN",
-   "location": "Landes, NA, France",
-   "city": "Landes",
-   "region": "other",
-   "work_mode": "remote",
-   "contract": "Freelance",
-   "categories": [
-    "assistant"
-   ],
-   "skills": [
-    "canva",
-    "suivi"
-   ],
-   "bonus_tags": [
-    "assistant_role",
-    "freelance"
-   ],
-   "score": 16,
-   "date_posted": "2026-12-01",
-   "salary": null,
-   "description_snippet": "OPTIMADMIN propose des services d'assistance administrative et comptable aux entreprises. **Description du poste** ------------------------ **Le poste** Un cabinet d'accompagnement des dirigeants et des entreprises, organisme de formation certifié Qualiopi, recherche un(e) assistant(e) pour prendre en charge le suivi administratif de ses dossiers de formation et la mise en forme de sa communicatio",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=968aba1d42f4cbcb"
     }
    ],
    "first_seen": "2026-12-02"
@@ -41568,7 +41790,7 @@
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=f1eb73b0e526162d"
+     "url": "https://fr.indeed.com/viewjob?jk=e1a0fa0f0cc14b4c"
     }
    ],
    "first_seen": "2026-12-03"
@@ -41668,6 +41890,38 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=09fdc5c3df862b19"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "590151d8c8e58bcb",
+   "title": "Assistant administration des ventes F/H",
+   "company": "KELIAS",
+   "location": "Saint-Herblain, B5, France",
+   "city": "Saint-Herblain",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "Freelance",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role",
+    "freelance"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "Chez **KELIAS**, notre mission est de **sécuriser la mobilité urbaine** et interurbaine avec des solutions innovantes, fiables et durables. ETI indépendante engagée depuis plus de 85 ans dans la sécurité routière et la mobilité intelligente, **KELIAS** produit en France métropolitaine, dans les Drom-coms (Réunion, Mayotte, Nouvelle Calédonie) et en Espagne et employons plus de 300 salariés réparti",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=17640535c9bea972"
     }
    ],
    "first_seen": "2026-12-03"
@@ -42697,6 +42951,7 @@
    "location": "Saint-Herblain, B5, France",
    "city": "Saint-Herblain",
    "region": "other",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
@@ -43460,6 +43715,7 @@
    "location": "Puiseaux, GE, France",
    "city": "Puiseaux",
    "region": "other",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
@@ -43810,6 +44066,7 @@
    "location": "Aix-en-Provence, B8, France",
    "city": "Aix-En-Provence",
    "region": "other",
+   "country": "FR",
    "work_mode": "remote",
    "contract": "CDI",
    "categories": [
@@ -58589,6 +58846,74 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=5fe5659c501f18c7"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "d197906dd7ef21d2",
+   "title": "Responsable Marketing Digital, Acquisition & Data (H/F)",
+   "company": "ATTILA",
+   "location": "Chassieu, ARA, France",
+   "city": "Chassieu",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "acquisition",
+    "conversion",
+    "roi",
+    "sea",
+    "seo",
+    "tracking",
+    "trafic"
+   ],
+   "bonus_tags": [],
+   "score": 12,
+   "date_posted": "2026-12-03",
+   "salary": "42,000–45,000 EUR/yearly",
+   "description_snippet": "**Entreprise** ============== **Osez une aventure professionnelle unique chez ATTILA !** Vous souhaitez rejoindre une entreprise où l’expérience clients comme collaborateurs se veulent une aventure du quotidien, qui favorise proximité, réactivité et engagement ? Vous voulez évoluer dans un environnement en pleine croissance et où chaque jour est une nouvelle opportunité ? Vous voulez entreprendre ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=f330e8c21a0e26d4"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "16c4bb414ee1b0c2",
+   "title": "Chef de projet Marketing Acquisition Media (F/H)",
+   "company": "Carmila",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations",
+    "performance_marketing"
+   ],
+   "skills": [
+    "acquisition",
+    "google ads",
+    "kpi",
+    "meta ads"
+   ],
+   "bonus_tags": [],
+   "score": 12,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "Chef de projet Marketing Acquisition Media (F/H) * Vous avez une formation Bac+4/5 en Marketing, Digital ou Communication avec au moins 3 ans d'expérience (hors stage/alternance) en acquisition média 360° (Online et Offline) et pilotage d'agences, idéalement avec une forte sensibilité au secteur du Retail; * Vous maîtrisez Google Ads, Meta Ads, des leviers Display/DOOH et des KPIs digitaux. Des co",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/carmila/jobs/chef-de-projet-marketing-acquisition-media-f-h_paris"
     }
    ],
    "first_seen": "2026-12-03"
@@ -83129,6 +83454,37 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "a11e701f8dffedf5",
+   "title": "Emploi de Consultant / Chef de projet digital à Lille",
+   "company": "Call To Action",
+   "location": "Sainghin-en-Mélantois, HDF, France",
+   "city": "Sainghin-En-Melantois",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [
+    "gestion de projet"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "Fondé et animé depuis plusieurs années par des experts du e-commerce et plus largement du digital, CTAC Web est un cabinet de conseil et de gestion opérationnelle. Notre cabinet n’a qu’une seule vocation : mettre au service de ses clients ses expertises et un réseau de compétences et de savoir-faire pour mener à bien leurs projets de mutation ou d’accélération dans l’univers digital.Distribution, ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=ca761f5142069bbc"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "7d72d8eed187d216",
    "title": "Chef de Projet Marketing Clients – Communication & Événementiel H/F",
    "company": "Groupe Atlantic",
@@ -90901,7 +91257,7 @@
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=0f7c694be96ebc2f"
+     "url": "https://fr.indeed.com/viewjob?jk=644a1c4bc868adc2"
     }
    ],
    "first_seen": "2026-12-03"
@@ -90991,6 +91347,71 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=e5bc3ca9acabfe68"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "c0b20af85a46d17a",
+   "title": "Assistante ADV confirmée – CDI 22h30 (H/F)",
+   "company": "Levertech (Groupe LV Technologies)",
+   "location": "Tremblay-en-France, A8, France",
+   "city": "Tremblay-En-France",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-03",
+   "salary": "15–17 EUR/hourly",
+   "description_snippet": "**Description** --------------- Levertech est un cabinet de conseil spécialisé dans la transformation numérique et industrielle des entreprises, et recrute pour l'un de ses clients — un acteur spécialisé dans la distribution de produits d'épicerie salée, sucrée, plats cuisinés et boissons en France — **une Assistante ADV confirmée (H/F)** en **CDI à temps partiel (22h30 par semaine)** pour assurer",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=0ce657dd9b2c39fa"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "22ca3537e9f3c8f3",
+   "title": "Account Executive, Public Sector",
+   "company": "CloudMile Pte Ltd",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [
+    "outbound",
+    "pipeline",
+    "prospecting"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-03",
+   "salary": "6,000–8,000 SGD/monthly",
+   "description_snippet": "**About CloudMile** CloudMile is a leading AI and cloud service provider in Asia, headquartered in Singapore, and a partner of both Google Cloud and AWS. We help organisations modernise their data, migrate to the cloud and put AI to work, with a presence across Singapore, Malaysia, the Philippines, Indonesia, Vietnam, Taiwan and Hong Kong. We have served over 1,400 organisations, from government a",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=b5e3dc00a7d7515c"
     }
    ],
    "first_seen": "2026-12-03"
@@ -92709,7 +93130,7 @@
    "score": 6,
    "date_posted": "2026-12-02",
    "salary": null,
-   "description_snippet": "**Entreprise** ============== Fondé en 1991 par Sophie Pécriaux, City One est aujourd’hui un groupe indépendant et leader des métiers de l’accueil. **Poste** ========= Nous recrutons \\*\\*3 profils d'accueil VIP\\*\\* pour une mission au sein d'un pop-up store d'un acteur prestigieux de la vente de produits de luxe de seconde main, situé à Courchevel. Nous recherchons des personnes ayant une excellen",
+   "description_snippet": "**Entreprise** ============== Fondé en 1991 par Sophie Pécriaux, City One est aujourd’hui un groupe indépendant et leader des métiers de l’accueil. **Poste** ========= **CITY ONE RECRUTE : 2 GROOMS** **COURCHEVEL | EXPÉRIENCE LUXE & HOSPITALITY** **CDD saisonnier | Hébergement pris en charge** **Rejoignez l'univers de l'hospitality de luxe au cœur de Courchevel !** **Et si votre prochaine expérien",
    "sources": [
     {
      "name": "Indeed",
@@ -103561,6 +103982,7 @@
    "location": "Issy-les-Moulineaux, A8, France",
    "city": "Issy-Les-Moulineaux",
    "region": "paris",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [],
@@ -103869,6 +104291,37 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=5fd61c0d3549ad44"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "295695dcec11769e",
+   "title": "Nous recrutons un(e) Consultant(e) / Chef de projet digital expérimenté(e)",
+   "company": "Call To Action",
+   "location": "Sainghin-en-Mélantois, HDF, France",
+   "city": "Sainghin-En-Melantois",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [
+    "gestion de projet"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "Fondé il y a quelques années et animé depuis par des experts du e-commerce et du digital, CTAC Web est un cabinet de conseil et de gestion opérationnelle en e-commerce et digital. Notre cabinet n’a qu’une seule vocation : mettre au service de ses clients (Distribution, Industrie, Marque, Banque, Assurance) ses expertises et un réseau de compétences et de savoir-faire pour mener à bien leurs projet",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=a35e8874b876a24e"
     }
    ],
    "first_seen": "2026-12-03"
@@ -110538,6 +110991,7 @@
    "location": "Paris, A8, France",
    "city": "Paris",
    "region": "paris",
+   "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
    "categories": [
@@ -127381,6 +127835,37 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/mediametrie/jobs/cdi-directeur-produits-mesures-digitales-f-h_levallois-perret"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "69c46c4d132965bf",
+   "title": "DIRECTEUR (TRICE) MARKETING",
+   "company": "Gbh",
+   "location": "Baie-Mahault, DTM, France",
+   "city": "Baie-Mahault",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "positionnement"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": -4,
+   "date_posted": "2026-12-03",
+   "salary": null,
+   "description_snippet": "CAMA RECRUTE UN(E) DIRECTEUR MARKETING H/F Rattaché(e) directement à la Direction, vous définissez et déployez la stratégie marketing de l'entreprise en étroite collaboration avec les équipes commerciales et nos partenaires. Véritable acteur du développement commercial, vous avez pour ambition de renforcer la visibilité de nos marques, d'optimiser notre positionnement sur le marché et de développe",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=3ca709d46191efe8"
     }
    ],
    "first_seen": "2026-12-03"
