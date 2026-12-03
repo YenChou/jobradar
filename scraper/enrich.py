@@ -23,6 +23,7 @@ ZH_FLAGS = frozenset({"\U0001F1E8\U0001F1F3", "\U0001F1F9\U0001F1FC", "\U0001F1E
 REMOTE_PAT = re.compile(r"\b(remote|teletravail|full remote|100% remote)\b")
 HYBRID_PAT = re.compile(r"\b(hybride|hybrid|teletravail partiel)\b")
 CONTRACT_PAT = re.compile(r"\b(cdi|cdd|interim)\b")
+FREELANCE_TITLE_PAT = re.compile(r"\bfree[- ]?lance\b|\bfreelancer\b")
 # Île-de-France 的郵遞區號（92100）、「(92)」、France Travail 的「92 - Boulogne-Billancourt」
 IDF_CODE_PAT = re.compile(r"\b(75|77|78|91|92|93|94|95)\d{3}\b|\((75|77|78|91|92|93|94|95)\)|^(75|77|78|91|92|93|94|95) - ")
 REUNION_PAT = re.compile(r"\b974\d{0,3}\b|reunion")   # Saint-Denis 也是留尼旺的首府
@@ -41,10 +42,11 @@ def classify(job: dict, cfg: dict) -> dict | None:
     # 附加標籤（影音內容、需中文、國際）先算：「是否明確要求中文」會影響下面兩步
     # ——中文地區國旗放不放行，以及職類全沒中時收不收。比對職稱＋描述，語言要求
     # 常寫在職稱裡（例如 "Marketing Strategy Manager - Mandarin speaker"）。
-    bonus_tags, keep = _bonus_tags(text_n, cfg, desc_n)
+    country = clean_str(job.get("country")) or "FR"
+    bonus_tags, keep = _bonus_tags(text_n, cfg, desc_n, country)
 
     # 1) 硬性排除：Stage/Alternance 與針對其他國家市場的職缺
-    if excluded_title(clean_str(job.get("title")), cfg, requires_chinese=keep):
+    if excluded_title(clean_str(job.get("title")), cfg, requires_chinese=keep, country=country):
         return None
 
     # 2) 分類：職稱優先，職稱沒中用描述補判
@@ -56,7 +58,7 @@ def classify(job: dict, cfg: dict) -> dict | None:
             categories.append(key)
             hits = [kw for kw in cat["skill_keywords"] if kw in desc_n]
             skills_hit += hits
-            score += min(len(hits) * 2, 10)
+            score += min(len(hits) * 2, 10) + cat.get("boost", 0)   # boost：主力職類（International Business）
 
     # 職類衍生的標籤（Assistant）：跟職類同一套規則，但標籤篩選是「且」，
     # 可以跟職類疊著用（Produit ＋ Assistant 標籤＝產品行銷的助理職）
@@ -75,15 +77,21 @@ def classify(job: dict, cfg: dict) -> dict | None:
         score -= 8
 
     # 5) 合約：來源欄位優先，否則從文字判斷
-    contract = _detect_contract(clean_str(job.get("contract")), text_n)
+    contract = _detect_contract(clean_str(job.get("contract")), text_n, title_n)
+    if not contract and any(cfg["bonus_tags"].get(k, {}).get("from_contract") == "Freelance" for k in bonus_tags):
+        contract = "Freelance"   # 來源沒給合約、內文明講 mission freelance／TJM 的，合約也算 Freelance
     if contract:
         score += 4
+    # 合約判斷成 Freelance 的，也掛 Freelance 標籤（標籤可以跟其他篩選疊著用）
+    for key, tag in cfg.get("bonus_tags", {}).items():
+        if tag.get("from_contract") == contract and contract and key not in bonus_tags:
+            bonus_tags.append(key)
 
     # 6) 工作型態：來源欄位優先，否則從文字判斷；預設 onsite
     work_mode = clean_str(job.get("work_mode")) or _detect_work_mode(text_n) or "onsite"
 
     # 7) 地區加權
-    city, region = detect_region(loc_n, cfg)
+    city, region = ("Singapore", "singapore") if country == "SG" else detect_region(loc_n, cfg)
     if region == "west":
         score += cfg.get("west_boost", 10)
     elif work_mode == "remote":
@@ -94,6 +102,11 @@ def classify(job: dict, cfg: dict) -> dict | None:
     desc = clean_str(job.get("description"))
     # 公司名缺失時用 URL 當識別，避免不同公司同職稱被誤併
     company_key = clean_str(job.get("company")) or clean_str(job.get("url"))
+    # 國家要算進 id 與去重鍵：同公司、同職稱在巴黎和新加坡各開一個缺是常見的，
+    # 少了國家會被當成同一筆合併（歷史資料也以 id 覆寫）。法國維持原本的鍵，
+    # 既有職缺的 id 不變，瀏覽器裡的投遞狀態與封存才對得上。
+    if country != "FR":
+        company_key = f"{company_key}|{country}"
     return {
         "id": job_id(company_key, job.get("title", "")),
         "_dedupe_key": company_key,
@@ -101,7 +114,8 @@ def classify(job: dict, cfg: dict) -> dict | None:
         "company": clean_str(job.get("company")),
         "location": clean_str(job.get("location")),
         "city": city,
-        "region": region,  # west / paris / other / unknown
+        "region": region,  # west / paris / other / unknown / singapore
+        "country": country,
         "work_mode": work_mode,  # remote / hybrid / onsite
         "contract": contract,
         "categories": categories,
@@ -131,6 +145,13 @@ def _in_category(cat: dict, title_n: str, desc_n: str, text_n: str) -> bool:
         # 描述補判：標題泛稱（如 "Marketing Specialist"）但描述明確時仍可歸類
         matched = sum(1 for kw in cat["title_keywords"] if kw in desc_n) >= 1 and "marketing" in text_n
     return matched
+
+
+def freelance_hint(title: str, snippet: str, tag: dict) -> bool:
+    """既有職缺補判 Freelance 標籤：職稱寫 freelance，或摘要裡有接案的片語。"""
+    t = norm(title)
+    s = f"{t} \n {norm(snippet)}"
+    return bool(FREELANCE_TITLE_PAT.search(t)) or any(kw in s for kw in tag.get("skill_keywords", []))
 
 
 def title_in_category(title: str, key: str, cfg: dict) -> bool:
@@ -165,7 +186,7 @@ def is_english(text_n: str, tag: dict, min_words: int | None = None) -> bool:
     return en >= max(need, 1) and en / (en + fr) >= tag.get("min_ratio", 0.6)
 
 
-def _bonus_tags(text_n: str, cfg: dict, desc_n: str = "") -> tuple[list[str], bool]:
+def _bonus_tags(text_n: str, cfg: dict, desc_n: str = "", country: str = "FR") -> tuple[list[str], bool]:
     """回傳 (命中的標籤 key, 是否不論職類都要收)。
 
     標籤只負責標示，不影響收不收——唯一的例外是 keep_keywords／keep_patterns：
@@ -176,6 +197,8 @@ def _bonus_tags(text_n: str, cfg: dict, desc_n: str = "") -> tuple[list[str], bo
     tags: list[str] = []
     keep = False
     for key, tag in cfg.get("bonus_tags", {}).items():
+        if tag.get("countries") and country not in tag["countries"]:
+            continue   # 只適用某些國家的標籤（新加坡的「需法文」）
         if tag.get("language") == "en":
             if is_english(desc_n, tag):   # 只看內文，職稱常是英文、內文卻是法文
                 tags.append(key)
@@ -204,11 +227,12 @@ def keep_regexes(tag: dict) -> list[re.Pattern]:
     return rx
 
 
-def excluded_title(title: str, cfg: dict, requires_chinese: bool = False) -> bool:
+def excluded_title(title: str, cfg: dict, requires_chinese: bool = False, country: str = "FR") -> bool:
     """職稱層級的硬性排除。也用在 main.py 清洗歷史資料，
     所以規則更新後，既有的 jobs.json 也會在下一次執行時被重新過濾。
 
-    requires_chinese：職缺明確要求中文時，職稱裡的中文地區國旗不算「海外市場」。"""
+    requires_chinese：職缺明確要求中文時，職稱裡的中文地區國旗不算「海外市場」。
+    country：職缺所在國家。職稱裡是自己國家的國旗（新加坡職缺標 🇸🇬）不算「海外市場」。"""
     title = clean_str(title)   # 來源可能給 NaN／None，下面有直接對字串做的比對
     title_n = norm(title)
 
@@ -228,7 +252,7 @@ def excluded_title(title: str, cfg: dict, requires_chinese: bool = False) -> boo
     mentions_fr = FR_FLAG in title or re.search(r"\bfrance\b|\bfrancais|\bfr\b", title_n)
     if not mentions_fr:
         for fl in FLAG_PAT.findall(title):
-            if fl != FR_FLAG and not (requires_chinese and fl in ZH_FLAGS):
+            if fl != FR_FLAG and fl != _flag(country) and not (requires_chinese and fl in ZH_FLAGS):
                 return True
         for kw in cfg.get("exclude_title_foreign", []):
             if re.search(rf"\b{re.escape(kw)}\b", title_n):
@@ -236,11 +260,26 @@ def excluded_title(title: str, cfg: dict, requires_chinese: bool = False) -> boo
     return False
 
 
-def _detect_contract(raw: str, text_n: str) -> str | None:
+def _flag(country: str) -> str:
+    """國家碼 → 國旗 emoji（"SG" → 🇸🇬）：兩個 regional indicator 字元。"""
+    cc = (country or "").upper()
+    if len(cc) != 2 or not cc.isalpha():
+        return ""
+    return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in cc)
+
+
+def _detect_contract(raw: str, text_n: str, title_n: str = "") -> str | None:
     """raw 必須是已經過 clean_str 的字串——pandas 的 pd.NA 連 `if raw:` 都會
-    拋 TypeError（boolean value of NA is ambiguous）。"""
+    拋 TypeError（boolean value of NA is ambiguous）。
+
+    Freelance 先判斷：職稱寫 freelance 的以職稱為準（WTTJ 常把 freelance 缺標成 full_time）；
+    來源欄位 WTTJ 是 "freelance"、Indeed（JobSpy）是 "contract"、France Travail 是 "LIB"（libéral）。"""
+    if FREELANCE_TITLE_PAT.search(title_n):
+        return "Freelance"
     if raw:
         r = norm(raw)
+        if re.search(r"freelance|independant|liberal|\bcontract\b|^lib$", r):
+            return "Freelance"
         if "cdi" in r or "full" in r or "permanent" in r:
             return "CDI"
         if "cdd" in r or "temporary" in r or "fixed" in r:

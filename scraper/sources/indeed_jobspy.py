@@ -15,7 +15,11 @@ log = logging.getLogger("chasse.indeed")
 TIME_BUDGET_S = 600
 
 
-def fetch(search_terms: list[str], hours_old: int = 72, results_per_term: int = 50) -> list[dict]:
+def fetch(search_terms: list[str], hours_old: int = 72, results_per_term: int = 50,
+          country: str = "France", source: str = "Indeed", country_code: str = "FR",
+          time_budget_s: int = TIME_BUDGET_S) -> list[dict]:
+    """country：JobSpy 的 Indeed 國家（"France"、"Singapore"）；source：網站上顯示的來源名；
+    country_code：寫進職缺的國家碼，enrich 依它決定地區與只適用某國的標籤（新加坡的「需法文」）。"""
     try:
         from jobspy import scrape_jobs
     except ImportError:
@@ -23,10 +27,10 @@ def fetch(search_terms: list[str], hours_old: int = 72, results_per_term: int = 
         return []
 
     jobs: list[dict] = []
-    budget = Budget(TIME_BUDGET_S)
+    budget = Budget(time_budget_s)
     for term in search_terms:
         if budget.expired():
-            log.warning("Indeed 時間預算用完，%r 之後的搜尋詞跳過", term)
+            log.warning("%s 時間預算用完，%r 之後的搜尋詞跳過", source, term)
             break
         # JobSpy 內部自己發請求，用不到 net.session 那層重試，所以包在外面。
         try:
@@ -34,16 +38,16 @@ def fetch(search_terms: list[str], hours_old: int = 72, results_per_term: int = 
                 lambda: scrape_jobs(
                     site_name=["indeed"],
                     search_term=term,
-                    location="France",
-                    country_indeed="France",
+                    location=country,
+                    country_indeed=country,
                     results_wanted=results_per_term,
                     hours_old=hours_old,
                     description_format="markdown",
                 ),
-                what=f"Indeed {term!r}",
+                what=f"{source} {term!r}",
             )
         except Exception as e:  # 重試到底仍失敗；單一搜尋詞失敗不影響其他
-            log.warning("Indeed 搜尋 %r 失敗: %s", term, e)
+            log.warning("%s 搜尋 %r 失敗: %s", source, term, e)
             continue
 
         for _, row in df.iterrows():
@@ -54,14 +58,16 @@ def fetch(search_terms: list[str], hours_old: int = 72, results_per_term: int = 
                     "location": clean_str(row.get("location")),
                     "description": clean_str(row.get("description")),
                     "url": clean_str(row.get("job_url")),
-                    "source": "Indeed",
+                    "source": source,
+                    "country": country_code,
                     "date_posted": to_date_str(row.get("date_posted")),
-                    "contract": clean_str(row.get("job_type")) or None,
+                    # CDI／CDD 是法國的合約制度；新加坡的 fulltime 不換成 CDI
+                    "contract": (clean_str(row.get("job_type")) or None) if country_code == "FR" else None,
                     "work_mode": "remote" if row.get("is_remote") is True else None,
                     "salary": _salary(row),
                 }
             )
-        log.info("Indeed %r → %d 筆", term, len(df))
+        log.info("%s %r → %d 筆", source, term, len(df))
         time.sleep(3)  # 對來源友善，降低被限流風險
     return jobs
 

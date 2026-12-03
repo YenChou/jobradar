@@ -31,6 +31,11 @@ LOCAL_MAX_AGE_H = 48   # 超過就不併：電腦好幾天沒開時，別把舊�
 # 這一輪併進來的本機資料 → {"generated_at", "count"}；main() 寫進 jobs.json 的 local_sources
 LOCAL_SOURCES: dict[str, dict] = {}
 RETENTION_DAYS = 30
+# 整輪抓取的時間上限（分鐘）。workflow 的 timeout-minutes 是 75：裝套件約 1 分鐘、
+# 分類與 commit 約 2 分鐘，留 55 分鐘給抓取，還有十幾分鐘的餘裕。
+# 時間不夠時，排在後面的來源會被縮短或跳過（來源的順序就是優先順序）。
+RUN_BUDGET_MIN = 55
+MIN_SOURCE_S = 60   # 剩不到這麼多秒就不開始下一個來源
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("chasse")
@@ -61,18 +66,21 @@ def load_cfg() -> dict:
 
 
 def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
-    from scraper.sources import apec, career_pages, france_travail, hellowork, indeed_jobspy, isarta, wttj
+    from scraper.sources import (apec, career_pages, france_travail, hellowork, indeed_jobspy, isarta,
+                                 mycareersfuture, wttj)
 
     hours_old = int(os.environ.get("HOURS_OLD", "72"))
     per_term = int(os.environ.get("RESULTS_PER_TERM", "50"))
 
     terms = cfg["search_terms"]
     pages = cfg.get("career_pages") or {}
+    sg_terms = (cfg.get("singapore") or {}).get("search_terms") or []
     net.BLOCKED.clear()   # 各來源被擋時會用 net.report_blocked 登記；main() 寫進 jobs.json
 
     raw: list[dict] = []
     stats: dict[str, int] = {}
-    for name, fn in [
+    net.set_run_budget(float(os.environ.get("RUN_BUDGET_MIN", RUN_BUDGET_MIN)) * 60)
+    sources = [
         ("Indeed", lambda: indeed_jobspy.fetch(terms, hours_old, per_term)),
         ("Welcome to the Jungle", lambda: wttj.fetch(terms)),
         ("France Travail", lambda: france_travail.fetch(terms, max_days_old=max(1, hours_old // 24))),
@@ -84,14 +92,29 @@ def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
         # 要重新啟用的話，除了這行註冊，還要把 detail_priority()（排詳情頁名額
         # 順序用）加回來——git log 找 remove-fashionjobs 那個 commit。
         ("Isarta", lambda: isarta.fetch(known_urls)),
-    ]:
-        try:
-            batch = fn()
-        except Exception as e:  # 一個來源整組失敗也不中斷其他來源
-            log.error("%s 整體失敗: %s", name, e)
-            batch = []
-        stats[name] = len(batch)
-        raw += batch
+        # 新加坡：同一套職類規則，地區一律「新加坡」，另外看「需法文」
+        ("Indeed SG", lambda: indeed_jobspy.fetch(sg_terms, hours_old, per_term, country="Singapore",
+                                                  source="Indeed SG", country_code="SG", time_budget_s=240)),
+        ("MyCareersFuture", lambda: mycareersfuture.fetch(sg_terms, hours_old)),
+    ]
+    try:
+        for i, (name, fn) in enumerate(sources):
+            if net.run_remaining() < MIN_SOURCE_S:
+                skipped = [n for n, _ in sources[i:]]
+                log.warning("整輪時間預算用完，這些來源這輪跳過：%s", "、".join(skipped))
+                print(f"::warning title=時間預算用完::這輪跳過：{'、'.join(skipped)}", flush=True)
+                for n in skipped:
+                    stats[n] = 0
+                break
+            try:
+                batch = fn()
+            except Exception as e:  # 一個來源整組失敗也不中斷其他來源
+                log.error("%s 整體失敗: %s", name, e)
+                batch = []
+            stats[name] = len(batch)
+            raw += batch
+    finally:
+        net.set_run_budget(None)   # 只管抓取這一段；之後的分類、測試不受影響
 
     LOCAL_SOURCES.clear()
     local = local_apec()
@@ -118,6 +141,23 @@ def local_apec() -> dict | None:
         return None
     log.info("併入本機 APEC 資料：%d 筆（%s）", len(d.get("jobs", [])), d["generated_at"])
     return {"generated_at": d["generated_at"], "jobs": d.get("jobs", [])}
+
+
+def history_keeps(j: dict, cfg: dict, cutoff: str, today: str) -> bool:
+    """歷史職缺留不留：30 天內，而且用「目前的」排除規則仍然不排除（規則更新即回溯生效）。
+    國家要帶進去：新加坡職缺職稱裡的 🇸🇬 不算海外市場，少了它會在下一輪被清掉。"""
+    return ((j.get("first_seen") or today) >= cutoff
+            and not enrich.excluded_title(j.get("title", ""), cfg,
+                                          requires_chinese="chinese" in (j.get("bonus_tags") or []),
+                                          country=j.get("country") or "FR"))
+
+
+def recompute_regions(jobs: list[dict], cfg: dict) -> None:
+    """地區用目前的規則重算（巴黎近郊這類規則更新後，舊職缺不用等重抓就套用）。
+    新加坡的職缺不套法國的地區規則；沒有 country 的是加新加坡之前的舊資料，都是法國。"""
+    for j in jobs:
+        if j.get("location") and j.get("country", "FR") == "FR":
+            j["city"], j["region"] = enrich.detect_region(norm(j["location"]), cfg)
 
 
 def keep_detail_info(j: dict, old: dict) -> None:
@@ -199,17 +239,9 @@ def main() -> int:
 
     # 30 天過期下架 + 用「目前的」排除規則重新清洗歷史（規則更新即回溯生效）
     cutoff = (datetime.now(PARIS) - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
-    jobs = [
-        j for j in history.values()
-        if (j.get("first_seen") or today) >= cutoff
-        and not enrich.excluded_title(j.get("title", ""), cfg,
-                                      requires_chinese="chinese" in (j.get("bonus_tags") or []))
-    ]
+    jobs = [j for j in history.values() if history_keeps(j, cfg, cutoff, today)]
 
-    # 地區用目前的規則重算（巴黎近郊這類規則更新後，舊職缺不用等重抓就套用）
-    for j in jobs:
-        if j.get("location"):
-            j["city"], j["region"] = enrich.detect_region(norm(j["location"]), cfg)
+    recompute_regions(jobs, cfg)
 
     # 職類衍生的標籤（Assistant）：既有職缺不用等重抓，用職稱補判（只補不刪）
     for key, tag in (cfg.get("bonus_tags") or {}).items():
@@ -218,6 +250,16 @@ def main() -> int:
                 tags = j.setdefault("bonus_tags", [])
                 if key not in tags and enrich.title_in_category(j.get("title", ""), tag["from_category"], cfg):
                     tags.append(key)
+
+    # Freelance 是新加的標籤：既有職缺用職稱與摘要補判（只補不刪），職稱寫 freelance 的合約也改成 Freelance
+    for key, tag in (cfg.get("bonus_tags") or {}).items():
+        if tag.get("from_contract") == "Freelance":
+            for j in jobs:
+                tags = j.setdefault("bonus_tags", [])
+                if key not in tags and enrich.freelance_hint(j.get("title", ""), j.get("description_snippet", ""), tag):
+                    tags.append(key)
+                    if enrich.FREELANCE_TITLE_PAT.search(norm(j.get("title", ""))):
+                        j["contract"] = "Freelance"
 
     # 英文JD 是新加的標籤：之前入庫的職缺沒判斷過，用存下來的摘要補判（只補不刪）。
     # 摘要只有 400 字，所以用較低的門檻（snippet_min_words）。

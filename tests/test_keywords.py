@@ -231,6 +231,95 @@ for title in ["Chargé d'études statistiques", "Chargé d'études (H/F)", "Char
               "Chargé d'études actuarielles", "Chargé d'étude hydraulique"]:
     ok(cats(title) is None, f"不收：{title}")
 
+# ── 主力 A：International Business／Asia ──
+print()
+print("── International Business（主力）──")
+A_TERMS = ["développement international", "chargé de développement international", "import export",
+           "coordinateur import export", "assistant achats international", "international account manager",
+           "chargé de clientèle internationale", "clientèle internationale"]
+B_TERMS = ["marketing operations", "CRM coordinator", "digital marketing", "marketing analyst",
+           "international marketing coordinator"]
+st = cfg["search_terms"]
+ok(all(t in st for t in A_TERMS + B_TERMS), "A、B 的搜尋詞都在")
+ok(max(st.index(t) for t in A_TERMS) < min(st.index(t) for t in B_TERMS),
+   "A（International Business）排在 B（Digital Marketing）前面")
+ok(max(st.index(t) for t in B_TERMS) < st.index("customer marketing"),
+   "B 排在其他原本就有的詞前面（時間預算不夠時被跳過的是後面的詞）")
+ok(len(st) == len(set(st)), "搜尋詞沒有重複")
+for title in ["Chargée de développement international (H/F)", "Chargé(e) de développement international",
+              "Coordinateur import-export (H/F)", "Coordinatrice Import/Export", "Assistant achats internationaux",
+              "International Account Manager", "Chargée de clientèle internationale",
+              "Chargé de clientèle internationale - ADV", "Commercial export zone Asie", "Assistant(e) ADV export",
+              "Business Developer International", "Chargé d'affaires export", "International Marketing Coordinator",
+              "Key Account Manager Asia Pacific", "Assistant import export bilingue chinois",
+              "Business Development Manager EMEA"]:
+    c = cats(title)
+    ok(c is not None and "international_business" in c, f"{title} → {c}")
+for title in ["Chauffeur poids lourd international", "Déclarant en douane import-export", "Ingénieur export",
+              "Comptable international", "Professeur école internationale", "Technicien SAV international",
+              "Software Engineer International", "Juriste droit international",
+              "Téléconseiller international",
+              "Chef de Projet - Hydrogéologue pour la Direction Internationale (H/F)",
+              "CDI - Chef de Projet SAP Master Data - Retail International (H/F)"]:
+    c = cats(title)
+    ok(c is None or "international_business" not in c, f"不收：{title} → {c}")
+c = cats("Chargé de clientèle (H/F)", "Vous gérez un portefeuille de clientèle internationale.")
+ok(c is not None and "international_business" in c, f"職稱泛稱、內文明講國際客戶 → 也算：{c}")
+ok(cats("Chargé de clientèle (H/F)", "Banque de détail, clients particuliers.") is None,
+   "沒有國際脈絡的 chargé de clientèle 不收")
+ok(cats("Chargé de projet (H/F)", "Groupe international, leader de son marché.") is None,
+   "內文只說「groupe international」不算（太常見）")
+plain = run("Chargé de clientèle (H/F)", "Clientèle internationale.")["score"]
+ok(run("Chargé de CRM (H/F)")["score"] < plain, "International Business 加分，同一天排在前面")
+ok(list(cfg["categories"])[0] == "international_business", "職類排第一（網站篩選也排第一）")
+
+# ── Freelance 標籤與合約 ──
+print()
+print("── Freelance ──")
+def fl(title, desc="", contract=None):
+    return enrich.classify({"title": title, "company": "A", "location": "Paris", "description": desc,
+                            "url": "u", "source": "Indeed", "contract": contract}, cfg)
+for t in ["freelance marketing", "mission freelance marketing", "traducteur chinois", "chinese translator"]:
+    ok(t in cfg["search_terms"], f"搜尋詞有 {t!r}")
+for title, desc, contract, why in [
+    ("Traffic Manager - Freelance (H/F)", "", None, "職稱寫 freelance"),
+    ("Chargé de CRM (H/F)", "", "freelance", "WTTJ 的合約欄位 freelance"),
+    ("Chargé de CRM (H/F)", "", "contract", "Indeed（JobSpy）的 contract"),
+    ("Chargé de CRM (H/F)", "", "LIB", "France Travail 的 LIB（libéral）"),
+    ("Chargé de CRM (H/F)", "Mission freelance de 6 mois, TJM selon profil.", None, "內文：mission freelance、TJM"),
+    ("Chargé de CRM (H/F)", "Statut auto-entrepreneur ou portage salarial.", None, "內文：auto-entrepreneur"),
+]:
+    r = fl(title, desc, contract)
+    ok(r is not None and "freelance" in r["bonus_tags"] and r["contract"] == "Freelance",
+       f"Freelance（標籤＋合約）：{why} → {r and (r['bonus_tags'], r['contract'])}")
+r = fl("Chargé de CRM (H/F)", "Nous travaillons avec des freelances et des agences.", "CDI")
+ok("freelance" not in r["bonus_tags"] and r["contract"] == "CDI", "只是提到跟 freelances 合作 → 不是接案")
+for desc in ["Cabinet spécialisé pour des postes en CDI et en freelance.",
+             "Nos clients (auto-entrepreneurs, TPE, PME, grands comptes)."]:
+    r = fl("Assistant commercial (H/F)", desc, "CDI")
+    ok(r is None or "freelance" not in r["bonus_tags"], f"招募套話、客戶類型不算接案：{desc}")
+r = fl("Product Marketing Specialist (CDD / freelance)", "", "full_time")
+ok(r["contract"] == "Freelance", "WTTJ 標 full_time 但職稱寫 freelance → 以職稱為準")
+ok(fl("Chargé de CRM (H/F)", "", "full_time")["contract"] == "CDI", "一般的 full_time 照舊是 CDI")
+ok(enrich.freelance_hint("Consultant CRM freelance", "", cfg["bonus_tags"]["freelance"])
+   and not enrich.freelance_hint("Chargé de CRM", "Avec nos freelances.", cfg["bonus_tags"]["freelance"]),
+   "既有職缺用職稱與摘要補判")
+
+print()
+print("── 中文翻譯 ──")
+for title, desc in [("Traducteur chinois-français (H/F)", ""), ("Traductrice freelance anglais/chinois", ""),
+                    ("Interprète mandarin", ""), ("Chinese Translator", ""),
+                    ("Localization Specialist - Chinese", ""), ("Sous-titreur chinois", ""),
+                    ("Traducteur (H/F)", "Traduction de documents techniques du chinois vers le français.")]:
+    r = fl(title, desc)
+    ok(r is not None and "translation" in r["bonus_tags"], f"收、掛中文翻譯：{title} → {r and r['bonus_tags']}")
+r = fl("Traductrice freelance anglais/chinois")
+ok({"translation", "freelance"} <= set(r["bonus_tags"]), "翻譯接案：中文翻譯＋Freelance 兩個標籤")
+for title, desc in [("Traducteur anglais-français", "Traduction juridique."), ("Interprète LSF", ""),
+                    ("Sign Language Interpreter - Chinese", "")]:
+    ok(fl(title, desc) is None, f"不收（沒有中文／手語）：{title}")
+ok("chinese_translation" in cfg["categories"], "中文翻譯用一個職類收進來（網站職類列不顯示，用標籤篩）")
+
 # ── 求職策略的目標職稱：只看職稱，不拿來做描述補判 ──
 print()
 print("── 求職策略的目標職稱 ──")

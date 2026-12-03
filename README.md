@@ -1,6 +1,7 @@
 # Jo's Chasse 📡
 
-每天自動抓取法國求職平台，篩出九類行銷職缺（Marketing Operations、Performance
+每天自動抓取法國求職平台。主力是 **International Business／Asia**（國際業務、進出口、國際客戶、
+國際採購，能當國際團隊之間的橋樑）：這一類排第一、加分，搜尋詞也排最前面。其次篩出九類行銷職缺（Marketing Operations、Performance
 Marketing、CRM、Customer、Marketing Analytics、Marketing Produit、Études / Insights、Coordinator、Assistant）與六類業務／客戶職缺
 （Account Management、Sales Ops、BizDev APAC、International Project、Community、
 Taiwan / APAC），再加上明確要求中文的職缺（不限職類），發布成可篩選的靜態網站。
@@ -27,6 +28,7 @@ GitHub Actions（每天巴黎 12:00 與 19:00 兩輪）
        ├─ sources/apec.py              APEC（站內搜尋 webservice）
        ├─ sources/isarta.py            Isarta（行銷／傳播職缺板列表頁）
        ├─ sources/hellowork.py         HelloWork（列表走 JobSpy，詳情頁自己抓、有名額上限）
+       ├─ sources/mycareersfuture.py   新加坡 MyCareersFuture（公開 JSON API；Indeed Singapore 共用 indeed_jobspy.py）
        ├─ sources/career_pages.py      公司官網職缺頁：Greenhouse、Lever 的公開 API（公司名單在 keywords.yml）
        ├─ enrich.py                    分類、過濾、加權、去重
        └─ docs/data/jobs.json          （30 天滾動資料）
@@ -38,6 +40,13 @@ keywords.yml                           所有分類與排序規則（改這裡�
 
 ## 網站功能
 
+- **Freelance**：搜尋詞另有行銷接案與中文翻譯接案；「Freelance」標籤看合約欄位（WTTJ 的 freelance、
+  Indeed 的 contract、France Travail 的 LIB）、職稱的 freelance，或內文的 mission freelance／TJM／
+  portage salarial／auto-entrepreneur。「中文翻譯」標籤：翻譯、口譯、在地化、字幕、審稿且要中文的職缺，
+  不屬於行銷職類也收。合約篩選也多一個 Freelance。
+- **新加坡**：另外抓 Indeed Singapore 與 MyCareersFuture（新加坡政府求職入口，要申請工作簽的
+  職缺雇主得先在這裡刊登）。職稱沿用同一套，加上法文能力的搜尋詞；地區篩選選「新加坡」。
+  「需法文」標籤只標新加坡的職缺，跟「需中文」一樣，明確要求法文的職缺不限職類都收。
 - **篩選**：時間、職類、地區、工作型態、合約、標籤（需中文／國際／英文JD／Assistant／影音內容）、來源、投遞狀態。
 - **英文JD**：職缺內文是用英文寫的（數英文、法文常用虛詞的比例判斷，只看內文不看職稱）。
   跟「國際」不同：法文 JD 寫「anglais courant」是國際，不是英文JD。沒有內文的職缺不判斷。
@@ -121,8 +130,11 @@ uv pip install --python .venv/bin/python -r requirements.txt       # Windows：.
   訂閱「API Offres d'emploi v2」→ repo Settings → Secrets and variables → Actions
   設 `FT_CLIENT_ID`、`FT_CLIENT_SECRET`。沒設金鑰時這個來源自動跳過。
 - **排程延遲**：GitHub 的排程可能延遲 10–30 分鐘，屬正常現象。
-- **時間預算**：每個來源都有上限（合計最壞約 69 分鐘），`timeout-minutes: 75`（加了 HelloWork、Greenhouse、Lever 後餘裕變小，建議調到 85）。
-  正常約 10 分鐘；會用到預算代表某個站在異常拖慢。
+- **時間預算**：每個來源有自己的上限，另外整輪抓取有一個總上限（`main.py` 的 `RUN_BUDGET_MIN`，
+  預設 55 分鐘，也可以用環境變數 `RUN_BUDGET_MIN` 改）。各來源的上限會被「整輪還剩多少時間」截短，
+  時間不夠時排在後面的來源整個跳過（Actions 頁面會警告），所以不管加了多少來源，抓取最多就是 55 分鐘，
+  一定趕得上 workflow 的 `timeout-minutes: 75`，結果都會 commit。**來源在 `scrape_all()` 的順序就是優先順序。**
+  正常一輪約 20 分鐘；會用到預算代表某個站在異常拖慢。
 - **來源被擋**：403／405／429／503 或挑戰頁（Cloudflare、DataDome）算「被擋」，
   該來源整組收工（判斷在 `net.blocked_reason`）。網站統計列會把它標成黃色的「被擋」，
   滑鼠移上去看原因；Actions 執行結果頁最上面也會有警告。

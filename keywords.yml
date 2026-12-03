@@ -3,6 +3,182 @@
 # 所有比對都是「不分大小寫、不分重音」(chargé == charge)。
 
 categories:
+  # 主力 A：International Business / Asia。能當國際團隊之間的橋樑是 Yen 最強的賣點，
+  # 所以這一類排第一、加分（boost），網站職類篩選也排最前面。
+  # 規則：職稱有業務／客戶／採購／協調這類職務詞（title_keywords），而且職稱帶國際、
+  # 進出口或亞洲（require_title），或內文明講國際客戶、進出口（require_text）。
+  # 像「Chargé(e) de développement international」「Coordinateur import-export」
+  # 「Assistant achats internationaux」「International Account Manager」
+  # 「Chargé(e) de clientèle internationale」都算。
+  international_business:
+    label: "International Business"
+    boost: 8
+    title_only: true
+    whole_word: true
+    exclude_title:
+      # 技術、工程
+      - "ingenieur"
+      - "ingenieure"
+      - "engineer"
+      - "engineering"
+      - "software"
+      - "logiciel"
+      - "informatique"
+      - "it"
+      - "devops"
+      - "technicien"
+      - "technicienne"
+      - "developpeur web"
+      - "web developer"
+      - "full stack"
+      - "fullstack"
+      - "sap"
+      - "master data"
+      - "hydrogeologue"
+      - "geologue"
+      - "geotechnique"
+      # 運輸、倉儲、報關
+      - "chauffeur"
+      - "conducteur"
+      - "conductrice"
+      - "routier"
+      - "poids lourd"
+      - "spl"
+      - "cariste"
+      - "magasinier"
+      - "manutentionnaire"
+      - "preparateur"
+      - "declarant"
+      - "douane"
+      - "douanes"
+      # 財會、法務、稅務
+      - "comptable"
+      - "comptabilite"
+      - "fiscal"
+      - "fiscalite"
+      - "tax"
+      - "juriste"
+      - "avocat"
+      - "paralegal"
+      - "paie"
+      # 教育、醫療
+      - "professeur"
+      - "enseignant"
+      - "enseignante"
+      - "teacher"
+      - "educateur"
+      - "medical"
+      - "clinique"
+      - "clinical"
+      # 客服中心
+      - "teleconseiller"
+      - "teleconseillere"
+      - "centre d'appels"
+      - "call center"
+      - "call centre"
+      - "hotline"
+    title_keywords:
+      # 業務、開發
+      - "developpement"
+      - "development"
+      - "business developer"
+      - "business"
+      - "commercial"
+      - "commerciale"
+      - "sales"
+      - "ventes"
+      - "affaires"            # Chargé(e) d'affaires export／internationales
+      - "account manager"
+      - "key account"
+      - "account executive"
+      # 客戶
+      - "clientele"
+      - "client"
+      - "clients"
+      - "customer"
+      - "adv"
+      - "administration des ventes"
+      # 採購、進出口
+      - "achats"
+      - "achat"
+      - "purchasing"
+      - "procurement"
+      - "sourcing"
+      - "import"
+      - "export"
+      - "trade"
+      # 協調、助理、專案、行銷
+      - "coordinateur"
+      - "coordinatrice"
+      - "coordinator"
+      - "coordination"
+      - "assistant"
+      - "assistante"
+      - "charge"
+      - "chargee"
+      - "marketing"
+      - "partenariats"
+      - "partnerships"
+      - "relations"
+      - "operations"
+      - "projet"
+      - "projets"
+      - "project"
+    require_title:
+      - "international"
+      - "internationale"
+      - "internationaux"
+      - "internationales"
+      - "import-export"
+      - "import export"
+      - "import"
+      - "export"
+      - "grand export"
+      - "global"
+      - "emea"
+      - "apac"
+      - "asia"
+      - "asie"
+      - "asia-pacific"
+      - "asie-pacifique"
+      - "zone asie"
+      - "chine"
+      - "china"
+      - "greater china"
+      - "taiwan"
+      - "hong kong"
+      - "singapore"
+      - "singapour"
+    require_text:
+      - "clientele internationale"
+      - "clients internationaux"
+      - "clientes internationales"
+      - "import-export"
+      - "import/export"
+      - "commerce international"
+      - "international trade"
+      - "international clients"
+      - "international customers"
+      - "zone asie"
+      - "asia pacific"
+      - "asie-pacifique"
+    skill_keywords:
+      - "export"
+      - "import"
+      - "incoterms"
+      - "international"
+      - "anglais"
+      - "english"
+      - "chinois"
+      - "mandarin"
+      - "multiculturel"
+      - "negociation"
+      - "prospection"
+      - "salons"
+      - "crm"
+      - "salesforce"
+      - "sap"
+
   marketing_operations:
     label: "Marketing Operations"
     # 職稱命中 → 歸入此類
@@ -356,6 +532,66 @@ categories:
       - "notion"
       - "hubspot"
       - "salesforce"
+
+  # 中文翻譯（不在網站的職類列顯示，用「中文翻譯」標籤篩）：翻譯、口譯、在地化、字幕、
+  # 審稿這類職缺，職稱或內文要有中文。Yen 母語中文、法英專業級，接案常見的工作。
+  # 翻譯職缺多半不屬於行銷職類，所以用一個職類把它收進來，再由 translation 標籤標示。
+  chinese_translation:
+    label: "中文翻譯"
+    title_only: true
+    title_keywords:
+      - "traduct"             # traducteur、traductrice、traduction
+      - "translat"            # translator、translation
+      - "interprete"          # interprète
+      - "interpreter"
+      - "interpretariat"
+      - "localisation"
+      - "localization"
+      - "localisateur"
+      - "localizer"
+      - "transcreation"
+      - "sous-titr"           # sous-titrage、sous-titreur
+      - "subtitl"
+      - "relecteur"
+      - "relectrice"
+      - "proofread"
+      - "post-edit"
+      - "linguist"
+      - "linguiste"
+    require_title:
+      - "chinois"
+      - "chinoise"
+      - "mandarin"
+      - "chinese"
+      - "cantonais"
+      - "cantonese"
+      - "zh"
+      - "中文"
+      - "華語"
+    require_text:
+      - "chinois"
+      - "chinoise"
+      - "mandarin"
+      - "chinese"
+      - "cantonais"
+      - "cantonese"
+      - "中文"
+    exclude_title:
+      - "langue des signes"   # 手語
+      - "lsf"
+      - "sign language"
+    skill_keywords:
+      - "trados"
+      - "memoq"
+      - "smartcat"
+      - "phrase"
+      - "crowdin"
+      - "sous-titrage"
+      - "subtitling"
+      - "localisation"
+      - "glossaire"
+      - "post-edition"
+      - "seo"
 
   # Assistant：入門的助理職（Assistant(e) marketing／communication、Marketing Assistant、
   # Assistant chef de produit、Assistant(e) commercial export⋯），也是第一份全職的常見入口。
@@ -1019,6 +1255,89 @@ bonus_tags:
       - "chinese new year"
       - "cle anglaise"        # clé anglaise＝扳手
 
+  # Freelance：自由接案的職缺。三種來源：
+  # - 合約判斷成 Freelance（from_contract）：職稱寫 freelance，或來源的合約欄位是
+  #   freelance（WTTJ）、contract（Indeed）、LIB（France Travail 的 libéral）
+  # - 內文寫到接案的講法（skill_keywords，子字串）：只收「這個缺是接案」的片語，
+  #   不收單獨的 freelance——「nous travaillons avec des freelances」不代表這個缺是接案
+  freelance:
+    label: "Freelance"
+    from_contract: "Freelance"
+    skill_keywords:
+      # 不收「en freelance」：招募公司的套話「postes en CDI et en freelance」也會中
+      - "mission freelance"
+      - "missions freelance"
+      - "poste freelance"
+      - "contrat freelance"
+      - "statut freelance"
+      - "freelance mission"
+      - "freelance contract"
+      - "freelance position"
+      - "freelance basis"
+      - "statut d'independant"
+      - "statut independant"
+      # 要帶「statut」：「nos clients (auto-entrepreneurs, TPE, PME…)」講的是客戶，不是這個缺
+      - "statut auto-entrepreneur"
+      - "statut d'auto-entrepreneur"
+      - "statut auto entrepreneur"
+      - "statut micro-entrepreneur"
+      - "statut de micro-entrepreneur"
+      - "statut micro entrepreneur"
+      - "portage salarial"
+      - "tjm"
+      - "taux journalier"
+      - "daily rate"
+
+  # 中文翻譯：翻譯、口譯、在地化、字幕、審稿這類職缺，而且要中文（職類 chinese_translation，
+  # 規則見上面）。這類職缺不屬於行銷職類，靠這一類收進來；網站上用這個標籤篩。
+  translation:
+    label: "中文翻譯"
+    from_category: "chinese_translation"
+
+  # 需法文：新加坡的職缺明確要求法文（Yen 在亞洲的特殊優勢）。
+  # 只套用在新加坡的職缺（countries）：法國的職缺本來就要法文，標了也沒意義。
+  # 跟「需中文」一樣會影響收不收：命中就收，即使不屬於任何職類。所以規則要嚴，
+  # 不收單獨的 french（French cuisine、French brand 不是語言要求）。
+  french:
+    label: "需法文"
+    countries: ["SG"]
+    keep_keywords:
+      - "french speaking"
+      - "french-speaking"
+      - "french speaker"
+      - "french speakers"
+      - "speak french"
+      - "speaks french"
+      - "fluent in french"
+      - "fluent french"
+      - "french fluent"
+      - "fluency in french"
+      - "proficient in french"
+      - "proficiency in french"
+      - "native french"
+      - "french native"
+      - "french language"
+      - "spoken french"
+      - "written french"
+      - "business french"
+      - "bilingual french"
+      - "bilingual in french"
+      - "french and english"
+      - "english and french"
+      - "french/english"
+      - "english/french"
+      - "french & english"
+      - "english & french"
+      - "francophone"
+      - "french-language"
+    keep_patterns:
+      # 「Languages: English, French」
+      - '\blang(uage)?s?( [a-z]+)? ?:[^.\n]{0,60}\bfrench\b'
+      # 「French is a plus／required／an advantage」
+      - '\bfrench (is|would be) (a plus|an advantage|advantageous|required|mandatory|essential|preferred)\b'
+      # 「Mandarin and French」「French and Mandarin」
+      - '\b(mandarin|chinese) (and|&|/) french\b|\bfrench (and|&|/) (mandarin|chinese)\b'
+
   # Assistant：職稱屬於 Assistant 職類（入門助理職）就掛。規則就是職類那一套（見上面的 assistant），
   # 這裡只是讓它也能在「標籤」篩選：標籤是「且」，可以跟職類疊著用（Produit ＋ Assistant）。
   assistant_role:
@@ -1258,9 +1577,85 @@ remote_boost: 6
 west_boost: 10
 other_city_boost: 2
 
+# ── 新加坡（Indeed Singapore、MyCareersFuture）──────────────
+# 職稱跟法國一樣（新加坡用英文），再加上法文能力——在亞洲，會法文是少見的優勢。
+# 職類規則與法國共用；新加坡的職缺地區一律是「新加坡」，「需法文」標籤只套在這裡。
+singapore:
+  search_terms:
+    # 法文能力（排最前面：時間預算不夠時先跳過的是後面的詞）
+    - "French speaking"
+    - "French speaker"
+    - "fluent French"
+    - "French Mandarin"
+    - "bilingual French English"
+    - "French marketing"
+    - "French account manager"
+    - "French customer success"
+    # 主力 A：International Business／Asia
+    - "international business development"
+    - "business development executive"
+    - "import export"
+    - "international account manager"
+    - "key account manager"
+    - "international sales coordinator"
+    - "purchasing executive"
+    - "client relationship manager"
+    # 次要 B：Digital Marketing／Marketing Operations
+    - "marketing operations"
+    - "CRM coordinator"
+    - "digital marketing executive"
+    - "marketing analyst"
+    - "marketing coordinator"
+    - "marketing executive"
+    - "customer success"
+
 # ── 爬蟲搜尋詞（各來源用這些詞去查） ──────────────
 search_terms:
+  # ── 主力 A：International Business / Asia（排最前面：時間預算不夠時，被跳過的是後面的詞）──
+  # 能當國際團隊之間的橋樑（中、法、英）是 Yen 最容易被招募者看見的地方
+  - "développement international"
+  - "chargé de développement international"
+  - "import export"
+  - "coordinateur import export"
+  - "assistant import export"
+  - "assistant achats international"
+  - "achats internationaux"
+  - "international account manager"
+  - "chargé de clientèle internationale"
+  - "clientèle internationale"
+  - "commercial export"
+  - "ADV export"
+  - "coordinateur export"
+  - "International Business Developer"
+  - "international sales"
+  - "zone Asie"
+  - "Asia Pacific"
+  # ── 次要 B：Digital Marketing / Marketing Operations ──
   - "marketing operations"
+  - "CRM coordinator"
+  - "digital marketing"
+  - "marketing digital"
+  - "marketing analyst"
+  - "international marketing coordinator"
+  - "marketing international"
+  - "international marketing"
+  # ── Freelance：行銷接案與中文翻譯接案 ──
+  - "freelance marketing"
+  - "mission freelance marketing"
+  - "freelance marketing digital"
+  - "freelance growth marketing"
+  - "freelance CRM"
+  - "consultant marketing freelance"
+  - "freelance traffic manager"
+  - "traducteur chinois"
+  - "traductrice chinois"
+  - "traduction chinois"
+  - "interprète chinois"
+  - "traducteur mandarin"
+  - "freelance traduction chinois"
+  - "chinese translator"
+  - "localisation chinois"
+  # ── 其他（原本就有的詞）──
   - "coordinateur marketing"
   # 協調職（Coordinator 職類）：第一份全職的入口
   - "marketing coordinator"
@@ -1276,7 +1671,6 @@ search_terms:
   - "project coordinator marketing"
   - "operations coordinator"
   - "coordinateur commercial"
-  - "coordinateur export"
   # 助理職（Assistant 職類）：同樣是第一份全職的入口；搜回來的實習／建教會被排除
   - "assistant marketing"
   - "marketing assistant"
@@ -1297,8 +1691,6 @@ search_terms:
   - "product marketing"
   - "marketing automation"
   # 求職策略的目標職稱（Priority 1–3）
-  - "marketing digital"
-  - "digital marketing"
   - "performance marketing"
   - "growth marketing"
   - "campaign manager"
@@ -1325,7 +1717,6 @@ search_terms:
   - "Taiwan"
   - "Client Development"
   - "Key Account trilingue"
-  - "International Business Developer"
   - "account manager"
   - "partnership manager"
   - "international project"
@@ -1347,7 +1738,5 @@ search_terms:
   - "chinois"
   # international／anglais／english 只會「掛標籤」、不會讓職缺入庫，單獨搜會撈回幾乎
   # 所有法國職缺再整批丟掉，所以搭 marketing 一起搜，撈到的才是行銷職缺。
-  - "marketing international"
-  - "international marketing"
   - "marketing anglais"
   - "english marketing"
