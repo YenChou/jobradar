@@ -1,5 +1,5 @@
-"""France Travail 的合作職缺（origineOffre=2）：APEC 被 DataDome 擋掉之後，它的職缺
-若經合作管道進到 France Travail，要能透過官方 API 拿到，並標成 APEC。
+"""France Travail：每個搜尋詞只查一次（一般查詢本來就含合作網站的職缺），合作職缺連回
+原站，時間預算用完只警告一次。
 
 真的 API 需要金鑰、開發環境也連不到，用假 HTTP 直接驅動。
 
@@ -52,62 +52,18 @@ class Resp:
 
 
 class FakeHTTP:
-    """一般查詢回 France Travail 自己的職缺；origineOffre=2 回合作職缺。記下每次查詢的參數。"""
-    def __init__(self, own, partner):
-        self.own, self.partner, self.params = own, partner, []
+    """每次查詢都回同一批職缺（含合作網站的）。記下每次查詢的參數。"""
+    def __init__(self, offers):
+        self.offers, self.params = offers, []
     def post(self, url, data=None, timeout=None):
         return Resp({"access_token": "t"})
     def get(self, url, params=None, headers=None, timeout=None):
         self.params.append(dict(params))
-        return Resp({"resultats": self.partner if params.get("origineOffre") == "2" else self.own})
+        return Resp({"resultats": self.offers})
 
 
-def run(own, partner, terms=("crm",)):
-    http = FakeHTTP(own, partner)
-    env = {"FT_CLIENT_ID": "id", "FT_CLIENT_SECRET": "secret"}
-    with patched(ft, HTTP=http, time=types.SimpleNamespace(sleep=lambda s: None)), \
-            patched(os, environ={**os.environ, **env}):
-        jobs = ft.fetch(list(terms))
-    return jobs, http
-
-
-def test_partner_query_is_sent():
-    """每個搜尋詞都另外查一次合作職缺（origineOffre=2）"""
-    _, http = run([offer("1")], [])
-    assert [p.get("origineOffre") for p in http.params] == [None, "2"], http.params
-
-
-def test_apec_partner_offer_is_labelled_apec():
-    """經 France Travail 轉來的 APEC 職缺：來源標 APEC、連到 APEC 原站"""
-    jobs, _ = run([], [offer("A1", partner="APEC")])
-    assert len(jobs) == 1
-    assert jobs[0]["source"] == "APEC", jobs[0]["source"]
-    assert jobs[0]["url"] == "https://apec.example/A1", jobs[0]["url"]
-
-
-def test_other_partners_stay_france_travail():
-    """其他合作網站維持 France Travail 標籤（來源 chip 不會一直變多），但連到原站"""
-    jobs, _ = run([], [offer("H1", partner="HelloWork")])
-    assert jobs[0]["source"] == "France Travail"
-    assert jobs[0]["url"] == "https://hellowork.example/H1"
-
-
-def test_own_offers_unchanged():
-    """France Travail 自己的職缺照舊：來源 France Travail、連到它的職缺頁"""
-    jobs, _ = run([offer("1")], [])
-    assert jobs[0]["source"] == "France Travail"
-    assert jobs[0]["url"].startswith("https://candidat.francetravail.fr/"), jobs[0]["url"]
-
-
-def test_offers_returned_by_both_queries_are_not_duplicated():
-    """一般查詢若本來就含合作職缺，兩次查詢重疊的部分用 id 去重"""
-    apec = offer("A1", partner="APEC")
-    jobs, _ = run([offer("1"), apec], [apec])
-    assert sorted(j["source"] for j in jobs) == ["APEC", "France Travail"], jobs
-
-
-def test_origin_breakdown_logged():
-    """log 要寫出職缺來源分布，一看就知道 APEC 有沒有經 France Travail 進來"""
+@contextlib.contextmanager
+def captured_logs():
     records = []
     handler = logging.Handler()
     handler.emit = records.append
@@ -115,10 +71,78 @@ def test_origin_breakdown_logged():
     old_level = ft.log.level
     ft.log.setLevel(logging.INFO)
     try:
-        run([offer("1")], [offer("A1", partner="APEC")])
+        yield records
     finally:
         ft.log.removeHandler(handler)
         ft.log.setLevel(old_level)
+
+
+def run(offers, terms=("crm",), budget=None):
+    http = FakeHTTP(offers)
+    env = {"FT_CLIENT_ID": "id", "FT_CLIENT_SECRET": "secret"}
+    extra = {"Budget": budget} if budget else {}
+    with patched(ft, HTTP=http, time=types.SimpleNamespace(sleep=lambda s: None), **extra), \
+            patched(os, environ={**os.environ, **env}):
+        jobs = ft.fetch(list(terms))
+    return jobs, http
+
+
+def test_one_query_per_term():
+    """每個搜尋詞只查一次、不帶 origineOffre（一般查詢本來就含合作職缺）"""
+    _, http = run([offer("1")], terms=("crm", "marketing"))
+    assert [p.get("motsCles") for p in http.params] == ["crm", "marketing"], http.params
+    assert all("origineOffre" not in p for p in http.params), http.params
+
+
+def test_apec_partner_offer_is_labelled_apec():
+    """合作網站是 APEC 的職缺：來源標 APEC、連到 APEC 原站"""
+    jobs, _ = run([offer("A1", partner="APEC")])
+    assert jobs[0]["source"] == "APEC", jobs[0]["source"]
+    assert jobs[0]["url"] == "https://apec.example/A1", jobs[0]["url"]
+
+
+def test_other_partners_stay_france_travail():
+    """其他合作網站維持 France Travail 標籤（來源 chip 不會一直變多），但連到原站"""
+    jobs, _ = run([offer("H1", partner="HelloWork")])
+    assert jobs[0]["source"] == "France Travail"
+    assert jobs[0]["url"] == "https://hellowork.example/H1"
+
+
+def test_own_offers_unchanged():
+    """France Travail 自己的職缺：來源 France Travail、連到它的職缺頁"""
+    jobs, _ = run([offer("1")])
+    assert jobs[0]["source"] == "France Travail"
+    assert jobs[0]["url"].startswith("https://candidat.francetravail.fr/"), jobs[0]["url"]
+
+
+def test_same_offer_from_two_terms_not_duplicated():
+    """不同搜尋詞回同一則職缺，用 id 去重"""
+    jobs, _ = run([offer("1"), offer("A1", partner="APEC")], terms=("crm", "marketing"))
+    assert sorted(j["source"] for j in jobs) == ["APEC", "France Travail"], jobs
+
+
+def test_budget_warning_logged_once():
+    """時間預算用完只警告一次，並寫出剩幾個詞沒查（以前每個剩下的詞都印一行）"""
+    class TwoTerms:
+        """每個詞檢查兩次預算（詞層級、頁層級）：前 4 次沒到期＝只夠查兩個詞。"""
+        def __init__(self, seconds):
+            self.checks = 0
+        def expired(self):
+            self.checks += 1
+            return self.checks > 4
+    budget = TwoTerms
+    terms = [f"t{i}" for i in range(10)]
+    with captured_logs() as records:
+        _, http = run([offer("1")], terms=terms, budget=budget)
+    warnings = [r.getMessage() for r in records if "時間預算用完" in r.getMessage()]
+    assert len(http.params) == 2, len(http.params)
+    assert len(warnings) == 1 and "8 個搜尋詞跳過" in warnings[0], warnings
+
+
+def test_origin_breakdown_logged():
+    """log 寫出職缺來源分布（France Travail 自己的、哪些合作網站）"""
+    with captured_logs() as records:
+        run([offer("1"), offer("A1", partner="APEC")])
     summary = [r.getMessage() for r in records if "來源分布" in r.getMessage()]
     assert summary and "合作夥伴 APEC" in summary[0] and "France Travail" in summary[0], summary
 
