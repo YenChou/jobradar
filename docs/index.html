@@ -172,7 +172,9 @@
   .card .contact.done { color:var(--good); }
   .b.todo { background:var(--warn-bg); color:var(--warn); }
   footer.pagefoot { margin-top:36px; font-size:12px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px; }
-  @media (max-width:640px){ .row .lbl{min-width:100%;} .addform{grid-template-columns:1fr;} }
+  @media (max-width:640px){ .row .lbl{min-width:100%;} .addform{grid-template-columns:1fr;}
+    /* 時間有四個選項：手機上縮小間距、不換行，四個按鈕排得下一行 */
+    .seg button { white-space:nowrap; padding-left:9px; padding-right:9px; font-size:13px; } }
   @media (prefers-reduced-motion: reduce){ *{transition:none!important;} }
 </style>
 </head>
@@ -195,6 +197,7 @@
       <span class="lbl">時間</span>
       <div class="seg" id="seg-view" role="group" aria-label="時間範圍">
         <button data-v="24h" aria-pressed="false" title="依職缺公告日期（巴黎時區）。來源的日期只精確到「日」，所以這裡是今日與前一日公告的職缺，不是滾動 24 小時">今日＋前一日</button>
+        <button data-v="3d" aria-pressed="false" title="依職缺公告日期（巴黎時區）：今日與前兩日公告的職缺">最近 3 天</button>
         <button data-v="7d" aria-pressed="true" title="依職缺公告日期（巴黎時區）">最近 7 天</button>
         <button data-v="all" aria-pressed="false" title="站上保留的全部職缺（收錄後保留 30 天）">全部（30 天）</button>
       </div>
@@ -472,12 +475,13 @@ function daysAgo(n){
 
 function render(){
   const today = dateStr(new Date());
-  const cut24 = daysAgo(1), cut7 = daysAgo(7);
+  const cut24 = daysAgo(1), cut3 = daysAgo(2), cut7 = daysAgo(7);   // 3 天＝今日＋前兩日
   const jobs = allJobs().filter(j => {
     // 時間篩選以「公告日期」為準。來源沒給公告日的，scraper 會用首次抓到的日期
     // 代替並標上 date_assumed（畫面顯示「約」）；這裡的 fallback 只為相容舊資料。
     const posted = postedOf(j) || today;
     if (state.view === "24h" && posted < cut24) return false;
+    if (state.view === "3d"  && posted < cut3)  return false;
     if (state.view === "7d"  && posted < cut7)  return false;
     if (state.cat.size && !j.categories.some(c => state.cat.has(c)) && !j._manual) return false;
     if (state.region.size && !state.region.has(j.region)) return false;
