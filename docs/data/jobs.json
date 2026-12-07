@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-06T19:21:35Z",
+ "generated_at": "2026-12-07T00:08:59Z",
  "source_stats": {
-  "Indeed": 3032,
-  "Welcome to the Jungle": 10627,
-  "France Travail": 480,
+  "Indeed": 2880,
+  "Welcome to the Jungle": 10621,
+  "France Travail": 334,
   "APEC": 0,
   "HelloWork": 0,
   "Greenhouse": 0,
   "Lever": 0,
   "Isarta": 135,
-  "Indeed SG": 978,
-  "MyCareersFuture": 279
+  "Indeed SG": 971,
+  "MyCareersFuture": 7
  },
  "blocked_sources": {
   "APEC": "HTTP 403（DataDome）；整組跳過，剩下 111 個搜尋詞不送"
  },
  "local_sources": {},
- "count": 4865,
- "new_today": 69,
+ "count": 4869,
+ "new_today": 4,
  "jobs": [
   {
    "id": "b9b2fe6803c6058c",
@@ -2480,48 +2480,6 @@
     {
      "name": "France Travail",
      "url": "https://fr.indeed.com/job/charg%C3%A9e-de-communication-360-marketing-digital-hf-7f34662c9909885a?from=poleemploi"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "1e74c85ea2aed2ea",
-   "title": "CDD - Coordinateur Commercial Export (H/F)",
-   "company": "Hermès",
-   "location": "Paris, A8, France",
-   "city": "Paris",
-   "region": "paris",
-   "country": "FR",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "business_development",
-    "coordination",
-    "international_business",
-    "sales_operations"
-   ],
-   "skills": [
-    "anglais",
-    "excel",
-    "export",
-    "forecast",
-    "negociation"
-   ],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": 30,
-   "date_posted": "2026-12-03",
-   "salary": null,
-   "description_snippet": "Métier : création, production et distribution des Parfums Hermès et produits dérivés parfumés Avec l’Eau d’Hermès naît en 1951 une parfumerie singulière, à la croisée de l’art et de l’artisanat. En 2020, l’aventure historique du parfum s’élargit avec la Beauté Hermès, prolongeant la même vision d’exigence et de durabilité. Aujourd’hui, Christine Nagel pour le Parfum et Gregoris Pyrpylis pour la Be",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=222aa4a1bd429a4f"
-    },
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/hermes/jobs/cdd-coordinateur-commercial-export-h-f_paris"
     }
    ],
    "first_seen": "2026-12-03"
@@ -5132,45 +5090,6 @@
     {
      "name": "France Travail",
      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GBFJ"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "5125e746d174c9e9",
-   "title": "Assistant(e) commercial(e) B to B Kidswear – CDI",
-   "company": "American Vintage",
-   "location": "Signes, B8, France",
-   "city": "Signes",
-   "region": "other",
-   "country": "FR",
-   "work_mode": "remote",
-   "contract": "CDI",
-   "categories": [
-    "assistant"
-   ],
-   "skills": [
-    "excel",
-    "reporting",
-    "salons",
-    "suivi"
-   ],
-   "bonus_tags": [
-    "international",
-    "assistant_role"
-   ],
-   "score": 26,
-   "date_posted": "2026-12-03",
-   "salary": "Annuel de 26000.0 Euros à 30000.0 Euros",
-   "description_snippet": "* CDI * Temps plein * Au moins 2 ans d'expérience * Niveau d'études : pas de préférence * Assistant back office wholesale Rejoignez l'équipe de Caroline au sein de notre département Wholesale ! Publiée le 03/12/2026 **Mission** ----------- Dans un environnement B to B à dimension internationale, nous recrutons un(e) **Assistant(e) Administratif(ve) et Commercial(e) – Wholesale Kidswear** pour acco",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=d14e4df2601be0e2"
-    },
-    {
-     "name": "France Travail",
-     "url": "https://www.aplitrak.com/?adid=aWx5YW91aS44MjA3NS42NzA2QGFtdmludGFnZS5hcGxpdHJhay5jb20"
     }
    ],
    "first_seen": "2026-12-04"
@@ -11215,44 +11134,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "1d91711881cb4972",
-   "title": "Logistics Coordinator",
-   "company": "GOAL SETTERZ BUSINESS SOLUTIONS PTE. LTD.",
-   "location": "Little India, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "international_business"
-   ],
-   "skills": [
-    "export",
-    "import",
-    "mandarin"
-   ],
-   "bonus_tags": [
-    "chinese",
-    "english_jd"
-   ],
-   "score": 22,
-   "date_posted": "2026-12-04",
-   "salary": "2,500–3,500 SGD/monthly",
-   "description_snippet": "**Job Location:** Delta House, Singapore **Nearest MRT:** Tiong Bahru MRT **Working Days:** Monday to Friday (5-day work week) **Working Hours:** 9.00 am to 6.00 pm Job Overview We are seeking a responsible, organised and detail-oriented Logistics Coordinator to manage daily logistics operations, shipment coordination, inventory monitoring and warehouse activities. The successful candidate will wo",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=0f5e33cc95669448"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/logistics/logistics-coordinator-goal-setterz-business-solutions-355bb4787b82b99079bf5d526f5e49db"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "0ae3391fb5b8ddaf",
    "title": "Logistics Assistant / Warehouse Operations ($3000 | MNC) #HJO",
    "company": "RECRUIT EXPRESS PTE LTD",
@@ -11322,45 +11203,6 @@
     }
    ],
    "first_seen": "2026-12-04"
-  },
-  {
-   "id": "fa4a6cb8afc79401",
-   "title": "Commercial Account Executive - Southeast Asia",
-   "company": "BOOMI ASIA PTE. LTD.",
-   "location": "Outram, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "remote",
-   "contract": null,
-   "categories": [
-    "business_development",
-    "international_business",
-    "taiwan_apac"
-   ],
-   "skills": [
-    "outbound",
-    "pipeline",
-    "prospecting"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 22,
-   "date_posted": "2026-12-04",
-   "salary": "6,930–8,663 SGD/monthly",
-   "description_snippet": "About Boomi and What Makes Us Special Are you ready to work at a fast-growing company where you can make a difference? Boomi, the data activation company for AI, powers the agentic enterprise by bringing data to life across the business. The award-winning Boomi Enterprise Platform is the active data foundation that delivers essential agentic infrastructure enabling organizations to drive agentic t",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=a70c9572dba1faeb"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/information-technology/commercial-account-executive-southeast-asia-boomi-asia-1083c17102f8e76eacec50608ec89c35"
-    }
-   ],
-   "first_seen": "2026-12-03"
   },
   {
    "id": "8501ca823fced1be",
@@ -15765,6 +15607,75 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "5125e746d174c9e9",
+   "title": "Assistant(e) commercial(e) B to B Kidswear - CDI (H/F)",
+   "company": "American Vintage",
+   "location": "83 - Signes",
+   "city": "83 - Signes",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "reporting",
+    "salons",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 20,
+   "date_posted": "2026-12-04",
+   "salary": "Annuel de 26000.0 Euros à 30000.0 Euros",
+   "description_snippet": "Rejoignez l'équipe de Caroline au sein de notre département Wholesale ! Dans un environnement B to B à dimension internationale, nous recrutons un(e) Assistant(e) Administratif(ve) et Commercial(e) - Wholesale Kidswear pour accompagner Caroline Bettini, Wholesale Manager - Kidswear, dans la gestion administrative et le suivi opérationnel de cette nouvelle activité. En véritable soutien au quotidie",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://www.aplitrak.com/?adid=aWx5YW91aS44MjA3NS42NzA2QGFtdmludGFnZS5hcGxpdHJhay5jb20"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "1d91711881cb4972",
+   "title": "Logistics Coordinator",
+   "company": "GOAL SETTERZ BUSINESS SOLUTIONS PTE. LTD.",
+   "location": "Little India, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "export",
+    "import",
+    "mandarin"
+   ],
+   "bonus_tags": [
+    "chinese",
+    "english_jd"
+   ],
+   "score": 20,
+   "date_posted": "2026-12-04",
+   "salary": "2,500–3,500 SGD/monthly",
+   "description_snippet": "**Job Location:** Delta House, Singapore **Nearest MRT:** Tiong Bahru MRT **Working Days:** Monday to Friday (5-day work week) **Working Hours:** 9.00 am to 6.00 pm Job Overview We are seeking a responsible, organised and detail-oriented Logistics Coordinator to manage daily logistics operations, shipment coordination, inventory monitoring and warehouse activities. The successful candidate will wo",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=0f5e33cc95669448"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "f82d681339df4fd3",
    "title": "Assistant Responsable Restauration (H/F)",
    "company": "Accor",
@@ -16258,6 +16169,73 @@
     }
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "1e74c85ea2aed2ea",
+   "title": "CDD - Coordinateur Commercial Export (H/F)",
+   "company": "Hermès",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "business_development",
+    "coordination",
+    "international_business",
+    "sales_operations"
+   ],
+   "skills": [
+    "export"
+   ],
+   "bonus_tags": [],
+   "score": 20,
+   "date_posted": "2026-12-05",
+   "salary": null,
+   "description_snippet": "CDD - Coordinateur Commercial Export (H/F)",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/hermes/jobs/cdd-coordinateur-commercial-export-h-f_paris"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "fa4a6cb8afc79401",
+   "title": "Commercial Account Executive - Southeast Asia",
+   "company": "BOOMI ASIA PTE. LTD.",
+   "location": "Outram, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "remote",
+   "contract": null,
+   "categories": [
+    "business_development",
+    "international_business",
+    "taiwan_apac"
+   ],
+   "skills": [
+    "outbound",
+    "pipeline",
+    "prospecting"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 20,
+   "date_posted": "2026-12-04",
+   "salary": "6,930–8,663 SGD/monthly",
+   "description_snippet": "About Boomi and What Makes Us Special Are you ready to work at a fast-growing company where you can make a difference? Boomi, the data activation company for AI, powers the agentic enterprise by bringing data to life across the business. The award-winning Boomi Enterprise Platform is the active data foundation that delivers essential agentic infrastructure enabling organizations to drive agentic t",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=a70c9572dba1faeb"
+    }
+   ],
+   "first_seen": "2026-12-03"
   },
   {
    "id": "ff1c6490872b68c2",
@@ -22827,6 +22805,39 @@
    "first_seen": "2026-11-08"
   },
   {
+   "id": "a55585ea1c13fdc6",
+   "title": "Business Developer B2B / Commercial(e) Export Sédentaire Bilingue - Europe de l'Est (H/F)",
+   "company": "",
+   "location": "56 - Morbihan",
+   "city": "56 - Morbihan",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_business",
+    "business_development"
+   ],
+   "skills": [
+    "anglais",
+    "international"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-06",
+   "salary": null,
+   "description_snippet": "Depuis plus de 40 ans, VPauto s'impose comme l'un des leaders de la vente aux enchères de véhicules d'occasion en France et en Europe. Dans le cadre de notre croissance à l'international, nous recherchons notre nouveau/notre nouvelle commercial(e) pour développer nos ventes auprès des professionnels de l'automobile en Europe de l'Est. Si vous aimez le challenge et parlez l'une de ces langues, rejo",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://fr.indeed.com/job/business-developer-b2b-commerciale-export-s%C3%A9dentaire-bilingue-europe-de-lest-hf-dda2598362739f27?from=poleemploi"
+    }
+   ],
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "a98b770c8841902c",
    "title": "Shipping Assistant #76914",
    "company": "ANRADUS PTE. LTD.",
@@ -22920,45 +22931,6 @@
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=dda2598362739f27"
-    }
-   ],
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "73cb4784f959e15c",
-   "title": "MNCs Business Development Executive / Manager / logistics sales / warehousing, freight forwarding, import/export",
-   "company": "RECRUITFLASH PTE. LTD.",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development",
-    "international_business"
-   ],
-   "skills": [
-    "export",
-    "import",
-    "outbound",
-    "sap"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 18,
-   "date_posted": "2026-12-06",
-   "salary": "10,000–15,000 SGD/monthly",
-   "description_snippet": "**Benefits:** Pleasant working environment Good staff welfare Attractive remuneration package Variable bonus & AWS Medical, dental & insurance benefits Transport/Car allowance Key Responsibilities * Identifyand secure new business opportunities across contract logistics, warehousing,transportation, and freight management sectors. * Acquirenew customers in electronics components, maintenance, repai",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=a268d9dcaa7af047"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/accounting/mncs-business-development-executive-manager-logistics-sales-warehousing-freight-forwarding-importexport-recruitflash-094990f6ba1ce56bbc236e495084eb40"
     }
    ],
    "first_seen": "2026-12-06"
@@ -23563,43 +23535,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "fc9f23221b173ba6",
-   "title": "Marketing Communications Executive / Marketing Specialist (Regional)",
-   "company": "PANASONIC PROJECTOR & DISPLAY ASIA PACIFIC PTE. LTD.",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "international_business",
-    "marketing_operations"
-   ],
-   "skills": [
-    "english"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 18,
-   "date_posted": "2026-12-04",
-   "salary": "3,300–4,300 SGD/monthly",
-   "description_snippet": "Marketing Executive (Regional) **Working Hours:** Monday to Friday - Office Hours **Working Location:** Bedok **Job Duties:** Support the planning and execution of regional B2B marketing campaigns across Asia Pacific. Create and coordinate marketing content, including website updates, social media posts, EDMs, brochures, presentations, press releases, product materials, and customer success storie",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=bb7b2ed8df71757b"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/admin/marketing-communications-executive-marketing-specialist-panasonic-projector-display-asia-pacific-cc949df2aa0d31a17080604df6e56d8a"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "a5d77e8daf046338",
    "title": "[0580] Shipping Coordinator - Freight Forwarding | Import / Export (Air & Sea) - East - $3.5k",
    "company": "THE SUPREME HR ADVISORY PTE. LTD.",
@@ -23891,124 +23826,6 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/valoris-developpement/jobs/gestionnaire-adv-export-francais-anglais-allemand-h-f_bonneville"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "16dbc2f452bb10e9",
-   "title": "Business Development Executive (Freight Forwarding/Logistics)",
-   "company": "Recruit Expert Pte. Ltd.",
-   "location": "Outram, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development",
-    "international_business"
-   ],
-   "skills": [
-    "export",
-    "import",
-    "incoterms",
-    "international"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 18,
-   "date_posted": "2026-12-04",
-   "salary": "4,000–6,000 SGD/monthly",
-   "description_snippet": "Identify and secure new business opportunities in freight forwarding, shipping and logistics, expanding the company's customer base across Southeast Asia, China, India and the Middle East. Promote NVOCC services, sea freight, air freight, import/export, customs clearance, warehousing and transportation solutions to potential customers. Leverage an existing portfolio of clients and industry contact",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=e9de1c555ca00568"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/logistics/business-development-executive-recruit-expert-183fe63eecc9cf54f7224c00c09ea943"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "84413432920adb53",
-   "title": "Operations Executive | Freight Forwarding",
-   "company": "EMPIRE LOGISTICS PTE. LTD.",
-   "location": "Tanjong Pagar, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "international_business"
-   ],
-   "skills": [
-    "export",
-    "import",
-    "incoterms",
-    "international"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 18,
-   "date_posted": "2026-12-04",
-   "salary": "2,800–3,500 SGD/monthly",
-   "description_snippet": "We are a growing freight forwarding company dedicated to delivering reliable, efficient, and customer-focused logistics solutions worldwide. With a strong global network, we aim to provide seamless shipping experiences while upholding professionalism and service excellence. **Job Responsibilities:** Handle day-to-day sea import & export operations and documentation (e.g., booking, shipping instruc",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=b098b8832ea47a17"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/logistics/operations-executive-freight-forwarding-empire-logistics-8ff6ea3e3922bbcde2367adc2c414f32"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ae62aaf112bb2d34",
-   "title": "Procurement Executive",
-   "company": "BRUNEL INTERNATIONAL SOUTH EAST ASIA PTE. LTD.",
-   "location": "Outram, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "international_business"
-   ],
-   "skills": [
-    "export",
-    "import",
-    "incoterms",
-    "international"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 18,
-   "date_posted": "2026-12-04",
-   "salary": "4,500–5,000 SGD/monthly",
-   "description_snippet": "My client within the Offshore Energy sector with growth plans across the region is looking for a Procurement Executive to cover sourcing, contracting and supplier management for a fleet. Key accountabilities Run competitive tenders and RFQs for materials, spares, equipment and services, and prepare bid comparisons and award recommendations. Build and maintain an approved vendor list. Qualify, onbo",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=5e77328207f0cc16"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/logistics/procurement-executive-brunel-international-south-east-asia-9bfe606e8c8193c7469544ca819b4ed6"
     }
    ],
    "first_seen": "2026-12-03"
@@ -31793,6 +31610,73 @@
    "first_seen": "2026-11-08"
   },
   {
+   "id": "79ef381835152c32",
+   "title": "Assistant(e) Commercial(e) à Temps Partiel (H/F)",
+   "company": "",
+   "location": "89 - Évry",
+   "city": "89 - Evry",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-06",
+   "salary": null,
+   "description_snippet": "À propos du poste Assistant(e) Commercial(e) à Temps Partiel (H/F) Lieu : Évry (91) Prise de poste : immédiat Contrat : Temps partiel (21h) La Food Compagnie est une société spécialisée dans l'importation et la distribution de produits alimentaires. En plein développement, l'entreprise poursuit sa croissance et renforce son organisation afin d'accompagner l'évolution de son activité. Dans le cadre",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://fr.indeed.com/job/assistante-commerciale-%C3%A0-temps-partiel-hf-0d99d8a149b2ea2d?from=poleemploi"
+    }
+   ],
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "73cb4784f959e15c",
+   "title": "MNCs Business Development Executive / Manager / logistics sales / warehousing, freight forwarding, import/export",
+   "company": "RECRUITFLASH PTE. LTD.",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development",
+    "international_business"
+   ],
+   "skills": [
+    "export",
+    "import",
+    "outbound",
+    "sap"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-06",
+   "salary": "10,000–15,000 SGD/monthly",
+   "description_snippet": "**Benefits:** Pleasant working environment Good staff welfare Attractive remuneration package Variable bonus & AWS Medical, dental & insurance benefits Transport/Car allowance Key Responsibilities * Identifyand secure new business opportunities across contract logistics, warehousing,transportation, and freight management sectors. * Acquirenew customers in electronics components, maintenance, repai",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=a268d9dcaa7af047"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "50e9b68021b7ade3",
    "title": "Assistant(e) Administration des Ventes H/F",
    "company": "Chocolaterie De Marlieu",
@@ -32360,6 +32244,39 @@
     }
    ],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "fc9f23221b173ba6",
+   "title": "Marketing Communications Executive / Marketing Specialist (Regional)",
+   "company": "PANASONIC PROJECTOR & DISPLAY ASIA PACIFIC PTE. LTD.",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "international_business",
+    "marketing_operations"
+   ],
+   "skills": [
+    "english"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-04",
+   "salary": "3,300–4,300 SGD/monthly",
+   "description_snippet": "Marketing Executive (Regional) **Working Hours:** Monday to Friday - Office Hours **Working Location:** Bedok **Job Duties:** Support the planning and execution of regional B2B marketing campaigns across Asia Pacific. Create and coordinate marketing content, including website updates, social media posts, EDMs, brochures, presentations, press releases, product materials, and customer success storie",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=bb7b2ed8df71757b"
+    }
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "a53e802a3378f340",
@@ -33124,45 +33041,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "60ea1059bd3a6691",
-   "title": "Business Development Manager",
-   "company": "LG CNS CO., LTD. SINGAPORE BRANCH",
-   "location": "Outram, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development",
-    "international_business"
-   ],
-   "skills": [
-    "english",
-    "international",
-    "pipeline"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 16,
-   "date_posted": "2026-12-04",
-   "salary": "12,000–19,500 SGD/monthly",
-   "description_snippet": "Business Development – Financial Services & Technology Role Overview The Business Development role is responsible for identifying and developing financial services and financial technology business opportunities in Singapore and the Asia-Pacific region, including Korean and Japanese financial institutions, their overseas subsidiaries, and other global financial institutions. The role supports go-t",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=5e030371fc3df20e"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/consulting/business-development-manager-lg-cns-co-singapore-branch-70dbd098dc030f7a2b8af44beb0de389"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "a57e7fbe91458826",
    "title": "Deputy Trade Finance Manager",
    "company": "ONYX SG PTE. LTD.",
@@ -33467,6 +33345,112 @@
     }
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "16dbc2f452bb10e9",
+   "title": "Business Development Executive (Freight Forwarding/Logistics)",
+   "company": "Recruit Expert Pte. Ltd.",
+   "location": "Outram, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development",
+    "international_business"
+   ],
+   "skills": [
+    "export",
+    "import",
+    "incoterms",
+    "international"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-04",
+   "salary": "4,000–6,000 SGD/monthly",
+   "description_snippet": "Identify and secure new business opportunities in freight forwarding, shipping and logistics, expanding the company's customer base across Southeast Asia, China, India and the Middle East. Promote NVOCC services, sea freight, air freight, import/export, customs clearance, warehousing and transportation solutions to potential customers. Leverage an existing portfolio of clients and industry contact",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=e9de1c555ca00568"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "84413432920adb53",
+   "title": "Operations Executive | Freight Forwarding",
+   "company": "EMPIRE LOGISTICS PTE. LTD.",
+   "location": "Tanjong Pagar, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "export",
+    "import",
+    "incoterms",
+    "international"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-04",
+   "salary": "2,800–3,500 SGD/monthly",
+   "description_snippet": "We are a growing freight forwarding company dedicated to delivering reliable, efficient, and customer-focused logistics solutions worldwide. With a strong global network, we aim to provide seamless shipping experiences while upholding professionalism and service excellence. **Job Responsibilities:** Handle day-to-day sea import & export operations and documentation (e.g., booking, shipping instruc",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=b098b8832ea47a17"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ae62aaf112bb2d34",
+   "title": "Procurement Executive",
+   "company": "BRUNEL INTERNATIONAL SOUTH EAST ASIA PTE. LTD.",
+   "location": "Outram, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "export",
+    "import",
+    "incoterms",
+    "international"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 16,
+   "date_posted": "2026-12-04",
+   "salary": "4,500–5,000 SGD/monthly",
+   "description_snippet": "My client within the Offshore Energy sector with growth plans across the region is looking for a Procurement Executive to cover sourcing, contracting and supplier management for a fleet. Key accountabilities Run competitive tenders and RFQs for materials, spares, equipment and services, and prepare bid comparisons and award recommendations. Build and maintain an approved vendor list. Qualify, onbo",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=5e77328207f0cc16"
+    }
+   ],
+   "first_seen": "2026-12-03"
   },
   {
    "id": "ec348f2034768930",
@@ -48865,6 +48849,41 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "60ea1059bd3a6691",
+   "title": "Business Development Manager",
+   "company": "LG CNS CO., LTD. SINGAPORE BRANCH",
+   "location": "Outram, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development",
+    "international_business"
+   ],
+   "skills": [
+    "english",
+    "international",
+    "pipeline"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-04",
+   "salary": "12,000–19,500 SGD/monthly",
+   "description_snippet": "Business Development – Financial Services & Technology Role Overview The Business Development role is responsible for identifying and developing financial services and financial technology business opportunities in Singapore and the Asia-Pacific region, including Korean and Japanese financial institutions, their overseas subsidiaries, and other global financial institutions. The role supports go-t",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=5e030371fc3df20e"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "25c0245f64084490",
    "title": "Assistant(e) Commercial(e) Bilingue Anglais H/F",
    "company": "Groupe Bonnefon",
@@ -49372,47 +49391,6 @@
     {
      "name": "France Travail",
      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GXMS"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "a41cfae69a08556f",
-   "title": "Digital Marketing Executive",
-   "company": "APOLLO SERVICE CENTRE PTE. LTD.",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "marketing_analytics",
-    "performance_marketing"
-   ],
-   "skills": [
-    "google ads",
-    "google analytics",
-    "meta ads",
-    "reporting",
-    "sea",
-    "seo"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 14,
-   "date_posted": "2026-12-04",
-   "salary": "5,000–7,000 SGD/monthly",
-   "description_snippet": "Job Summary We are looking for a creative and results-driven Digital Marketing Executive to manage and execute the company's online marketing activities. The candidate will be responsible for improving brand awareness, increasing online engagement, generating leads and supporting business growth through various digital marketing channels. Key Responsibilities 1. Social Media Management Manage comp",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=36083b81eb16299a"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/admin/digital-marketing-executive-apollo-service-centre-c8eb0d93553e6d3d1cf3d9d3cd0b2bab"
     }
    ],
    "first_seen": "2026-12-04"
@@ -49928,42 +49906,6 @@
     {
      "name": "MyCareersFuture",
      "url": "https://www.mycareersfuture.gov.sg/job/logistics/documentation-executive-lcyl-supreme-hr-advisory-03ad29abf25e30fa1be8ea7b6779103f"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "1bfde95ce9bb742c",
-   "title": "Customer Service Officer /Manufacturing @Senoko",
-   "company": "AIM RECRUIT CONSULTANCY PTE. LIMITED",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "international_business"
-   ],
-   "skills": [
-    "export",
-    "import"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 14,
-   "date_posted": "2026-12-04",
-   "salary": "2,500–4,500 SGD/monthly",
-   "description_snippet": "1. Customer Service Officer /fresh grad welcome/Up to $4500 @Senoko Support Marketing and Sales teams in all marketing and customer support activities. In charge of order processing from order entry until shipment. Liaise with internal and external stakeholders to ensure on time delivery. Prepare shipping documents to ensure complete and comply with import/export regulations. Attend to queries rel",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=3dd3ece0e1a69517"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/admin/customer-service-officer-manufacturing-senoko-aim-recruit-consultancy-955beaa7fcb8cd0399557eea0cdfe889"
     }
    ],
    "first_seen": "2026-12-03"
@@ -66946,42 +66888,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "0938020817de1c8b",
-   "title": "Business Development Executive / Manager / logistics sales / warehousing, freight forwarding, import/export",
-   "company": "RECRUITFLASH PTE. LTD.",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development",
-    "international_business"
-   ],
-   "skills": [
-    "sap"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 12,
-   "date_posted": "2026-12-06",
-   "salary": "5,000–10,000 SGD/monthly",
-   "description_snippet": "**Benefits:** Pleasant working environment Good staff welfare Attractive remuneration package Variable bonus & AWS Medical, dental & insurance benefits Car allowance Key Responsibilities * Identify,pursue and secure new business opportunities for Contract Logistics,Warehousing, Transportation and Freight Management services Achieve Sales Target and Revenue growth through developing new customers. ",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=1b7ea316a4ade309"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/accounting/business-development-executive-manager-logistics-sales-warehousing-freight-forwarding-importexport-recruitflash-0aad77e96cf02d2a1dfceab08b6ae1cc"
-    }
-   ],
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "9ad1da5c067ca09c",
    "title": "Assistant Marketing H/F",
    "company": "Michael Page",
@@ -67259,8 +67165,8 @@
    "work_mode": "onsite",
    "contract": null,
    "categories": [
-    "international_business",
-    "business_development"
+    "business_development",
+    "international_business"
    ],
    "skills": [
     "international",
@@ -67317,6 +67223,43 @@
     }
    ],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "a41cfae69a08556f",
+   "title": "Digital Marketing Executive",
+   "company": "APOLLO SERVICE CENTRE PTE. LTD.",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_analytics",
+    "performance_marketing"
+   ],
+   "skills": [
+    "google ads",
+    "google analytics",
+    "meta ads",
+    "reporting",
+    "sea",
+    "seo"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-04",
+   "salary": "5,000–7,000 SGD/monthly",
+   "description_snippet": "Job Summary We are looking for a creative and results-driven Digital Marketing Executive to manage and execute the company's online marketing activities. The candidate will be responsible for improving brand awareness, increasing online engagement, generating leads and supporting business growth through various digital marketing channels. Key Responsibilities 1. Social Media Management Manage comp",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=36083b81eb16299a"
+    }
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "06dd8904294543e0",
@@ -68077,41 +68020,36 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "f28a64acaf5b694b",
-   "title": "Assistant Sales Leasing Manager",
-   "company": "SKYLINK HOLDINGS LIMITED",
-   "location": "Choa Chu Kang, S00, Singapore",
+   "id": "1bfde95ce9bb742c",
+   "title": "Customer Service Officer /Manufacturing @Senoko",
+   "company": "AIM RECRUIT CONSULTANCY PTE. LIMITED",
+   "location": "Singapore, S00, Singapore",
    "city": "Singapore",
    "region": "singapore",
    "country": "SG",
    "work_mode": "onsite",
    "contract": null,
    "categories": [
-    "assistant"
+    "international_business"
    ],
    "skills": [
-    "excel",
-    "reporting"
+    "export",
+    "import"
    ],
    "bonus_tags": [
-    "english_jd",
-    "assistant_role"
+    "english_jd"
    ],
    "score": 12,
    "date_posted": "2026-12-04",
-   "salary": "4,000–6,000 SGD/monthly",
-   "description_snippet": "**Skylink Holdings Limited (SGX:** XZB) is a leading provider of commercial vehicle leasing, hire-purchase financing, and engineering services in Singapore. Listed on the SGX Catalist Board on 17 September 2025, Skylink has built a strong reputation for reliability, innovation, and customer-focused solutions. Established in 2017, Skylink is your trusted mobility partner, offering a complete range ",
+   "salary": "2,500–4,500 SGD/monthly",
+   "description_snippet": "1. Customer Service Officer /fresh grad welcome/Up to $4500 @Senoko Support Marketing and Sales teams in all marketing and customer support activities. In charge of order processing from order entry until shipment. Liaise with internal and external stakeholders to ensure on time delivery. Prepare shipping documents to ensure complete and comply with import/export regulations. Attend to queries rel",
    "sources": [
     {
      "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=e400decbc34a6906"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/customer-service/assistant-sales-leasing-manager-skylink-holdings-03b02865568fc84e447206b5fdb389c4"
+     "url": "https://sg.indeed.com/viewjob?jk=3dd3ece0e1a69517"
     }
    ],
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-03"
   },
   {
    "id": "451fd95eb7703d76",
@@ -80915,6 +80853,38 @@
    "first_seen": "2026-11-08"
   },
   {
+   "id": "0938020817de1c8b",
+   "title": "Business Development Executive / Manager / logistics sales / warehousing, freight forwarding, import/export",
+   "company": "RECRUITFLASH PTE. LTD.",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development",
+    "international_business"
+   ],
+   "skills": [
+    "sap"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-06",
+   "salary": "5,000–10,000 SGD/monthly",
+   "description_snippet": "**Benefits:** Pleasant working environment Good staff welfare Attractive remuneration package Variable bonus & AWS Medical, dental & insurance benefits Car allowance Key Responsibilities * Identify,pursue and secure new business opportunities for Contract Logistics,Warehousing, Transportation and Freight Management services Achieve Sales Target and Revenue growth through developing new customers. ",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=1b7ea316a4ade309"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "cc57a007351e11b9",
    "title": "Assistant administratif et commercial H/F",
    "company": "Lune et Soleil Diffusion SARL",
@@ -81219,44 +81189,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "2172b1d3befbb2eb",
-   "title": "Full time business development for Financial Industry",
-   "company": "TALEIX PRIVATE LIMITED",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development"
-   ],
-   "skills": [
-    "hubspot",
-    "outbound",
-    "prospecting",
-    "salesforce"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 10,
-   "date_posted": "2026-12-05",
-   "salary": "2,000–2,000 SGD/monthly",
-   "description_snippet": "About the Role Join our client's dynamic financial services team as a full-time Business Development Executive. You will own the front end of the sales cycle: engaging qualified prospects, handling objections confidently, and booking qualified appointments for our financial advisory team. This is a career role for a salesperson who wants to be paid on performance and grow into senior business deve",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=a14d2765589d28c1"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/sales/full-time-business-development-financial-industry-taleix-cdc335a0783415a0687013c94d831337"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "26619cbb621976c8",
    "title": "Sales Manager – Marine & Offshore Industry",
    "company": "OMEGA 365 SINGAPORE PTE. LTD.",
@@ -81316,6 +81248,39 @@
     {
      "name": "MyCareersFuture",
      "url": "https://www.mycareersfuture.gov.sg/job/admin/sales-coordinator-sap-experience-35k-aws-pb-good-job-creations-40f16c1d5a70144832484b685e5787b4"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "f28a64acaf5b694b",
+   "title": "Assistant Sales Leasing Manager",
+   "company": "SKYLINK HOLDINGS LIMITED",
+   "location": "Choa Chu Kang, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "reporting"
+   ],
+   "bonus_tags": [
+    "english_jd",
+    "assistant_role"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-04",
+   "salary": "4,000–6,000 SGD/monthly",
+   "description_snippet": "**Skylink Holdings Limited (SGX:** XZB) is a leading provider of commercial vehicle leasing, hire-purchase financing, and engineering services in Singapore. Listed on the SGX Catalist Board on 17 September 2025, Skylink has built a strong reputation for reliability, innovation, and customer-focused solutions. Established in 2017, Skylink is your trusted mobility partner, offering a complete range ",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=e400decbc34a6906"
     }
    ],
    "first_seen": "2026-12-04"
@@ -82271,40 +82236,6 @@
     {
      "name": "Welcome to the Jungle",
      "url": "https://www.welcometothejungle.com/fr/companies/adenes/jobs/consultant-interne-senior-projets-internationaux-trilingue-f-h_paris_GA_ddwA5la"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "8bffaa2f7bbb66dc",
-   "title": "Sales Executive (Sea Freight/Marymount/Class 3 required/Import and export documentation]",
-   "company": "LINKEDCORP HR CONSULTANCY PTE. LTD.",
-   "location": "Outram, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development",
-    "international_business"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 10,
-   "date_posted": "2026-12-04",
-   "salary": "2,500–3,200 SGD/monthly",
-   "description_snippet": "**Job Descriptions:** Handle sales inquiries and generate and present quotations Develop and execute sales strategies and marketing plans Deliver exceptional customer service to ensure customer satisfaction and build long-term relationships Prepare monthly sales reports **Job Requirements:** Must possess a Class 3 license Minimum GCE ‘O’ level qualification with at least 1-2 years of sales experie",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=aa78e09d1cc5a981"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/logistics/sales-executive-sea-freightmarymountclass-3-requiredimport-export-documentation-linkedcorp-hr-consultancy-57229516e48860701aa6ebad8134efd4"
     }
    ],
    "first_seen": "2026-12-03"
@@ -86530,6 +86461,33 @@
    "first_seen": "2026-11-26"
   },
   {
+   "id": "79c361cb394f14a5",
+   "title": "Growth Marketing Specialist - Project Business (m/f/d)",
+   "company": "Hager",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 10,
+   "date_posted": "2026-12-07",
+   "salary": null,
+   "description_snippet": "Growth Marketing Specialist - Project Business (m/f/d)",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/hager-group/jobs/growth-marketing-specialist-project-business-m-f-d_paris"
+    }
+   ],
+   "first_seen": "2026-11-25"
+  },
+  {
    "id": "0597ad562934dc5c",
    "title": "Freelance Product Marketing Manager (PMM) - SaaS BtobB - H/F - Freelance",
    "company": "Collective.work",
@@ -86559,33 +86517,6 @@
     {
      "name": "France Travail",
      "url": "https://api-v2-multidiff.xtramile.io/collect/3635a06f68f024eb43c5f8b53494e453"
-    }
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "79c361cb394f14a5",
-   "title": "Growth Marketing Specialist - Project Business (m/f/d)",
-   "company": "Hager",
-   "location": "Paris",
-   "city": "Paris",
-   "region": "paris",
-   "country": "FR",
-   "work_mode": "hybrid",
-   "contract": "CDI",
-   "categories": [
-    "performance_marketing"
-   ],
-   "skills": [],
-   "bonus_tags": [],
-   "score": 10,
-   "date_posted": "2026-11-28",
-   "salary": null,
-   "description_snippet": "Growth Marketing Specialist - Project Business (m/f/d)",
-   "sources": [
-    {
-     "name": "Welcome to the Jungle",
-     "url": "https://www.welcometothejungle.com/fr/companies/hager-group/jobs/growth-marketing-specialist-project-business-m-f-d_paris"
     }
    ],
    "first_seen": "2026-11-25"
@@ -93722,6 +93653,40 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "2172b1d3befbb2eb",
+   "title": "Full time business development for Financial Industry",
+   "company": "TALEIX PRIVATE LIMITED",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [
+    "hubspot",
+    "outbound",
+    "prospecting",
+    "salesforce"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-05",
+   "salary": "2,000–2,000 SGD/monthly",
+   "description_snippet": "About the Role Join our client's dynamic financial services team as a full-time Business Development Executive. You will own the front end of the sales cycle: engaging qualified prospects, handling objections confidently, and booking qualified appointments for our financial advisory team. This is a career role for a salesperson who wants to be paid on performance and grow into senior business deve",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=a14d2765589d28c1"
+    }
+   ],
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "151ff39f22a0fe42",
    "title": "Business Analyst CRM Salesforce (H/F)",
    "company": "Teamis",
@@ -94692,6 +94657,36 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "8bffaa2f7bbb66dc",
+   "title": "Sales Executive (Sea Freight/Marymount/Class 3 required/Import and export documentation]",
+   "company": "LINKEDCORP HR CONSULTANCY PTE. LTD.",
+   "location": "Outram, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "international_business",
+    "business_development"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 8,
+   "date_posted": "2026-12-04",
+   "salary": "2,500–3,200 SGD/monthly",
+   "description_snippet": "**Job Descriptions:** Handle sales inquiries and generate and present quotations Develop and execute sales strategies and marketing plans Deliver exceptional customer service to ensure customer satisfaction and build long-term relationships Prepare monthly sales reports **Job Requirements:** Must possess a Class 3 license Minimum GCE ‘O’ level qualification with at least 1-2 years of sales experie",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=aa78e09d1cc5a981"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "5444b34144bd1f54",
    "title": "Part Time Project Sales & Admin Coordinator/Executive (Sales & Marketing)",
    "company": "I-CONSULT TECH PTE. LTD.",
@@ -94719,43 +94714,6 @@
     {
      "name": "MyCareersFuture",
      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/part-time-project-sales-admin-coordinatorexecutive-i-consult-tech-b978e66895919304645ea1596c4a96c3"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "0fae09d8d3003d33",
-   "title": "Digital Marketing Executive",
-   "company": "CLEVERLY SG PTE. LTD.",
-   "location": "Bukit Merah, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "performance_marketing"
-   ],
-   "skills": [
-    "google ads",
-    "meta ads",
-    "seo"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 8,
-   "date_posted": "2026-12-04",
-   "salary": "3,000–4,000 SGD/monthly",
-   "description_snippet": "Cleverly SG is looking for a hands-on marketer to run paid campaigns, manage client websites and publish social media content. You’ll work directly with clients, designers and copywriters. On a typical campaign, you might update a landing page, launch the ads, schedule the supporting posts and report back on how many enquiries came in. What you’ll do Run paid campaigns. Set up and optimise campaig",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=e212750c0ef55176"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/advertising/digital-marketing-executive-cleverly-sg-44837242cb904136083123812e77b6dc"
     }
    ],
    "first_seen": "2026-12-03"
@@ -102316,6 +102274,38 @@
    "first_seen": "2026-11-08"
   },
   {
+   "id": "9ae3d63cf5457508",
+   "title": "Directeur / directrice de la recherche et des relations internationales H/F",
+   "company": "PSL Research University",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "Freelance",
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "international"
+   ],
+   "bonus_tags": [
+    "international",
+    "freelance"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-04",
+   "salary": null,
+   "description_snippet": "### **À propos de nous** Fondée en 1821, composante de l’Université PSL, membre du Campus Condorcet, partie prenant de l’espace Richelieu, l’École nationale des chartes - PSL est un grand établissement universitaire, qui forme des experts en sciences historiques et philologiques et en humanités numériques. Fondé en 1834, installé sur le site du Campus Condorcet, le Comité des travaux historiques e",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=c9a44a738fa2c3f8"
+    }
+   ],
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "959d717fb811f0da",
    "title": "Ingénieur Commercial Export H/F",
    "company": "",
@@ -103348,43 +103338,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "4c5a8b20049c814a",
-   "title": "Digital Marketing Executive (5k/5 days)",
-   "company": "Recruit Fast Pte. Ltd.",
-   "location": "Geylang, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "performance_marketing"
-   ],
-   "skills": [
-    "sea",
-    "seo"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 6,
-   "date_posted": "2026-12-04",
-   "salary": "4,000–5,500 SGD/monthly",
-   "description_snippet": "Company Overview Recruit Fast is a Singapore-based employment agency specializing in connecting employers with skilled professionals across industries. We prioritize clients, candidates, and colleagues with a focus on collaboration, integrity, and innovation. Job Summary Support digital marketing initiatives by creating B2B content, managing website and social media operations, and enhancing user ",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=6a0f61a9a5676e11"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/marketing/digital-marketing-executive-recruit-fast-65e3868c28cadef350992a2551cb96d0"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "dcd78e75a41c799e",
    "title": "Full-time Communications Executive (English & Mandarin Speaking)",
    "company": "Quintessential Education",
@@ -103867,6 +103820,39 @@
     {
      "name": "MyCareersFuture",
      "url": "https://www.mycareersfuture.gov.sg/job/customer-service/sales-marketing-coordinator-altius-org-b3ca42447e94e7a502d6ba4ce4302297"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "0fae09d8d3003d33",
+   "title": "Digital Marketing Executive",
+   "company": "CLEVERLY SG PTE. LTD.",
+   "location": "Bukit Merah, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "google ads",
+    "meta ads",
+    "seo"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-04",
+   "salary": "3,000–4,000 SGD/monthly",
+   "description_snippet": "Cleverly SG is looking for a hands-on marketer to run paid campaigns, manage client websites and publish social media content. You’ll work directly with clients, designers and copywriters. On a typical campaign, you might update a landing page, launch the ads, schedule the supporting posts and report back on how many enquiries came in. What you’ll do Run paid campaigns. Set up and optimise campaig",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=e212750c0ef55176"
     }
    ],
    "first_seen": "2026-12-03"
@@ -116354,6 +116340,34 @@
    "first_seen": "2026-11-08"
   },
   {
+   "id": "3839572624d40344",
+   "title": "Barista H/F café de spécialité",
+   "company": "Dally café",
+   "location": "Paris 10e, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-06",
+   "salary": null,
+   "description_snippet": "**Barista H/F – CDI temps partiel – à partir de 12.59€ brut / heure – Paris (75)** Nous recherchons un(e) barista expérimenté(e) pour rejoindre notre coffee shop à Paris, dédié aux cafés de spécialité du Yunnan et aux pâtisseries d'inspiration asiatique. Vous préparerez des boissons de qualité, servirez une clientèle française et internationale, et contribuerez à une expérience client chaleureuse ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=d3300b585452eeed"
+    }
+   ],
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "a5cbbea42bdb4b57",
    "title": "Digital Marketing & Social Media Executive (Graphic Design) #10266",
    "company": "ANRADUS PTE. LTD.",
@@ -117063,6 +117077,39 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "4c5a8b20049c814a",
+   "title": "Digital Marketing Executive (5k/5 days)",
+   "company": "Recruit Fast Pte. Ltd.",
+   "location": "Geylang, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "sea",
+    "seo"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 4,
+   "date_posted": "2026-12-04",
+   "salary": "4,000–5,500 SGD/monthly",
+   "description_snippet": "Company Overview Recruit Fast is a Singapore-based employment agency specializing in connecting employers with skilled professionals across industries. We prioritize clients, candidates, and colleagues with a focus on collaboration, integrity, and innovation. Job Summary Support digital marketing initiatives by creating B2B content, managing website and social media operations, and enhancing user ",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=6a0f61a9a5676e11"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "6150b6e76239bd9d",
    "title": "Responsable Grands Comptes Europe H/F",
    "company": "Sisley Paris",
@@ -117467,42 +117514,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "40719f986a276c17",
-   "title": "AI Solutions Sales & Business Development Executive",
-   "company": "Blackbox Research Pte Ltd",
-   "location": "Clementi, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development"
-   ],
-   "skills": [
-    "lead generation"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 4,
-   "date_posted": "2026-12-04",
-   "salary": "4,000–5,000 SGD/monthly",
-   "description_snippet": "We are seeking an AI Solutions Sales & Business Development Executive to support the commercial growth of its proprietary AI-powered research solutions. This is an opportunity to join a reputable, longstanding business investing in the next generation of AI-enabled professional services. The Role Working closely with our Client Servicing and Research team, you will help introduce, demonstrate and ",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=c9ae6a62862b608c"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/consulting/ai-solutions-sales-business-development-executive-blackbox-research-236ff8e23ca60b707cab5f55c98961c3"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "1d1f36f6725a7c11",
    "title": "Business Development Executive (Food Manufacturer)",
    "company": "INTUIT RECRUITMENT PTE. LTD.",
@@ -117791,41 +117802,6 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=c348473b9d426ad5"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "a030c28d1e3f5969",
-   "title": "Customer Success Consultant",
-   "company": "EVOLVETECH SYSTEMS PTE. LTD.",
-   "location": "Bugis, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "customer"
-   ],
-   "skills": [
-    "retention"
-   ],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 4,
-   "date_posted": "2026-12-04",
-   "salary": "3,500–6,000 SGD/monthly",
-   "description_snippet": "Role purpose Help clients select, implement and get value from Evolvetech’s ERP solutions. The role supports discovery and proposals, coordinates onboarding and acceptance testing, and develops ongoing client relationships. Responsibilities 1. Deliver ERP product demonstrations and conduct client discovery to understand business needs, pain points and system requirements. 2. Review and refine AI-g",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=825c0558484a0a2f"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/consulting/customer-success-consultant-evolvetech-systems-e5ed34013afbdd63811e1c4548c625e9"
     }
    ],
    "first_seen": "2026-12-04"
@@ -131607,39 +131583,6 @@
    "first_seen": "2026-11-08"
   },
   {
-   "id": "f469983c40e1bc84",
-   "title": "Business Development Manager/ Executive /MNCs Logistic Sales Manager (freight forwarding / logistics / Shipping/ Transportation )",
-   "company": "RECRUITFLASH PTE. LTD.",
-   "location": "Singapore, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 2,
-   "date_posted": "2026-12-06",
-   "salary": "8,000–13,000 SGD/monthly",
-   "description_snippet": "**Benefits:** Pleasant working environment Good staff welfare Attractive remuneration package Variable bonus & AWS Medical, dental & insurance benefits Car allowance **ROLE 1 :** Head of Project Logistics / Business DevelopmentProject/ Sales manager (Experience inselling project cargo, breakbulk, heavy lift, oversized cargo, and multimodaltransportation solutions) **Benefits:** Pleasant working en",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=26675b4a5c3fe7d9"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/accounting/business-development-manager-executive-mncs-logistic-sales-manager-recruitflash-231b4f7ee70496271fad1797d6dd4c9c"
-    }
-   ],
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "32f521a491d1b352",
    "title": "Sales Executive (Analytical/ Life Science)",
    "company": "Chemoscience Pte Ltd",
@@ -131734,39 +131677,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "8ebf8f4af4104b6c",
-   "title": "ACMV & Cleanroom Business Development Executive",
-   "company": "QUEST TECHNOLOGY (S) PTE LTD",
-   "location": "Geylang, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 2,
-   "date_posted": "2026-12-05",
-   "salary": "6,000–8,000 SGD/monthly",
-   "description_snippet": "**Key Roles & Responsibilities:** **Business Development & Sales:** * Identify, prospect, and develop new cleanrooms, operating theatres, laboratories, controlled environments, data centres and ACMV project opportunities within Singapore and targeted Southeast Asian markets. * Build and maintain strong, long-lasting relationships with key decision-makers, including M&E consultants, architects, dev",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=481941982c6182d1"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/building-construction/acmv-cleanroom-business-development-executive-quest-technology-fa4c6f2daf159f0f9e937718bd8f2c94"
-    }
-   ],
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "cc7fb5960ef56022",
    "title": "Sales Manager (3c6cG0)",
    "company": "Erast Pte Ltd",
@@ -131827,6 +131737,69 @@
     }
    ],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "40719f986a276c17",
+   "title": "AI Solutions Sales & Business Development Executive",
+   "company": "Blackbox Research Pte Ltd",
+   "location": "Clementi, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [
+    "lead generation"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 2,
+   "date_posted": "2026-12-04",
+   "salary": "4,000–5,000 SGD/monthly",
+   "description_snippet": "We are seeking an AI Solutions Sales & Business Development Executive to support the commercial growth of its proprietary AI-powered research solutions. This is an opportunity to join a reputable, longstanding business investing in the next generation of AI-enabled professional services. The Role Working closely with our Client Servicing and Research team, you will help introduce, demonstrate and ",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=c9ae6a62862b608c"
+    }
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "a030c28d1e3f5969",
+   "title": "Customer Success Consultant",
+   "company": "EVOLVETECH SYSTEMS PTE. LTD.",
+   "location": "Bugis, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "retention"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 2,
+   "date_posted": "2026-12-04",
+   "salary": "3,500–6,000 SGD/monthly",
+   "description_snippet": "Role purpose Help clients select, implement and get value from Evolvetech’s ERP solutions. The role supports discovery and proposals, coordinates onboarding and acceptance testing, and develops ongoing client relationships. Responsibilities 1. Deliver ERP product demonstrations and conduct client discovery to understand business needs, pain points and system requirements. 2. Review and refine AI-g",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=825c0558484a0a2f"
+    }
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "c9b9b35b8e41dd85",
@@ -132599,38 +132572,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "86fbdf52bc4b98d0",
-   "title": "Project Manager",
-   "company": "ANTARES MANAGEMENT SERVICES PTE. LTD.",
-   "location": "River Valley, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [],
-   "skills": [],
-   "bonus_tags": [
-    "chinese",
-    "english_jd"
-   ],
-   "score": 2,
-   "date_posted": "2026-12-04",
-   "salary": "4,000–6,000 SGD/monthly",
-   "description_snippet": "We are seeking a hands-on Project Manager to lead the implementation, delivery, and ongoing management of technology solutions and mobility projects. The successful candidate will serve as the primary point of contact for clients and work closely with internal teams, transport operators, vendors, and other stakeholders to ensure project success, operational excellence, and customer satisfaction. K",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=7d2bf6ca1a0209f4"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-antares-management-services-af074ba71da6084f11992aecc08e66be"
-    }
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "fe48f13d1e70bf2d",
    "title": "Business Development Executive",
    "company": "THE SMART LOCAL PTE. LTD.",
@@ -132782,73 +132723,6 @@
     {
      "name": "MyCareersFuture",
      "url": "https://www.mycareersfuture.gov.sg/job/education-training/digital-marketing-executive-recruit-expert-05f8d5aa5dceea88c77c2d9222b0b0e6"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "107ceef026921f37",
-   "title": "Business Development Executive",
-   "company": "KINGS MANPOWER GLOBAL PTE. LTD.",
-   "location": "Bukit Merah, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "business_development"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "english_jd"
-   ],
-   "score": 2,
-   "date_posted": "2026-12-04",
-   "salary": "6,000–7,500 SGD/monthly",
-   "description_snippet": "We are a fast-growing organization committed to delivering innovative solutions and exceptional value to our clients. As we continue to expand our presence in Singapore and across the region, we are seeking a dynamic and results-driven Business Development Executive to join our team. **Key Responsibilities:** * Identify, develop, and manage new business opportunities to drive company growth. * Bui",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=19b12302442cb0ee"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/admin/business-development-executive-sir-handphone-shop-2827f09fabef010266cec82fe8095cbc"
-    }
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "b67fe7aed6d43416",
-   "title": "Marketing Executive",
-   "company": "ORCHARD SCOTTS DENTAL PTE. LTD.",
-   "location": "River Valley, S00, Singapore",
-   "city": "Singapore",
-   "region": "singapore",
-   "country": "SG",
-   "work_mode": "onsite",
-   "contract": null,
-   "categories": [
-    "marketing_operations"
-   ],
-   "skills": [],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 2,
-   "date_posted": "2026-12-04",
-   "salary": "2,800–3,200 SGD/monthly",
-   "description_snippet": "The role - Orchard Scotts Dental is a premium aesthetic dental practice, founded by Dr Jerry Lim and Dr Ronnie Yap and built on a simple idea: considered work, done properly, that is meant to last. Our founders have spent close to two decades refining that approach — and teaching it to practitioners across Singapore. We are looking for one marketing executive to help tell that story well, and to l",
-   "sources": [
-    {
-     "name": "Indeed SG",
-     "url": "https://sg.indeed.com/viewjob?jk=87b96d6eb05a1066"
-    },
-    {
-     "name": "MyCareersFuture",
-     "url": "https://www.mycareersfuture.gov.sg/job/marketing/marketing-executive-orchard-scotts-dental-41ad50a6673e872ebc99db30ac558fa8"
     }
    ],
    "first_seen": "2026-12-03"
@@ -137458,6 +137332,35 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "f469983c40e1bc84",
+   "title": "Business Development Manager/ Executive /MNCs Logistic Sales Manager (freight forwarding / logistics / Shipping/ Transportation )",
+   "company": "RECRUITFLASH PTE. LTD.",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-06",
+   "salary": "8,000–13,000 SGD/monthly",
+   "description_snippet": "**Benefits:** Pleasant working environment Good staff welfare Attractive remuneration package Variable bonus & AWS Medical, dental & insurance benefits Car allowance **ROLE 1 :** Head of Project Logistics / Business DevelopmentProject/ Sales manager (Experience inselling project cargo, breakbulk, heavy lift, oversized cargo, and multimodaltransportation solutions) **Benefits:** Pleasant working en",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=26675b4a5c3fe7d9"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "70adc6ea910d364e",
    "title": "Account Manager Secteur Public",
    "company": "Groupe Talents Handicap",
@@ -137779,6 +137682,35 @@
     }
    ],
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "8ebf8f4af4104b6c",
+   "title": "ACMV & Cleanroom Business Development Executive",
+   "company": "QUEST TECHNOLOGY (S) PTE LTD",
+   "location": "Geylang, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-05",
+   "salary": "6,000–8,000 SGD/monthly",
+   "description_snippet": "**Key Roles & Responsibilities:** **Business Development & Sales:** * Identify, prospect, and develop new cleanrooms, operating theatres, laboratories, controlled environments, data centres and ACMV project opportunities within Singapore and targeted Southeast Asian markets. * Build and maintain strong, long-lasting relationships with key decision-makers, including M&E consultants, architects, dev",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=481941982c6182d1"
+    }
+   ],
+   "first_seen": "2026-12-05"
   },
   {
    "id": "6a420f579a5a1b0e",
@@ -138183,6 +138115,34 @@
     }
    ],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "86fbdf52bc4b98d0",
+   "title": "Project Manager",
+   "company": "ANTARES MANAGEMENT SERVICES PTE. LTD.",
+   "location": "River Valley, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-04",
+   "salary": "4,000–6,000 SGD/monthly",
+   "description_snippet": "We are seeking a hands-on Project Manager to lead the implementation, delivery, and ongoing management of technology solutions and mobility projects. The successful candidate will serve as the primary point of contact for clients and work closely with internal teams, transport operators, vendors, and other stakeholders to ensure project success, operational excellence, and customer satisfaction. K",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=7d2bf6ca1a0209f4"
+    }
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "80a531d8813140de",
@@ -139765,6 +139725,65 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=85f65355c8446176"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "107ceef026921f37",
+   "title": "Business Development Executive",
+   "company": "KINGS MANPOWER GLOBAL PTE. LTD.",
+   "location": "Bukit Merah, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-04",
+   "salary": "6,000–7,500 SGD/monthly",
+   "description_snippet": "We are a fast-growing organization committed to delivering innovative solutions and exceptional value to our clients. As we continue to expand our presence in Singapore and across the region, we are seeking a dynamic and results-driven Business Development Executive to join our team. **Key Responsibilities:** * Identify, develop, and manage new business opportunities to drive company growth. * Bui",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=19b12302442cb0ee"
+    }
+   ],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "b67fe7aed6d43416",
+   "title": "Marketing Executive",
+   "company": "ORCHARD SCOTTS DENTAL PTE. LTD.",
+   "location": "River Valley, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-04",
+   "salary": "2,800–3,200 SGD/monthly",
+   "description_snippet": "The role - Orchard Scotts Dental is a premium aesthetic dental practice, founded by Dr Jerry Lim and Dr Ronnie Yap and built on a simple idea: considered work, done properly, that is meant to last. Our founders have spent close to two decades refining that approach — and teaching it to practitioners across Singapore. We are looking for one marketing executive to help tell that story well, and to l",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=87b96d6eb05a1066"
     }
    ],
    "first_seen": "2026-12-03"
