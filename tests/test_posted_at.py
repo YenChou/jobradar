@@ -105,3 +105,12 @@ def test_teaching_jobs_are_excluded():
               "Assistant Export", "Chef de projet marketing", "Profit & Loss Analyst",
               "Responsable formation professionnelle"):
         assert not enrich.excluded_title(t, CFG), t
+
+
+def test_removed_source_is_dropped_from_history():
+    hist = {"a": {"id": "a", "sources": [{"name": "MyCareersFuture", "url": "m"}]},
+            "b": {"id": "b", "sources": [{"name": "Indeed SG", "url": "i"}, {"name": "MyCareersFuture", "url": "m"}]},
+            "c": {"id": "c", "sources": [{"name": "Indeed", "url": "x"}]}}
+    out = main.drop_removed_sources(hist)
+    assert sorted(out) == ["b", "c"]
+    assert out["b"]["sources"] == [{"name": "Indeed SG", "url": "i"}]

@@ -61,7 +61,8 @@ def test_scrape_all_skips_late_sources_when_time_runs_out():
         raw, stats = main.scrape_all(main.load_cfg(), set())
     assert ran == ["Indeed", "WTTJ"], ran
     assert stats["Indeed"] == 1 and stats["Welcome to the Jungle"] == 1
-    assert stats["France Travail"] == 0 and stats["MyCareersFuture"] == 0 and stats["Indeed SG"] == 0
+    assert stats["France Travail"] == 0 and stats["Indeed SG"] == 0
+    assert "MyCareersFuture" not in stats, "MyCareersFuture 已停用（只開放新加坡公民與永久居民投遞）"
     assert len(raw) == 2
     assert net.RUN_DEADLINE is None, "抓完要取消整輪上限，不影響之後的程式"
 
