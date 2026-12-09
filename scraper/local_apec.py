@@ -102,7 +102,7 @@ def run(push: bool = True) -> dict:
             kept.sort(key=lambda j: -j["score"])
             _write_json(LATEST, {"started_at": record["started_at"], "jobs": [
                 {k: j.get(k) for k in ("title", "company", "city", "location", "categories",
-                                       "bonus_tags", "score", "date_posted")}
+                                       "bonus_tags", "score", "date_posted", "posted_at")}
                 | {"url": j["sources"][0]["url"]} for j in kept]})
             if push:
                 ok, msg = git_push()

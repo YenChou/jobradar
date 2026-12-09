@@ -23,7 +23,7 @@ from bs4 import BeautifulSoup
 
 from scraper.net import TIMEOUT, Budget, blocked_reason, report_blocked, retry_call, session
 from scraper.sources.indeed_jobspy import _salary
-from scraper.util import clean_str, to_date_str
+from scraper.util import PARIS, clean_str, to_date_str, to_utc_iso
 
 log = logging.getLogger("chasse.hellowork")
 HTTP = session()
@@ -171,6 +171,10 @@ def _parse_detail(html: str, job: dict) -> dict:
     date = to_date_str(clean_str(posting.get("datePosted"))[:10] or None)
     if date:
         out["date_posted"] = date
+        # 時刻也是巴黎當地時間（尾巴的 Z 不可信），所以去掉時區、當成巴黎時間換算
+        at = to_utc_iso(clean_str(posting.get("datePosted"))[:19], naive_tz=PARIS)
+        if at:
+            out["posted_at"] = at
     org = posting.get("hiringOrganization")
     if not job.get("company") and isinstance(org, dict) and clean_str(org.get("name")):
         out["company"] = clean_str(org.get("name"))
