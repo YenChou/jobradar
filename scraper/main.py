@@ -68,7 +68,7 @@ def load_cfg() -> dict:
 
 def scrape_all(cfg: dict, known_urls: set[str], ft_days: int | None = None) -> tuple[list[dict], dict]:
     from scraper.sources import (apec, career_pages, france_travail, hellowork, indeed_jobspy, isarta,
-                                 mycareersfuture, wttj)
+                                 wttj)
 
     hours_old = int(os.environ.get("HOURS_OLD", "72"))
     per_term = int(os.environ.get("RESULTS_PER_TERM", "50"))
@@ -96,7 +96,10 @@ def scrape_all(cfg: dict, known_urls: set[str], ft_days: int | None = None) -> t
         # 新加坡：同一套職類規則，地區一律「新加坡」，另外看「需法文」
         ("Indeed SG", lambda: indeed_jobspy.fetch(sg_terms, hours_old, per_term, country="Singapore",
                                                   source="Indeed SG", country_code="SG", time_budget_s=240)),
-        ("MyCareersFuture", lambda: mycareersfuture.fetch(sg_terms, hours_old)),
+        # MyCareersFuture 已移除：投遞要用 Singpass 登入，只開放新加坡公民與永久居民，
+        # 使用者沒辦法註冊投遞。模組（sources/mycareersfuture.py）留著，要重新啟用把這行加回來：
+        #   ("MyCareersFuture", lambda: mycareersfuture.fetch(sg_terms, hours_old)),
+        # 並把它從下面的 REMOVED_SOURCES 拿掉。
     ]
     try:
         for i, (name, fn) in enumerate(sources):
@@ -144,13 +147,30 @@ def local_apec() -> dict | None:
     return {"generated_at": d["generated_at"], "jobs": d.get("jobs", [])}
 
 
+# 已停用的來源：歷史資料裡的連結一併拿掉，只剩這些來源的職缺整筆下架。
+REMOVED_SOURCES = {"MyCareersFuture"}
+
+
+def drop_removed_sources(jobs: dict[str, dict]) -> dict[str, dict]:
+    out = {}
+    for jid, j in jobs.items():
+        srcs = [s for s in j.get("sources") or [] if s.get("name") not in REMOVED_SOURCES]
+        if srcs:
+            j["sources"] = srcs
+            out[jid] = j
+    return out
+
+
 def history_keeps(j: dict, cfg: dict, cutoff: str, today: str) -> bool:
     """歷史職缺留不留：30 天內，而且用「目前的」排除規則仍然不排除（規則更新即回溯生效）。
     國家要帶進去：新加坡職缺職稱裡的 🇸🇬 不算海外市場，少了它會在下一輪被清掉。"""
     return ((j.get("first_seen") or today) >= cutoff
             and not enrich.excluded_title(j.get("title", ""), cfg,
                                           requires_chinese="chinese" in (j.get("bonus_tags") or []),
-                                          country=j.get("country") or "FR"))
+                                          country=j.get("country") or "FR")
+            # 存下來的只有摘要前 400 字，能擋多少算多少；完整內文在抓取時由 classify 把關
+            and not enrich.residents_only(norm(f"{j.get('title', '')} {j.get('description_snippet', '')}"),
+                                          j.get("country") or "FR"))
 
 
 def recompute_regions(jobs: list[dict], cfg: dict) -> None:
@@ -288,6 +308,7 @@ def main() -> int:
     if OUT.exists():
         try:
             history = {j["id"]: j for j in json.loads(OUT.read_text(encoding="utf-8")).get("jobs", [])}
+            history = drop_removed_sources(history)
         except (json.JSONDecodeError, KeyError):
             log.warning("既有 jobs.json 無法解析，視為首次執行")
 

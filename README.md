@@ -44,8 +44,8 @@ keywords.yml                           所有分類與排序規則（改這裡�
   Indeed 的 contract、France Travail 的 LIB）、職稱的 freelance，或內文的 mission freelance／TJM／
   portage salarial／auto-entrepreneur。「中文翻譯」標籤：翻譯、口譯、在地化、字幕、審稿且要中文的職缺，
   不屬於行銷職類也收。合約篩選也多一個 Freelance。
-- **新加坡**：另外抓 Indeed Singapore 與 MyCareersFuture（新加坡政府求職入口，要申請工作簽的
-  職缺雇主得先在這裡刊登）。職稱沿用同一套，加上法文能力的搜尋詞；地區篩選選「新加坡」。
+- **新加坡**：另外抓 Indeed Singapore（MyCareersFuture 已停用：投遞要用 Singpass 登入，
+  只開放新加坡公民與永久居民）。職稱沿用同一套，加上法文能力的搜尋詞；地區篩選選「新加坡」。
   「需法文」標籤只標新加坡的職缺，跟「需中文」一樣，明確要求法文的職缺不限職類都收。
 - **篩選**：時間、職類、地區、工作型態、合約、標籤（需中文／國際／英文JD／Assistant／影音內容）、來源、投遞狀態。
 - **英文JD**：職缺內文是用英文寫的（數英文、法文常用虛詞的比例判斷，只看內文不看職稱）。

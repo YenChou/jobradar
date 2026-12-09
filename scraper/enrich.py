@@ -33,6 +33,29 @@ REUNION_PAT = re.compile(r"\b974\d{0,3}\b|reunion")   # Saint-Denis 也是留尼
 LOC_CODE_PAT = re.compile(r"^(\d{2}|2a|2b) - |\((\d{2,3}|2a|2b)\)|\b\d{5}\b|, [a-z0-9]{1,4}, france$")
 
 
+# 新加坡職缺內文明寫「只限公民／永久居民」或「不提供工作簽」的，外國人投不了。
+# 比對的是 norm() 過的文字（小寫、無重音）。寧可漏抓，不要誤殺：
+# 單純提到 Singaporeans／PR（公關也叫 PR）不算，要有 only、must be、不贊助簽證這類字眼。
+_SG = r"(?:singaporeans?|singapore citizens?|sg citizens?|citizens?|locals?)"
+_PR = r"(?:singapore |sg )?(?:prs?|permanent residents?)"
+_SG_OR_PR = rf"{_SG}(?:\s*(?:and|or|/|&|,)\s*{_PR})?"
+RESIDENTS_ONLY_PAT = re.compile("|".join([
+    rf"\b{_SG_OR_PR}\s+only\b",                                   # Singaporeans and PRs only
+    rf"\bonly\s+(?:for\s+|open\s+to\s+)?{_SG_OR_PR}\b(?!\s+shortlisted)",   # only Singaporeans / only open to …
+    rf"\b(?:open|applicable|available)\s+(?:only\s+)?to\s+{_SG_OR_PR}\s+only\b",
+    rf"\bmust\s+be\s+(?:a\s+)?{_SG}\b",                          # must be a Singapore citizen …
+    rf"\b{_SG}\s*(?:and|or|/|&)\s*{_PR}\s+(?:may|need|can)\s+apply\b",
+    r"\bno\s+(?:work\s+pass|work\s+visa|visa|employment\s+pass|ep)\s+(?:sponsorship|application)",
+    r"\b(?:do|does|will)\s+not\s+(?:require|need|provide|offer|sponsor)\b[^.]{0,60}\b(?:sponsorship|work\s+pass(?:es)?|work\s+visas?|employment\s+pass(?:es)?)\b",
+    r"\b(?:unable|not\s+able)\s+to\s+(?:sponsor|provide)\b[^.]{0,40}\b(?:work\s+pass|visa|employment\s+pass)",
+    r"\bwithout\s+(?:the\s+need\s+for\s+)?(?:visa\s+|work\s+pass\s+)?sponsorship\b",
+]))
+
+
+def residents_only(text_n: str, country: str) -> bool:
+    return country == "SG" and bool(RESIDENTS_ONLY_PAT.search(text_n))
+
+
 def classify(job: dict, cfg: dict) -> dict | None:
     """回傳補完欄位的職缺；被硬性排除時回傳 None。"""
     title_n = norm(job.get("title"))
@@ -48,6 +71,8 @@ def classify(job: dict, cfg: dict) -> dict | None:
 
     # 1) 硬性排除：Stage/Alternance 與針對其他國家市場的職缺
     if excluded_title(clean_str(job.get("title")), cfg, requires_chinese=keep, country=country):
+        return None
+    if residents_only(text_n, country):
         return None
 
     # 2) 分類：職稱優先，職稱沒中用描述補判

@@ -105,3 +105,35 @@ def test_teaching_jobs_are_excluded():
               "Assistant Export", "Chef de projet marketing", "Profit & Loss Analyst",
               "Responsable formation professionnelle"):
         assert not enrich.excluded_title(t, CFG), t
+
+
+def test_removed_source_is_dropped_from_history():
+    hist = {"a": {"id": "a", "sources": [{"name": "MyCareersFuture", "url": "m"}]},
+            "b": {"id": "b", "sources": [{"name": "Indeed SG", "url": "i"}, {"name": "MyCareersFuture", "url": "m"}]},
+            "c": {"id": "c", "sources": [{"name": "Indeed", "url": "x"}]}}
+    out = main.drop_removed_sources(hist)
+    assert sorted(out) == ["b", "c"]
+    assert out["b"]["sources"] == [{"name": "Indeed SG", "url": "i"}]
+
+
+def test_singapore_residents_only_jobs_are_excluded():
+    from scraper.util import norm
+    yes = ["Open to Singaporeans and Permanent Residents only.", "Singaporeans only", "Only Singaporeans may apply",
+           "Singapore Citizens / PRs only", "Candidates must be a Singapore Citizen or PR",
+           "Singaporeans and PRs may apply", "No work pass sponsorship is available",
+           "have the permanent right to work in Singapore, and do not require Google's sponsorship of a visa",
+           "We are unable to sponsor a work pass for this role", "Only for Singaporean",
+           "able to work in Singapore without sponsorship"]
+    no = ["PR & Influencer Marketing Executive", "We regret that only shortlisted candidates will be notified",
+          "communicate effectively with citizens", "trusted advisor of customer's executive sponsors",
+          "As a PR Manager you will be the voice", "Singaporeans and PRs are welcome", "sponsored examinations",
+          "French speaking account manager, local market knowledge", "Work pass will be applied for the candidate"]
+    for t in yes:
+        assert enrich.residents_only(norm(t), "SG"), t
+        assert not enrich.residents_only(norm(t), "FR"), t   # 只套在新加坡
+    for t in no:
+        assert not enrich.residents_only(norm(t), "SG"), t
+    base = {"title": "Marketing Coordinator", "company": "X", "location": "Singapore", "source": "Indeed SG",
+            "country": "SG", "url": "u"}
+    assert enrich.classify(base | {"description": "marketing campaigns. Singaporeans only."}, CFG) is None
+    assert enrich.classify(base | {"description": "marketing campaigns, CRM, emailing."}, CFG) is not None
