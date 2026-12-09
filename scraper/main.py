@@ -216,23 +216,19 @@ SOURCE_DAY_TZ = {"Indeed": timezone.utc, "Indeed SG": timezone.utc,
 ISO = "%Y-%m-%dT%H:%M:%SZ"
 
 
-def estimate_posted_at(j: dict, now: datetime, prev_run: datetime | None, fresh: bool) -> str:
-    """來源只給日期時，推估刊登時刻（UTC ISO）——取「最早可能」的那一刻。
+def estimate_posted_at(j: dict, now: datetime) -> str:
+    """來源只給日期時，推估刊登時刻（UTC ISO）——取「最晚可能」的那一刻。
 
-    取最早，是為了讓網站的「24 小時內」不放水：推估的時刻只會比實際早，
-    所以列在 24 小時內的職缺，實際刊登時間一定也在 24 小時內（代價是少數職缺會提早離開）。
-    最早可能＝公告日當天的零點；這一輪才第一次抓到的，上一輪還沒有它，
-    所以再往後推到上一輪抓取的時刻（如果那落在公告日當天）。"""
+    取最晚，是為了不讓真的在 24 小時內的職缺提早從網站的「24 小時內」消失：
+    推估的時刻只會比實際晚，所以該留的都留著（代價是少數職缺會多留最多一天）。
+    最晚可能＝公告日當天結束；公告日是今天的，就是現在（抓到的這一刻）。"""
     src = (j.get("sources") or [{}])[0].get("name")
     tz = SOURCE_DAY_TZ.get(src, PARIS)
     try:
-        start = datetime.strptime(j["date_posted"], "%Y-%m-%d").replace(tzinfo=tz)
+        end = datetime.strptime(j["date_posted"], "%Y-%m-%d").replace(tzinfo=tz) + timedelta(days=1, seconds=-1)
     except (ValueError, TypeError, KeyError):
-        start = now
-    lo = start
-    if fresh and prev_run and start < prev_run < start + timedelta(days=1):
-        lo = prev_run
-    return min(lo, now).astimezone(timezone.utc).strftime(ISO)
+        end = now
+    return min(end, now).astimezone(timezone.utc).strftime(ISO)
 
 
 def demo_jobs() -> tuple[list[dict], dict]:
@@ -282,24 +278,16 @@ def main() -> int:
     today = paris_today()
     now = datetime.now(timezone.utc)
     history = {}
-    prev_run = None   # 上一輪抓取的時刻：推估只有日期的職缺是幾點刊登的要用
     if OUT.exists():
         try:
-            prev = json.loads(OUT.read_text(encoding="utf-8"))
-            history = {j["id"]: j for j in prev.get("jobs", [])}
-            prev_run = datetime.strptime(prev.get("generated_at") or "", ISO).replace(tzinfo=timezone.utc)
+            history = {j["id"]: j for j in json.loads(OUT.read_text(encoding="utf-8")).get("jobs", [])}
         except (json.JSONDecodeError, KeyError):
             log.warning("既有 jobs.json 無法解析，視為首次執行")
-        except ValueError:
-            pass   # generated_at 缺或格式不對：沒有上一輪的時刻可參考而已
 
-    fresh: set[str] = set()   # 這一輪才第一次出現的職缺
     for j in kept:
         old = history.get(j["id"])
         if old and not same_posting(j, old):
             old = None   # 同公司同職稱、但在別的城市另開的缺：當成新職缺
-        if not old:
-            fresh.add(j["id"])
         j["first_seen"] = old.get("first_seen", today) if old else today
         # kept 裡的 j 是這次重新分類出來的新物件，會整筆蓋掉舊紀錄。公告日要接回
         # 上次的：(1) 列表型來源這次若沒花詳情頁名額，date_posted 會是 None，被補成
@@ -358,11 +346,11 @@ def main() -> int:
             j.pop("posted_at_assumed", None)
 
     # 刊登時刻：網站的「24 小時內／3 天內／7 天內」用它滾動計算。來源有給時刻的照用；
-    # 只給日期的推估一個最早可能的時刻，標成 posted_at_assumed（畫面顯示「約」）。
+    # 只給日期的推估一個最晚可能的時刻，標成 posted_at_assumed（畫面顯示「約」）。
     # 推估過的不重算，免得同一筆職缺每一輪換一個時刻。
     for j in jobs:
         if not j.get("posted_at"):
-            j["posted_at"] = estimate_posted_at(j, now, prev_run, j["id"] in fresh)
+            j["posted_at"] = estimate_posted_at(j, now)
             j["posted_at_assumed"] = True
         elif not j.get("posted_at_assumed"):
             j.pop("posted_at_assumed", None)

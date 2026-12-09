@@ -196,7 +196,7 @@
     <div class="row">
       <span class="lbl">時間</span>
       <div class="seg" id="seg-view" role="group" aria-label="時間範圍">
-        <button data-v="24h" aria-pressed="false" title="從現在往回算 24 小時內刊登的職缺（依第一次刊登的時刻；舊缺被更新或重新刊登不算）。來源只給日期的，用最早可能的時刻推估（卡片上標「約」），所以不會把超過 24 小時的放進來">24 小時內</button>
+        <button data-v="24h" aria-pressed="false" title="從現在往回算 24 小時內刊登的職缺（依第一次刊登的時刻；舊缺被更新或重新刊登不算）。來源只給日期的不知道是幾點刊登，用最晚可能的時刻推估，所以真的在 24 小時內的都會留著，少數會多留最多一天">24 小時內</button>
         <button data-v="3d" aria-pressed="false" title="從現在往回算 72 小時內刊登的職缺（依第一次刊登的時刻）">3 天內</button>
         <button data-v="7d" aria-pressed="true" title="從現在往回算 7×24 小時內刊登的職缺（依第一次刊登的時刻）">7 天內</button>
         <button data-v="all" aria-pressed="false" title="站上保留的全部職缺（收錄後保留 30 天）">全部（30 天）</button>
@@ -469,7 +469,7 @@ function clockIn(d, tz){
 }
 
 // 時間篩選是滾動的：從「現在」往回算 N 小時，比對職缺的刊登時刻（posted_at，UTC）。
-// 來源只給日期的，scraper 會推估一個最早可能的時刻並標 posted_at_assumed。
+// 來源只給日期的，scraper 會推估一個最晚可能的時刻並標 posted_at_assumed。
 const HOURS = { "24h": 24, "3d": 72, "7d": 168 };
 function postedMs(j){
   let t = Date.parse(typeof j.posted_at === "string" ? j.posted_at : "");
@@ -686,7 +686,7 @@ function postedHtml(j){
     tip = j.date_assumed ? "來源沒有提供公告日（或把舊缺的日期刷新了），這裡以首次抓到的日期代替"
                          : "來源只提供日期，沒有時刻";
     if (j.posted_at && !isNaN(Date.parse(j.posted_at)))
-      tip += "。時間篩選用推估的最早可能時刻：" + clockIn(new Date(j.posted_at), VIEWER_TZ);
+      tip += "。時間篩選用推估的最晚可能時刻：" + clockIn(new Date(j.posted_at), VIEWER_TZ);
   }
   return '<span class="date" title="' + esc(tip) + '">' + esc(text) + "</span>";
 }

@@ -81,24 +81,16 @@ def test_real_date_replaces_assumed_and_earlier_wins():
                          posted_at="2026-12-04T23:00:00Z", posted_at_assumed=True)
 
 
-def test_estimate_is_the_earliest_possible_moment():
-    now, prev = utc(2026, 12, 9, 11, 5), utc(2026, 12, 8, 18, 10)
-    indeed = {"date_posted": "2026-12-09", "sources": [{"name": "Indeed"}]}
-    # 今天的日期、上一輪是昨天 → 今天零點（Indeed 的日是 UTC）
-    assert main.estimate_posted_at(indeed, now, prev, True) == "2026-12-09T00:00:00Z"
-    # 昨天的日期、這輪才第一次看到 → 上一輪之後才刊登的
-    y = {"date_posted": "2026-12-08", "sources": [{"name": "Indeed"}]}
-    assert main.estimate_posted_at(y, now, prev, True) == "2026-12-08T18:10:00Z"
-    # 不是這輪才出現的（舊資料補算）→ 當天零點
-    assert main.estimate_posted_at(y, now, prev, False) == "2026-12-08T00:00:00Z"
-    # 巴黎的日（Isarta）與新加坡的日（MyCareersFuture）
-    assert main.estimate_posted_at({"date_posted": "2026-12-08", "sources": [{"name": "Isarta"}]},
-                                   now, None, True) == "2026-12-07T23:00:00Z"
-    assert main.estimate_posted_at({"date_posted": "2026-12-08", "sources": [{"name": "MyCareersFuture"}]},
-                                   now, None, True) == "2026-12-07T16:00:00Z"
-    # 不會推到未來
-    sg = {"date_posted": "2026-12-10", "sources": [{"name": "Indeed SG"}]}
-    assert main.estimate_posted_at(sg, now, prev, True) == "2026-12-09T11:05:00Z"
+def test_estimate_is_the_latest_possible_moment():
+    now = utc(2026, 12, 9, 11, 5)
+    est = lambda date, src: main.estimate_posted_at({"date_posted": date, "sources": [{"name": src}]}, now)
+    # 今天的日期 → 現在（抓到的這一刻），不會推到未來
+    assert est("2026-12-09", "Indeed") == "2026-12-09T11:05:00Z"
+    assert est("2026-12-10", "Indeed SG") == "2026-12-09T11:05:00Z"
+    # 之前的日期 → 那一天結束（Indeed 的日是 UTC、Isarta 是巴黎、MyCareersFuture 是新加坡）
+    assert est("2026-12-08", "Indeed") == "2026-12-08T23:59:59Z"
+    assert est("2026-12-08", "Isarta") == "2026-12-08T22:59:59Z"
+    assert est("2026-12-08", "MyCareersFuture") == "2026-12-08T15:59:59Z"
 
 
 def test_teaching_jobs_are_excluded():
