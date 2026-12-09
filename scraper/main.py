@@ -17,6 +17,7 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -58,7 +59,7 @@ def load_cfg() -> dict:
         # keep_patterns 是正規表示式，不能過 norm（會壓掉空白等）；本來就該寫成小寫、無重音
         tag["keep_patterns"] = tag.get("keep_patterns") or []
         tag["_keep_rx"] = enrich.keep_regexes(tag)
-    for key in ("exclude_title", "exclude_title_foreign", "exclude_title_abbrev",
+    for key in ("exclude_title", "exclude_title_foreign", "exclude_title_abbrev", "exclude_title_teaching",
                 "seniority_boost_title",
                 "seniority_penalty_title", "contract_boost", "west_cities", "idf_cities"):
         cfg[key] = [norm(k) for k in cfg.get(key, [])]
@@ -172,6 +173,68 @@ def keep_detail_info(j: dict, old: dict) -> None:
     j["score"] = max(j["score"], old.get("score", j["score"]))
 
 
+def _urls(j: dict) -> set[str]:
+    return {s.get("url") for s in j.get("sources") or [] if s.get("url")}
+
+
+def same_posting(j: dict, old: dict) -> bool:
+    """這次抓到的 j 跟歷史裡同 id（同公司＋同職稱）的 old 是不是「同一則缺」。
+
+    同一個網址，或同一個地點 → 同一則（地點相同但網址換了的，是雇主把舊缺重新刊登）。
+    地點不同、網址也不同 → 另一個缺（人力公司常用同一個職稱在不同城市各開一個）。"""
+    if _urls(j) & _urls(old):
+        return True
+    a, b = norm(j.get("location")), norm(old.get("location"))
+    return not a or not b or a == b
+
+
+POSTED_FIELDS = ("date_posted", "posted_at", "date_assumed", "posted_at_assumed")
+
+
+def keep_original_posting(j: dict, old: dict) -> None:
+    """公告日／刊登時刻以「第一次知道的」為準。
+
+    來源會把舊缺的日期往後推：WTTJ 的 published_at 在雇主更新職缺時會刷新，Indeed 上
+    雇主重新刊登會拿到新的日期。照單全收的話，一個月前的缺改個字就會重新出現在
+    「24 小時內」。所以同一則缺只要以前記過比較早的日期，就沿用舊的。"""
+    od, nd = old.get("date_posted"), j.get("date_posted")
+    if not od or (nd and nd < od):
+        return                      # 以前沒日期，或這次的更早 → 用這次的
+    if nd == od and (old.get("date_assumed") or not old.get("posted_at") or old.get("posted_at_assumed")):
+        if j.get("posted_at") or old.get("date_assumed"):
+            return                  # 同一天，這次才拿到真日期／精確時刻 → 用這次的
+    for f in POSTED_FIELDS:
+        j.pop(f, None)
+        if old.get(f):
+            j[f] = old[f]
+
+
+# 只給日期的來源，那個「日」是哪個時區的日。Indeed 經 JobSpy 是 UTC（它用執行環境的
+# 時區換算，Actions 是 UTC）；MyCareersFuture 是新加坡當地日；其他都是巴黎。
+SOURCE_DAY_TZ = {"Indeed": timezone.utc, "Indeed SG": timezone.utc,
+                 "MyCareersFuture": ZoneInfo("Asia/Singapore")}
+ISO = "%Y-%m-%dT%H:%M:%SZ"
+
+
+def estimate_posted_at(j: dict, now: datetime, prev_run: datetime | None, fresh: bool) -> str:
+    """來源只給日期時，推估刊登時刻（UTC ISO）——取「最早可能」的那一刻。
+
+    取最早，是為了讓網站的「24 小時內」不放水：推估的時刻只會比實際早，
+    所以列在 24 小時內的職缺，實際刊登時間一定也在 24 小時內（代價是少數職缺會提早離開）。
+    最早可能＝公告日當天的零點；這一輪才第一次抓到的，上一輪還沒有它，
+    所以再往後推到上一輪抓取的時刻（如果那落在公告日當天）。"""
+    src = (j.get("sources") or [{}])[0].get("name")
+    tz = SOURCE_DAY_TZ.get(src, PARIS)
+    try:
+        start = datetime.strptime(j["date_posted"], "%Y-%m-%d").replace(tzinfo=tz)
+    except (ValueError, TypeError, KeyError):
+        start = now
+    lo = start
+    if fresh and prev_run and start < prev_run < start + timedelta(days=1):
+        lo = prev_run
+    return min(lo, now).astimezone(timezone.utc).strftime(ISO)
+
+
 def demo_jobs() -> tuple[list[dict], dict]:
     with open(ROOT / "scraper" / "demo_data.json", encoding="utf-8") as f:
         raw = json.load(f)
@@ -215,25 +278,35 @@ def main() -> int:
     # 本次去重
     kept = enrich.dedupe(kept)
 
-    # 與歷史合併（保留 first_seen，讓「最近24小時／7天」視圖有依據）
+    # 與歷史合併（保留 first_seen 與第一次知道的公告日／刊登時刻）
     today = paris_today()
+    now = datetime.now(timezone.utc)
     history = {}
+    prev_run = None   # 上一輪抓取的時刻：推估只有日期的職缺是幾點刊登的要用
     if OUT.exists():
         try:
-            history = {j["id"]: j for j in json.loads(OUT.read_text(encoding="utf-8")).get("jobs", [])}
+            prev = json.loads(OUT.read_text(encoding="utf-8"))
+            history = {j["id"]: j for j in prev.get("jobs", [])}
+            prev_run = datetime.strptime(prev.get("generated_at") or "", ISO).replace(tzinfo=timezone.utc)
         except (json.JSONDecodeError, KeyError):
             log.warning("既有 jobs.json 無法解析，視為首次執行")
+        except ValueError:
+            pass   # generated_at 缺或格式不對：沒有上一輪的時刻可參考而已
 
+    fresh: set[str] = set()   # 這一輪才第一次出現的職缺
     for j in kept:
         old = history.get(j["id"])
+        if old and not same_posting(j, old):
+            old = None   # 同公司同職稱、但在別的城市另開的缺：當成新職缺
+        if not old:
+            fresh.add(j["id"])
         j["first_seen"] = old.get("first_seen", today) if old else today
-        # kept 裡的 j 是這次重新分類出來的新物件，會整筆蓋掉舊紀錄。列表型來源
-        # 這次若沒花詳情頁名額，date_posted 會是 None，下面就會被補成推定值——
-        # 那不只讓畫面從真日期退化成「約」，還會讓下次執行把它當成「沒補過」而
-        # 重抓同一頁，來回無限循環。所以先把上次拿到的真實公告日接回來。
-        if old and not j.get("date_posted") and not old.get("date_assumed"):
-            j["date_posted"] = old.get("date_posted")
+        # kept 裡的 j 是這次重新分類出來的新物件，會整筆蓋掉舊紀錄。公告日要接回
+        # 上次的：(1) 列表型來源這次若沒花詳情頁名額，date_posted 會是 None，被補成
+        # 推定值後下次又當成「沒補過」重抓，無限循環；(2) 來源把舊缺的日期刷新
+        # （更新、重新刊登）時，不能讓它變回「新職缺」。
         if old:
+            keep_original_posting(j, old)
             keep_detail_info(j, old)
         history[j["id"]] = j
 
@@ -274,10 +347,25 @@ def main() -> int:
     # 來源沒給公告日：假設「首次抓到的那天」就是公告日，並標記成推定值，
     # 讓前端顯示成「約 YYYY-MM-DD」而不是冒充精確資料。
     # 放在這裡而不是上面的迴圈，是為了連同「這次沒重抓到的歷史紀錄」一起補。
+    # 公告日比「首次抓到的那天」還晚也一樣：我們那天就看過它了，後來的日期是
+    # 來源刷新出來的（更新／重新刊登），不是真的公告日。
     for j in jobs:
-        if not j.get("date_posted"):
-            j["date_posted"] = j.get("first_seen") or today
+        seen = j.get("first_seen") or today
+        if not j.get("date_posted") or j["date_posted"] > seen:
+            j["date_posted"] = seen
             j["date_assumed"] = True
+            j.pop("posted_at", None)
+            j.pop("posted_at_assumed", None)
+
+    # 刊登時刻：網站的「24 小時內／3 天內／7 天內」用它滾動計算。來源有給時刻的照用；
+    # 只給日期的推估一個最早可能的時刻，標成 posted_at_assumed（畫面顯示「約」）。
+    # 推估過的不重算，免得同一筆職缺每一輪換一個時刻。
+    for j in jobs:
+        if not j.get("posted_at"):
+            j["posted_at"] = estimate_posted_at(j, now, prev_run, j["id"] in fresh)
+            j["posted_at_assumed"] = True
+        elif not j.get("posted_at_assumed"):
+            j.pop("posted_at_assumed", None)
 
     # 排序：分數高在前，同分者新的在前（網站畫面另外依公告日期重排，見 docs/index.html 的 render）
     jobs.sort(key=lambda j: (-j["score"], _desc(j.get("first_seen")), _desc(j.get("date_posted"))))

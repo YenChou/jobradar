@@ -12,8 +12,9 @@
 from __future__ import annotations
 
 import re
+from datetime import datetime, timezone
 
-from scraper.util import clean_str, job_id, norm, norm_title_for_dedupe, to_date_str
+from scraper.util import PARIS, clean_str, job_id, norm, norm_title_for_dedupe, to_date_str, to_utc_iso
 
 FLAG_PAT = re.compile(r"[\U0001F1E6-\U0001F1FF]{2}")  # 國旗 emoji
 FR_FLAG = "\U0001F1EB\U0001F1F7"  # 🇫🇷
@@ -99,6 +100,13 @@ def classify(job: dict, cfg: dict) -> dict | None:
     elif region == "other":
         score += cfg.get("other_city_boost", 2)
 
+    # 來源給得出刊登時刻的，公告日一律換成那個時刻的巴黎當地日（站上的日期都以巴黎為準）
+    posted_at = to_utc_iso(job.get("posted_at"))
+    date_posted = to_date_str(job.get("date_posted"))
+    if posted_at:
+        date_posted = (datetime.strptime(posted_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                       .astimezone(PARIS).strftime("%Y-%m-%d"))
+
     desc = clean_str(job.get("description"))
     # 公司名缺失時用 URL 當識別，避免不同公司同職稱被誤併
     company_key = clean_str(job.get("company")) or clean_str(job.get("url"))
@@ -122,7 +130,8 @@ def classify(job: dict, cfg: dict) -> dict | None:
         "skills": sorted(set(skills_hit)),
         "bonus_tags": bonus_tags,
         "score": score,
-        "date_posted": to_date_str(job.get("date_posted")),
+        "date_posted": date_posted,
+        "posted_at": posted_at,   # 精確到秒的刊登時刻（UTC）；來源只給日期的是 None，main() 再推估
         "salary": clean_str(job.get("salary")) or None,
         "description_snippet": re.sub(r"\s+", " ", desc)[:400],
         # url 也要過 clean_str：裸 NaN 會讓 json.dumps 寫出非法 JSON，
@@ -246,6 +255,12 @@ def excluded_title(title: str, cfg: dict, requires_chinese: bool = False, countr
         if re.search(rf"\b{re.escape(kw)}\b", title_n):
             return True
 
+    # 教職（老師、教授、講師）：新加坡搜「French speaking」會撈到一堆法文老師，
+    # 法國也有商學院的 Assistant Professor 被當成 Assistant。整字比對。
+    for kw in cfg.get("exclude_title_teaching", []):
+        if re.search(rf"\b{re.escape(kw)}\b", title_n):
+            return True
+
     # 針對其他國家市場的職缺（法國公司替海外市場開缺會掛在巴黎辦公室下，
     # 騙過來源端的國家過濾）。職稱同時提到 France 就不套用（如 "France & BENELUX"）。
     # 明確要求中文的職缺不論職類都要收，不能因為職稱標了 🇨🇳 就先在這裡被擋掉。
@@ -340,6 +355,9 @@ def dedupe(jobs: list[dict]) -> list[dict]:
             m = merged[key]
             known = {s["name"] for s in m["sources"]}
             m["sources"] += [s for s in j["sources"] if s["name"] not in known]
+            # 有刊登時刻的來源優先（日期跟著那個時刻走，兩者才對得上）
+            if j.get("posted_at") and not m.get("posted_at"):
+                m["posted_at"], m["date_posted"] = j["posted_at"], j["date_posted"]
             # 保留較完整的欄位與較早的發布日
             for f in ("date_posted", "salary", "contract", "city"):
                 if not m.get(f) and j.get(f):

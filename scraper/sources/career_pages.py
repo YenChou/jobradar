@@ -112,6 +112,7 @@ def _greenhouse_jobs(data, company: str, cutoff: datetime, idf_cities: list[str]
             "url": clean_str(j.get("absolute_url")),
             "source": "Greenhouse",
             "date_posted": first.date().isoformat() if first else None,
+            "posted_at": first,
             "contract": None,
             "work_mode": None,
             "salary": None,
@@ -148,6 +149,7 @@ def _lever_jobs(data, company: str, cutoff: datetime, idf_cities: list[str]):
             "url": clean_str(j.get("hostedUrl")),
             "source": "Lever",
             "date_posted": created.date().isoformat(),
+            "posted_at": created,
             "contract": commitment or None,   # enrich 會把 CDI／Full-time／CDD 換成統一寫法
             "work_mode": {"remote": "remote", "hybrid": "hybrid", "onsite": "onsite", "on-site": "onsite"}.get(mode),
             "salary": None,

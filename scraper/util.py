@@ -91,6 +91,48 @@ def paris_today() -> str:
     return datetime.now(PARIS).strftime("%Y-%m-%d")
 
 
+def to_utc_iso(value, naive_tz=timezone.utc) -> str | None:
+    """把來源給的「刊登時刻」統一成 UTC 的 YYYY-MM-DDTHH:MM:SSZ；只有日期、沒有時刻就回 None。
+
+    網站的「24 小時內」是用這個時刻滾動計算的，所以只收真的帶時刻的值：
+    純日期字串，或剛好落在 00:00:00 的時間（多半是只有日期的欄位補零），都當成沒有時刻。
+    naive_tz：沒帶時區的值要當成哪個時區（HelloWork 寫的是巴黎當地時間）。
+    """
+    if is_missing(value) or isinstance(value, bool):
+        return None
+    dt = None
+    if isinstance(value, datetime):
+        dt = value
+    else:
+        s = str(value).strip()
+        if isinstance(value, (int, float)) or re.fullmatch(r"\d{9,14}(\.\d+)?", s):
+            n = float(value if isinstance(value, (int, float)) else s)
+            if n > 1e11:        # 毫秒
+                n /= 1000
+            try:
+                dt = datetime.fromtimestamp(n, tz=timezone.utc)
+            except (ValueError, OSError, OverflowError):
+                return None
+        elif re.match(r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}", s):
+            s = re.sub(r"(\.\d{6})\d+", r"\1", s.replace("Z", "+00:00"))
+            if re.search(r"[+-]\d{4}$", s):          # +0100 → +01:00
+                s = s[:-2] + ":" + s[-2:]
+            try:
+                dt = datetime.fromisoformat(s)
+            except ValueError:
+                return None
+    if dt is None:
+        return None
+    try:
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=naive_tz)
+        if (dt.hour, dt.minute, dt.second) == (0, 0, 0):
+            return None
+        return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    except (ValueError, OverflowError):
+        return None
+
+
 def to_date_str(value) -> str | None:
     """把各來源的日期格式統一成 YYYY-MM-DD。接受 date/datetime/timestamp/字串。"""
     # 缺值要先擋：pd.NaT 本身就是 datetime 的實例，會走進下面的分支，

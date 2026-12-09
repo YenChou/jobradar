@@ -18,7 +18,7 @@ import requests
 
 from scraper.net import TIMEOUT, Budget, session
 
-from scraper.util import to_date_str
+from scraper.util import to_date_str, to_utc_iso
 
 log = logging.getLogger("chasse.wttj")
 HTTP = session()
@@ -103,6 +103,7 @@ def _to_job(h: dict) -> dict:
         "url": url,
         "source": "Welcome to the Jungle",
         "date_posted": to_date_str(h.get("published_at_timestamp") or h.get("published_at")),
+        "posted_at": to_utc_iso(h.get("published_at_timestamp")) or to_utc_iso(h.get("published_at")),
         "contract": h.get("contract_type") or None,
         "work_mode": work_mode,
         "salary": None,

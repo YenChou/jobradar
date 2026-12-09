@@ -1383,6 +1383,30 @@ exclude_title_abbrev:
   - "intern"
   - "interns"
 
+# 硬性排除（整字比對）：教職——老師、教授、講師。新加坡用「French speaking」搜會撈到
+# 一堆國際學校的老師；法國的「Assistant Professor」也會被當成 Assistant 職。
+# 整字比對：不會誤殺 "Professional Education Manager" 這類職稱。
+exclude_title_teaching:
+  - "teacher"
+  - "teachers"
+  - "teaching"
+  - "tutor"
+  - "tutors"
+  - "professor"
+  - "professors"
+  - "lecturer"
+  - "lecturers"
+  - "educator"
+  - "professeur"
+  - "professeure"
+  - "professeurs"
+  - "prof"
+  - "enseignant"
+  - "enseignante"
+  - "enseignants"
+  - "maitre de conferences"
+  - "maitresse de conferences"
+
 # 硬性排除：職稱明顯針對其他國家市場（法國公司常替海外市場開缺、掛在巴黎辦公室下，
 # 會騙過來源端的國家過濾；職稱含非法國國旗 emoji 也會被程式自動排除）
 exclude_title_foreign:

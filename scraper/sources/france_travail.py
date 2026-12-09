@@ -19,7 +19,7 @@ import requests
 
 from scraper.net import TIMEOUT, Budget, session
 
-from scraper.util import to_date_str
+from scraper.util import to_date_str, to_utc_iso
 
 log = logging.getLogger("chasse.francetravail")
 HTTP = session()
@@ -161,6 +161,8 @@ def _to_job(o: dict) -> dict:
         "url": url,
         "source": source,
         "date_posted": to_date_str(o.get("dateCreation")),
+        # 用 dateCreation（建立）而不是 dateActualisation（更新）：舊缺更新不算新缺
+        "posted_at": to_utc_iso(o.get("dateCreation")),
         "contract": contrat,
         "work_mode": None,  # 由 pipeline 從描述判斷 télétravail 字樣
         "salary": (o.get("salaire") or {}).get("libelle"),

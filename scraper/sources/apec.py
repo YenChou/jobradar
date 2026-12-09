@@ -15,7 +15,7 @@ import requests
 
 from scraper.net import TIMEOUT, Budget, blocked_reason, report_blocked, session
 
-from scraper.util import to_date_str
+from scraper.util import PARIS, to_date_str, to_utc_iso
 
 log = logging.getLogger("chasse.apec")
 HTTP = session()
@@ -130,6 +130,7 @@ def _to_job(o: dict, oid: str) -> dict:
         "url": DETAIL_URL.format(id=oid),
         "source": "APEC",
         "date_posted": to_date_str(_pick(o, "datePublication", "dateCreation", "publicationDate")),
+        "posted_at": to_utc_iso(_pick(o, "datePublication", "dateCreation", "publicationDate"), naive_tz=PARIS),
         "contract": contrat,
         "work_mode": None,  # pipeline 從描述判斷 télétravail
         "salary": _pick(o, "salaireTexte", "salaire"),
