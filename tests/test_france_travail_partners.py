@@ -102,10 +102,11 @@ def test_apec_partner_offer_is_labelled_apec():
 
 
 def test_other_partners_stay_france_travail():
-    """其他合作網站維持 France Travail 標籤（來源 chip 不會一直變多），但連到原站"""
+    """其他合作網站維持 France Travail 標籤，連結也指向 France Travail 的職缺頁"""
     jobs, _ = run([offer("H1", partner="HelloWork")])
     assert jobs[0]["source"] == "France Travail"
-    assert jobs[0]["url"] == "https://hellowork.example/H1"
+    # 連到 France Travail 自己的職缺頁，不是合作網站
+    assert jobs[0]["url"] == "https://candidat.francetravail.fr/offres/recherche/detail/H1", jobs[0]["url"]
 
 
 def test_own_offers_unchanged():
