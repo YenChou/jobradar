@@ -66,7 +66,7 @@ def load_cfg() -> dict:
     return cfg
 
 
-def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
+def scrape_all(cfg: dict, known_urls: set[str], ft_days: int | None = None) -> tuple[list[dict], dict]:
     from scraper.sources import (apec, career_pages, france_travail, hellowork, indeed_jobspy, isarta,
                                  mycareersfuture, wttj)
 
@@ -84,7 +84,7 @@ def scrape_all(cfg: dict, known_urls: set[str]) -> tuple[list[dict], dict]:
     sources = [
         ("Indeed", lambda: indeed_jobspy.fetch(terms, hours_old, per_term)),
         ("Welcome to the Jungle", lambda: wttj.fetch(terms)),
-        ("France Travail", lambda: france_travail.fetch(terms, max_days_old=max(1, hours_old // 24))),
+        ("France Travail", lambda: france_travail.fetch(terms, max_days_old=ft_days or max(1, hours_old // 24))),
         ("APEC", lambda: apec.fetch(terms, results_per_term=per_term)),
         ("HelloWork", lambda: hellowork.fetch(terms, hours_old, known_urls)),
         ("Greenhouse", lambda: career_pages.fetch_greenhouse(pages.get("greenhouse"), hours_old, cfg["idf_cities"])),
@@ -252,16 +252,23 @@ def main() -> int:
     # 只收 date_posted 有值的——列表型來源的詳情頁預算有限，當天沒補到的
     # 職缺會缺日期／地點，下次執行要能再排進預算，否則永遠補不完。
     known_urls: set[str] = set()
+    # 以前 France Travail 的合作職缺直接連原站，現在一律連 France Travail 的職缺頁。
+    # 舊職缺要重新抓到才換得了連結，所以只要還有舊連結，France Travail 就回頭抓 31 天；
+    # 換完（或舊的滿 30 天下架）之後自動回到平常的範圍。
+    legacy_ft = False
     if OUT.exists():
         try:
             for j in json.loads(OUT.read_text(encoding="utf-8")).get("jobs", []):
                 # date_assumed 的日期是推定值、不代表詳情頁補過，仍要重排進預算
                 if j.get("date_posted") and not j.get("date_assumed"):
                     known_urls.update(s.get("url", "") for s in j.get("sources", []))
+                legacy_ft = legacy_ft or any(
+                    s.get("name") == "France Travail" and "francetravail.fr" not in s.get("url", "")
+                    for s in j.get("sources", []))
         except (json.JSONDecodeError, KeyError):
             pass
 
-    raw, stats = demo_jobs() if demo else scrape_all(cfg, known_urls)
+    raw, stats = demo_jobs() if demo else scrape_all(cfg, known_urls, ft_days=31 if legacy_ft else None)
     log.info("原始抓到 %d 筆：%s", len(raw), stats)
     blocked = {} if demo else dict(net.BLOCKED)
     if blocked:

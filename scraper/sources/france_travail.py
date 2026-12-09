@@ -102,7 +102,8 @@ def _search(token: str, term: str, max_days_old: int, page: int = 0) -> list[dic
     lo = page * PAGE_SIZE
     params = {
         "motsCles": term,
-        "publieeDepuis": str(min(max_days_old, 31)),  # API 接受 1/3/7/14/31：新鮮度
+        # 新鮮度。API 只接受 1/3/7/14/31：取「夠涵蓋」的最小值
+        "publieeDepuis": str(next((d for d in (1, 3, 7, 14, 31) if d >= max_days_old), 31)),
         "sort": "0",  # 0=關聯度遞減（1=日期、2=距離）。新鮮度已由 publieeDepuis 把關
         "range": f"{lo}-{lo + PAGE_SIZE - 1}",
     }
@@ -147,12 +148,18 @@ def _to_job(o: dict) -> dict:
         contrat = "Intérim"
     partner = _partner(o)
     origine = o.get("origineOffre") or {}
-    # 合作職缺連到原站（例如 apec.fr 的那則職缺），France Travail 自己的連到它的職缺頁
-    url = ((partner or {}).get("url") or origine.get("urlOrigine")
-           or f"https://candidat.francetravail.fr/offres/recherche/detail/{o.get('id')}")
-    # APEC 的職缺標成 APEC：網站的 APEC 篩選與統計照舊適用，使用者不必知道它是繞
-    # France Travail 進來的。其他合作網站維持 France Travail，免得來源 chip 一直變多。
-    source = "APEC" if partner and "apec" in (partner.get("nom") or "").lower() else "France Travail"
+    # APEC 的職缺標成 APEC、連到 apec.fr 的那則職缺：網站的 APEC 篩選與統計照舊適用，
+    # 使用者不必知道它是繞 France Travail 進來的。
+    # 其他的一律標 France Travail、連到 France Travail 自己的職缺頁——合作網站轉貼來的
+    # 也一樣（那一頁本身就有通往原站的連結）。以前合作職缺直接連原站，結果勾了
+    # France Travail 點進去卻是六十幾個不同的網站。
+    is_apec = bool(partner) and "apec" in (partner.get("nom") or "").lower()
+    source = "APEC" if is_apec else "France Travail"
+    ft_page = f"https://candidat.francetravail.fr/offres/recherche/detail/{o.get('id')}"
+    if is_apec:
+        url = partner.get("url") or origine.get("urlOrigine") or ft_page
+    else:
+        url = ft_page if o.get("id") else (origine.get("urlOrigine") or ft_page)
     return {
         "title": o.get("intitule") or "",
         "company": (o.get("entreprise") or {}).get("nom") or "",
