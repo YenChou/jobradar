@@ -1407,6 +1407,20 @@ exclude_title_teaching:
   - "maitre de conferences"
   - "maitresse de conferences"
 
+# 硬性排除（整字比對）：資深／總監級的職缺。
+# 例外：「Assistant(e) du directeur」「Assistant to the Director」這種是助理職，
+# 職稱裡的 director 指的是主管不是這個缺，程式會放行（見 enrich.excluded_title）。
+exclude_title_seniority:
+  - "senior"
+  - "seniors"
+  - "sr"
+  - "director"
+  - "directors"
+  - "directeur"
+  - "directeurs"
+  - "directrice"
+  - "directrices"
+
 # 硬性排除：職稱明顯針對其他國家市場（法國公司常替海外市場開缺、掛在巴黎辦公室下，
 # 會騙過來源端的國家過濾；職稱含非法國國旗 emoji 也會被程式自動排除）
 exclude_title_foreign:

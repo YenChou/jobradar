@@ -261,6 +261,15 @@ def keep_regexes(tag: dict) -> list[re.Pattern]:
     return rx
 
 
+# 「Assistant / Assistante au directeur / à la directrice marketing」「Assistante du directeur」
+# 「Assistant to the Managing Director」：助理職，後面的 director 是他的主管
+_DIR = r"(?:directeur|directrice|director)s?"
+ASSISTANT_TO_PAT = re.compile(
+    rf"\bassistan\w*\b(?:\s*/\s*assistan\w*)?\s*(?:\([^)]*\)\s*)?"
+    rf"(?:au|aupres du|du|de la|de|a la|to the|to|of the)\s+(?:\w+\s+)?{_DIR}"
+    rf"(?:\s*/\s*(?:a la|de la|du|au)?\s*{_DIR})?")
+
+
 def excluded_title(title: str, cfg: dict, requires_chinese: bool = False, country: str = "FR") -> bool:
     """職稱層級的硬性排除。也用在 main.py 清洗歷史資料，
     所以規則更新後，既有的 jobs.json 也會在下一次執行時被重新過濾。
@@ -284,6 +293,12 @@ def excluded_title(title: str, cfg: dict, requires_chinese: bool = False, countr
     # 法國也有商學院的 Assistant Professor 被當成 Assistant。整字比對。
     for kw in cfg.get("exclude_title_teaching", []):
         if re.search(rf"\b{re.escape(kw)}\b", title_n):
+            return True
+
+    # 資深／總監級。「主管的助理」不算：先把「assistant … du directeur」這段拿掉再比。
+    rank_n = ASSISTANT_TO_PAT.sub(" ", title_n)
+    for kw in cfg.get("exclude_title_seniority", []):
+        if re.search(rf"\b{re.escape(kw)}\b", rank_n):
             return True
 
     # 針對其他國家市場的職缺（法國公司替海外市場開缺會掛在巴黎辦公室下，
