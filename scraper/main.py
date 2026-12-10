@@ -59,7 +59,7 @@ def load_cfg() -> dict:
         # keep_patterns 是正規表示式，不能過 norm（會壓掉空白等）；本來就該寫成小寫、無重音
         tag["keep_patterns"] = tag.get("keep_patterns") or []
         tag["_keep_rx"] = enrich.keep_regexes(tag)
-    for key in ("exclude_title", "exclude_title_foreign", "exclude_title_abbrev", "exclude_title_teaching",
+    for key in ("exclude_title", "exclude_title_foreign", "exclude_title_abbrev", "exclude_title_teaching", "exclude_title_seniority",
                 "seniority_boost_title",
                 "seniority_penalty_title", "contract_boost", "west_cities", "idf_cities"):
         cfg[key] = [norm(k) for k in cfg.get(key, [])]

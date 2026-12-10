@@ -137,3 +137,17 @@ def test_singapore_residents_only_jobs_are_excluded():
             "country": "SG", "url": "u"}
     assert enrich.classify(base | {"description": "marketing campaigns. Singaporeans only."}, CFG) is None
     assert enrich.classify(base | {"description": "marketing campaigns, CRM, emailing."}, CFG) is not None
+
+
+def test_senior_and_director_titles_are_excluded():
+    for t in ("Senior Account Manager", "Sr. Product Marketing Manager", "Sr Sales Enablement Lead EMEA",
+              "Marketing Director", "Directeur Commercial Export (F/H)", "DIRECTEUR / DIRECTRICE EXPORT (H/F)",
+              "Directrice marketing", "Chef de projet senior H/F", "Senior Executive / Assistant Manager",
+              "Assistant Director of Sales"):
+        assert enrich.excluded_title(t, CFG), t
+        assert enrich.excluded_title(t, CFG, requires_chinese=True, country="SG"), t
+    for t in ("Assistant / Assistante au directeur / à la directrice marketing (H/F)",
+              "Assistante du directeur - Direction de l'évènementiel H/F", "Assistant to the Managing Director",
+              "Assistant(e) de direction", "Chargé de marketing direct", "Account Manager", "Responsable export",
+              "Chef de projet CRM"):
+        assert not enrich.excluded_title(t, CFG), t
