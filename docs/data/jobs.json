@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-14T02:37:59Z",
+ "generated_at": "2026-12-14T07:37:06Z",
  "source_stats": {
-  "Indeed": 2696,
-  "Welcome to the Jungle": 10487,
-  "France Travail": 2307,
+  "Indeed": 2589,
+  "Welcome to the Jungle": 10455,
+  "France Travail": 2310,
   "APEC": 0,
   "HelloWork": 0,
   "Greenhouse": 7,
   "Lever": 1,
   "Isarta": 150,
-  "Indeed SG": 803
+  "Indeed SG": 805
  },
  "blocked_sources": {
   "APEC": "HTTP 403（DataDome）；整組跳過，剩下 111 個搜尋詞不送"
  },
  "local_sources": {},
- "count": 5430,
- "new_today": 61,
+ "count": 5465,
+ "new_today": 97,
  "jobs": [
   {
    "id": "b9b2fe6803c6058c",
@@ -959,8 +959,6 @@
     "assistant_role"
    ],
    "score": 36,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T21:32:15Z",
    "salary": null,
    "description_snippet": "Au sein de la concession Harley-Davidson Factory, vous occupez un poste central et polyvalent à la croisée du commerce, du marketing et de l'expérience client. Véritable pilier de l'équipe, vous assurez la gestion complète du pôle location de motos, pilotez la communication digitale et locale de la concession, et soutenez l'activité commerciale ainsi que le suivi administratif. Missions principale",
    "sources": [
@@ -969,15 +967,17 @@
      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9753242"
     }
    ],
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T21:32:15Z"
   },
   {
    "id": "2efdb9709959f275",
    "title": "Field Account Executive, Hotels",
    "company": "Lightspeed",
-   "location": "Bordeaux, NA, France",
-   "city": "Bordeaux",
-   "region": "west",
+   "location": "Marseille, B8, France",
+   "city": "Marseille",
+   "region": "other",
    "country": "FR",
    "work_mode": "onsite",
    "contract": "CDI",
@@ -1001,11 +1001,11 @@
    "date_posted": "2026-12-12",
    "posted_at": "2026-12-12T23:59:59Z",
    "salary": null,
-   "description_snippet": "**Hi there! Thanks for stopping by** Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! Lightspeed is looking for an experienced **Field Account Executive, specialised in hotels,** to grow our presence in Bordeaux. You’ll own a defined territory and build relationships with hotel owners, operators and decision-makers. This is a ",
+   "description_snippet": "**Hi there! Thanks for stopping by** Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! Lightspeed is looking for an experienced **Field Account Executive, specialised in hotels,** to grow our presence in Marseille or Nice. You’ll own a defined territory and build relationships with hotel owners, operators and decision-makers. T",
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=7ac3d71c13f6d4bb"
+     "url": "https://fr.indeed.com/viewjob?jk=1e7a93d9f713a8fc"
     }
    ],
    "first_seen": "2026-12-14",
@@ -1576,6 +1576,47 @@
    "first_seen": "2026-12-02",
    "posted_at": "2026-12-01T23:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "5ef8b23f0447de93",
+   "title": "Assistant(e) Commercial(e) / ADV Export  - CDI (H/F)",
+   "company": "Puissance Cap",
+   "location": "18 - Ménétréol-sous-Sancerre",
+   "city": "18 - Menetreol-Sous-Sancerre",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_business",
+    "assistant"
+   ],
+   "skills": [
+    "anglais",
+    "crm",
+    "excel",
+    "export",
+    "import",
+    "incoterms",
+    "international",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 34,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T11:21:32Z",
+   "salary": null,
+   "description_snippet": "Notre client est une maison viticole familiale renommée du Centre-Val de Loire. Elle met en valeur la pureté et la diversité de ses terroirs, avec des vins d'appellation tournés vers l'excellence. Ses vins sont reconnus en France comme à l'international et distribués dans de nombreux pays. Dans le cadre du développement de son activité commerciale, nous recherchons un(e) Assistant(e) commercial(e)",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/8799666"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "1a49a5a57d6156a6",
@@ -4776,11 +4817,48 @@
    "posted_at_assumed": true
   },
   {
+   "id": "3c779948b5203f63",
+   "title": "Assistant Import-Export F/H",
+   "company": "SYNERGIE",
+   "location": "69 - Limonest",
+   "city": "69 - Limonest",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "international_business"
+   ],
+   "skills": [
+    "anglais",
+    "export",
+    "incoterms",
+    "international",
+    "multiculturel",
+    "prospection"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 30,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T06:42:20Z",
+   "salary": "Annuel de 30000.0 Euros à 35000.0 Euros",
+   "description_snippet": "Synergie Lyon Ouest recrute pour l'un de ses clients un(e) Assistant(e) ADV Export Anglais-Espagnol F/H sur le secteur de Limonest Vous souhaitez évoluer dans un environnement international et occuper un poste clé au sein d'une entreprise en pleine dynamique ? Rejoignez une équipe engagée où votre expertise et votre sens du service feront la différenceGérer et suivre les devis, commandes et dossie",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PGHD"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "23da278763fa43a5",
    "title": "Field Account Executive",
    "company": "Lightspeed",
-   "location": "Biarritz, NA, France",
-   "city": "Biarritz",
+   "location": "Toulouse, O, France",
+   "city": "Toulouse",
    "region": "west",
    "country": "FR",
    "work_mode": "onsite",
@@ -4803,11 +4881,11 @@
    "date_posted": "2026-12-12",
    "posted_at": "2026-12-12T23:59:59Z",
    "salary": null,
-   "description_snippet": "**Hi there! Thanks for stopping by** Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! Lightspeed is looking for a **Field Sales Account Executive** to help grow our Hospitality business in Biarritz. Working closely with our Field Sales Manager, you’ll help build a high-performing team and develop Lightspeed’s local presence. Y",
+   "description_snippet": "**Hi there! Thanks for stopping by** Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! Lightspeed is looking for a **Field Sales Account Executive** to help grow our Hospitality business in Toulouse. Working closely with our Field Sales Manager, you’ll help build a high-performing team and develop Lightspeed’s local presence. Y",
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=84998b1cf76afbaf"
+     "url": "https://fr.indeed.com/viewjob?jk=e5d782e6d2b79cf4"
     }
    ],
    "first_seen": "2026-12-14",
@@ -4835,8 +4913,6 @@
     "international"
    ],
    "score": 30,
-   "date_posted": "2026-12-12",
-   "posted_at": "2026-12-12T23:59:59Z",
    "salary": null,
    "description_snippet": "**Vos missions au quotidien** Au sein du département GTB (Global Transaction Banking), la ligne métier Trade Finance est en charge de développer, promouvoir et commercialiser l'offre de produits et services lié au commerce international : garanties, Stand-by letters of credits, crédits documentaires, financement du commerce international et solutions structurées, qui sont le domaine d'intervention",
    "sources": [
@@ -4846,6 +4922,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-12",
+   "posted_at": "2026-12-12T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -5405,42 +5483,6 @@
    "first_seen": "2026-12-10",
    "date_posted": "2026-12-09",
    "posted_at": "2026-12-09T12:27:43Z"
-  },
-  {
-   "id": "3c779948b5203f63",
-   "title": "Assistant Import-Export (H/F)",
-   "company": "SYNERGIE",
-   "location": "13 - Bouc-Bel-Air",
-   "city": "13 - Bouc-Bel-Air",
-   "region": "other",
-   "country": "FR",
-   "work_mode": "onsite",
-   "contract": "Intérim",
-   "categories": [
-    "international_business"
-   ],
-   "skills": [
-    "anglais",
-    "export",
-    "international",
-    "multiculturel",
-    "prospection"
-   ],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": 30,
-   "salary": "Annuel de 22769.0 Euros à 25000.0 Euros",
-   "description_snippet": "Notre client est une entreprise industrielle reconnue pour son savoir-faire technique et la qualité de ses solutions destinées à des secteurs exigeants. Présente à l'international, elle évolue dans un environnement dynamique où innovation, réactivité et satisfaction client sont au coeur de ses priorités. Rejoindre cette structure, c'est intégrer une équipe engagée et participer au développement de",
-   "sources": [
-    {
-     "name": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GZQB"
-    }
-   ],
-   "first_seen": "2026-12-10",
-   "date_posted": "2026-12-04",
-   "posted_at": "2026-12-04T16:13:45Z"
   },
   {
    "id": "ee5dd49705df2d74",
@@ -7710,6 +7752,41 @@
    "date_assumed": true,
    "posted_at": "2026-11-18T22:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "c69df91b053f289f",
+   "title": "Assistant commercial et marketing export (H/F)",
+   "company": "POK",
+   "location": "10 - Nogent-sur-Seine",
+   "city": "10 - Nogent-Sur-Seine",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "international_business",
+    "assistant"
+   ],
+   "skills": [
+    "anglais",
+    "export"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 28,
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T09:09:48Z",
+   "salary": null,
+   "description_snippet": "Votre mission : Saisie des commandes Prendre en charge les dossiers clients de la commande client à la livraison Réaliser l'interface entre le client et les services internes Effectuer des relances téléphoniques Rechercher des informations au près des services internes Constitution de dossiers techniques Etablissement de divers documents pour les clients à l'export Classement, rédaction de courrie",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NFRC"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "f8ccc8d12dda42e9",
@@ -11549,8 +11626,6 @@
     "english_jd"
    ],
    "score": 26,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "* CDI * Temps plein * Expérience : pas de préférence * Niveau d'études : pas de préférence * Content Director Publiée le 26/11/2026 **Mission** ----------- Notre équipe Brand & Marketing recherche un·e **Global Content Martech & AI Marketing Leader (f/m/d)** en CDI basé·e à Lille. En tant que Global Content Martech & AI Marketing Lab Leader, tu définiras et porteras la vision du cadre mondial Cont",
    "sources": [
@@ -11564,6 +11639,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -11588,8 +11665,6 @@
     "international"
    ],
    "score": 26,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": null,
    "description_snippet": "**Vos missions au quotidien** ----------------------------- Au sein du département GTB (Global Transaction Banking), la ligne métier Trade Finance est en charge de développer, promouvoir et commercialiser l’offre de produits et services lié au commerce international : garanties, Stand-by letters of credits, crédits documentaires, financement du commerce international et solutions structurées, qui ",
    "sources": [
@@ -11599,6 +11674,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -22479,6 +22556,38 @@
    "posted_at_assumed": true
   },
   {
+   "id": "9eb8c8806c270fab",
+   "title": "Assistant(e) Commercial(e) (H/F)",
+   "company": "Find it! Révélateur de talents",
+   "location": "31 - Toulouse",
+   "city": "Toulouse",
+   "region": "west",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 22,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T03:31:25Z",
+   "salary": "Mensuel de 1900.0 Euros à 2000.0 Euros",
+   "description_snippet": "RESPONSABILITÉS : Participer au bon fonctionnement et à la performance du centre - Suivre les indicateurs commerciaux et contribuer à l'atteinte des objectifs fixés. - Participer à la gestion des stocks et des fournitures de l'agence. - Assurer une veille concurrentielle et identifier les opportunités commerciales. - Veiller à la bonne tenue du centre ainsi qu'au respect des règles d'hygiène et de",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9755635"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "108b767379f42733",
    "title": "Assistant Marketing H/F",
    "company": "Hellowork",
@@ -22499,8 +22608,6 @@
     "freelance"
    ],
    "score": 22,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "Description À la recherche d'une nouvelle opportunité professionnelle à La Réunion ou en Outre-mer ? Storme RH est un cabinet de recrutement multi-spécialiste, présent depuis 2020 sur les territoires d'Outre-mer, qui accompagne les candidats dans leur recherche d'emploi en CDI, CDD et Freelance. Nous recrutons régulièrement des profils opérationnels, techniques, managériaux, d'encadrement, d'exper",
    "sources": [
@@ -22510,6 +22617,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -22536,8 +22645,6 @@
     "english_jd"
    ],
    "score": 22,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "2,500–3,200 SGD/monthly",
    "description_snippet": "Company Overview Corvanta Trading is an international trading company specializing in cross-border sourcing, import/export, and business development. We connect suppliers, manufacturers, and customers worldwide, providing reliable trading solutions and supporting global business transactions. Job Summary Provide essential administrative support to ensure efficient office operations and assist mult",
    "sources": [
@@ -22547,6 +22654,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -22570,8 +22679,6 @@
     "freelance"
    ],
    "score": 22,
-   "date_posted": "2026-12-12",
-   "posted_at": "2026-12-12T23:59:59Z",
    "salary": null,
    "description_snippet": "**Val Thorens, Savoie (Alpes françaises)** Hôtels de Luxe – Etablissement 4 étoiles Contrat : CDD Saison Hiver 2026 2027 logé **A propos du Groupe :** Beaumier est une marque française d'hôtels de luxe, ancrée dans des destinations exceptionnelles européennes. Chaque établissement reflète l’ADN de Beaumier : un cadre naturel préservé, une gastronomie locale raffinée et une immersion dans son terri",
    "sources": [
@@ -22581,6 +22688,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-12",
+   "posted_at": "2026-12-12T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -22956,9 +23065,9 @@
    "work_mode": "hybrid",
    "contract": null,
    "categories": [
+    "business_development",
     "international_business",
     "marketing_produit",
-    "business_development",
     "taiwan_apac"
    ],
    "skills": [
@@ -23016,11 +23125,11 @@
    ],
    "score": 22,
    "salary": null,
-   "description_snippet": "### **Capteurs de gaz et sécurité industrielle** English **Informations** ---------------- Lieu : Paris ou Grenoble, France Envergure internationale Poste en CDI ### **À propos d'eLichens** eLichens est une entreprise française de « deep-tech » spécialisée dans les technologies de détection de gaz, les solutions de sécurité connectées et l'analyse de données avancée. Réalisant plus de 90 % de son ",
+   "description_snippet": "* **Paris/grenoble, France** ============================ ### **Gas Sensors & Industrial Safety** Français **Information** --------------- Location: Paris or Grenoble, France International scope Permanent position (CDI) ### **About eLichens** eLichens is a French deep-tech company specialized in gas sensing technologies, connected safety solutions, and advanced analytics. With more than 90% of its",
    "sources": [
     {
      "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=05b5569f7bc4a373"
+     "url": "https://fr.indeed.com/viewjob?jk=ea82efb1cb31034c"
     }
    ],
    "first_seen": "2026-12-12",
@@ -29597,8 +29706,6 @@
     "english_jd"
    ],
    "score": 20,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "3,000–4,500 SGD/monthly",
    "description_snippet": "Supply Chain Coordinator /Up to $4,500 /Mon-Fri;8.30am-5.30pm @Alexandra Rd Coordinate & negotiate with internal/external parties i.e customers, supplier & freight forwarders . Daily shipment arrangement including PO generating and issuing, SAP input, sailing schedule arrangement / Invoice & BL checking etc. Perform supplier and customer management (Order backlog & Forecast management) Perform Cos",
    "sources": [
@@ -29608,6 +29715,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -29634,8 +29743,6 @@
    ],
    "bonus_tags": [],
    "score": 20,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "28,000–35,000 EUR/yearly",
    "description_snippet": "**L'entreprise** ---------------- Agence conseil en acquisition augmentée par la data client, nous apportons une réponse pragmatique aux enjeux business et marketing de nos clients. Notre accompagnement ? Mettre à la disposition de nos clients une équipe d’experts pluridisciplinaires couvrant l’intégralité de 30 leviers digitaux & data : * **Acquisition** : Seo-Geo-Paid media (SEA, Social Ads) , m",
    "sources": [
@@ -29645,6 +29752,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -29658,8 +29767,8 @@
    "work_mode": "onsite",
    "contract": null,
    "categories": [
-    "assistant",
-    "international_business"
+    "international_business",
+    "assistant"
    ],
    "skills": [
     "excel",
@@ -29671,8 +29780,6 @@
     "assistant_role"
    ],
    "score": 20,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": null,
    "description_snippet": "**About the role** The ambition of Watches and Fine Jewelry (WFJ) in SEAA is to leap ahead to build comprehensive WFJ capabilities to drive brand and client growth, within each market. The role contributes to creating elevated client experiences, strengthening WFJ brand equity and showcasing the creativity and storytelling of WFJ across boutiques and offsite environments. The WFJ Assistant Event M",
    "sources": [
@@ -29682,6 +29789,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -39921,6 +40030,75 @@
    "posted_at_assumed": true
   },
   {
+   "id": "dd68cbc93d120435",
+   "title": "Key Account Manager AERO SEGMENT",
+   "company": "Atlas Copco Group",
+   "location": "Toulouse, O, France",
+   "city": "Toulouse",
+   "region": "west",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "crm",
+    "salesforce"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "Job Description **Your role** ------------- Your goal: become a trusted partner to our key accounts and help unlock their full potential. Across your territory, you identify opportunities, build long-term relationships and support customers with their performance, digitalization, traceability and Industry 4.0 challenges. **Your day-to-day** ------------------- * Define and roll out the commercial ",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=78f742c349ba7688"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "de952a98337721de",
+   "title": "Responsable Grands Comptes - Segment AERO (H/F)",
+   "company": "Atlas Copco Group",
+   "location": "Toulouse, O, France",
+   "city": "Toulouse",
+   "region": "west",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [
+    "crm",
+    "salesforce"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "Description de poste **Votre rôle** -------------- **Envie de prendre les commandes de comptes stratégiques dans l'Aéronautique, la Défense et le Spatial ? Rejoignez-nous pour développer des projets industriels innovants, connectés et à fort impact.** Votre objectif : devenir le partenaire de confiance de nos grands comptes et faire grandir leur potentiel. Sur votre périmètre, vous détectez les op",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=50be2b4568c507fd"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "posted_at_assumed": true
+  },
+  {
    "id": "5325692e57f2d535",
    "title": "Gestionnaire Administration des ventes H/ F",
    "company": "SEGULA Technologies",
@@ -39941,8 +40119,6 @@
     "international"
    ],
    "score": 18,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "Dans le cadre de nouveaux projets dans le secteur du véhicule industriel, vous êtes l'interface entre le commerce, la production, la logistique, la finance et les opérations, et jouez un rôle central dans la performance commerciale et la satisfaction clients. Vous assurez le pilotage opérationnel du portefeuille de commandes de véhicules neufs et accompagnez les équipes commerciales dans l'ensembl",
    "sources": [
@@ -39952,7 +40128,41 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "a588a05384d0c999",
+   "title": "Assistante / Assistant marketing vidéo français espagnol (H/F)",
+   "company": "CRAN",
+   "location": "10 - NOGENT SUR SEINE",
+   "city": "10 - Nogent Sur Seine",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "reseaux sociaux"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 18,
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T09:38:57Z",
+   "salary": null,
+   "description_snippet": "Vos missions : Réaliser tout type de vidéos (courtes, présentation produits et interview métier, image de marque) de manière autonome en français et espagnol Se filmer (vous êtes présent(e) sur les vidéos), avec au moins une vidéo par jour Etre en charge des projets, du concept à la mise en ligne des vidéos et leur promotion Imaginer, écrire, être devant la caméra avec un ou plusieurs invités, tou",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NGNC"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "e83328e7b4f8fc12",
@@ -50827,8 +51037,6 @@
     "freelance"
    ],
    "score": 16,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "1,300–1,600 EUR/monthly",
    "description_snippet": "**Mission temporaire d’une durée de 3 mois / temps non-complet 50%** *Contractuel –* *Cadre d’emplois* *: Rédacteurs / Attachés territoriaux* Sous la responsabilité de la Direction générale des services et en lien étroit avec le Maire, les élus et le Cabinet, vous garantissez la continuité des missions de la Direction de la communication dans les domaines suivants : ***Missions principales*** · As",
    "sources": [
@@ -50838,6 +51046,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -50867,8 +51077,6 @@
     "english_jd"
    ],
    "score": 16,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "**WHO WE ARE:** CloserStill Media is a global leader in organising over 80 market-leading business exhibitions across learning, healthcare, technology, and veterinary sectors in Asia, the UK, Europe, and the USA. Our portfolio includes fast-growing and award-winning events such as the Singapore Vet Show, Big Data & AI World, Cloud & AI Infrastructure, Cyber Security World, Data Centre World, eComm",
    "sources": [
@@ -50878,6 +51086,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -50901,14 +51111,48 @@
     "assistant_role"
    ],
    "score": 16,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T21:31:56Z",
    "salary": null,
    "description_snippet": "Vous souhaitez rejoindre une agence immobilière à taille humaine, en plein développement, et construire votre avenir professionnel à ses côtés ? Rejoignez ALPES INVEST ! Bien plus qu'un poste d'assistant(e) immobilier(ère), nous vous offrons une réelle opportunité d'évolution ! Selon vos aspirations et votre investissement, vous pourrez rapidement évoluer vers un poste de gestionnaire locatif ou d",
    "sources": [
     {
      "name": "France Travail",
      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9708709"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T21:31:56Z"
+  },
+  {
+   "id": "6a98ed281f005b2e",
+   "title": "ASSISTANT(E) COMMERCIAL(E)  H/F",
+   "company": "ETABLISSEMENTS ALUMINOR",
+   "location": "06 - Contes",
+   "city": "06 - Contes",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 16,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T00:02:24Z",
+   "salary": null,
+   "description_snippet": "Cette offre d'emploi est confiée à France Travail par LINDUSTRIE-RECRUTE.FR 2°/ Votre mission : Rattaché(e) directement à la Direction Commerciale et en lien avec la force de vente, vous assurerez les missions suivantes : * gérer et développer les relations avec nos clients (détaillants, grands comptes, particuliers.) * enregistrer et assurer la gestion des commandes de nos clients depuis la saisi",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/216JRPG"
     }
    ],
    "first_seen": "2026-12-14"
@@ -55298,7 +55542,7 @@
    "sources": [
     {
      "name": "France Travail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/216KXYP"
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PHGG"
     }
    ],
    "first_seen": "2026-12-10",
@@ -70520,14 +70764,50 @@
     "assistant_role"
    ],
    "score": 14,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "2,000–2,000 EUR/monthly",
    "description_snippet": "**Assistant Commercial Annecy H/F** ----------------------------------- **COMUNIC** **62, Route de la Fruitière – 74650, Annecy** ### **Détails du poste** **Salaire :** À partir du SMIC et jusqu’à 2.000€/mois selon profil et expérience **Type de poste :** Temps plein – CDI **Horaire et roulements :** Travail en journée – Du lundi au vendredi ### **Description du poste** Pour soutenir notre dévelop",
    "sources": [
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=7e3700bdeeb72700"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "77db7c0d00d2b290",
+   "title": "Measurement and Data Marketing Manager - All genders",
+   "company": "Decathlon",
+   "location": "Villeneuve-D'ascq",
+   "city": "Villeneuve-D'Ascq",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_analytics"
+   ],
+   "skills": [
+    "analyse de donnees",
+    "data visualization",
+    "sql",
+    "tableau"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "Measurement and Data Marketing Manager - All genders <p><b>Required Skills &amp; Qualifications</b><br></p> <ul><li>Experience: 10+ years of progressive experience in marketing analytics, marketing measurement strategy, digital analytics, or data-driven CRM management within a global, multi-market enterprise.</li><li>Framework Architecture: Proven experience building, deploying, and governing an e",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/decathlon/jobs/measurement-and-data-marketing-manager-all-genders_villeneuve-d-ascq"
     }
    ],
    "first_seen": "2026-12-14",
@@ -70553,8 +70833,6 @@
     "assistant_role"
    ],
    "score": 14,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T21:32:16Z",
    "salary": null,
    "description_snippet": "Assistant(e) administration des ventes Prodetec, entreprise en plein développement spécialisée dans l'inspection technique dans le domaine de l'eau, nous sommes basés à La Ciotat dans la zone Athelia 2. Nous recherchons un/une assistant(e) ADV qui sera sous la responsabilité directe du responsable de pôle. Missions : - Accueil téléphonique - Élaboration des devis et relance des devis - Préparation",
    "sources": [
@@ -70563,7 +70841,9 @@
      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9753266"
     }
    ],
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T21:32:16Z"
   },
   {
    "id": "d29fae17e5c3c7f5",
@@ -70590,8 +70870,6 @@
     "english_jd"
    ],
    "score": 14,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "5,000–7,000 SGD/monthly",
    "description_snippet": "**Location:** Toa Payoh, Singapore, with regular international travel · Type: Full-time About Xnergy Xnergy is building the energy infrastructure for the future of robotics and Physical AI. We develop high-power wireless charging solutions for autonomous mobile robots (AMRs), automated guided vehicles (AGVs), and industrial robots, enabling machines to stay operational longer without physical char",
    "sources": [
@@ -70601,6 +70879,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -70635,6 +70915,71 @@
    ],
    "first_seen": "2026-12-14",
    "posted_at_assumed": true
+  },
+  {
+   "id": "bd604bcf19f69b70",
+   "title": "Assistant(e) commercial(e) comptoir (H/F)",
+   "company": "PIERRE & VIE",
+   "location": "41 - ST DENIS SUR LOIRE",
+   "city": "41 - St Denis Sur Loire",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-12-02",
+   "posted_at": "2026-12-02T13:36:03Z",
+   "salary": "Mensuel de 1898.0 Euros",
+   "description_snippet": "Dans le cadre de son développement, Pierre et Vie, entreprise spécialisée dans la vente de pierre naturelle, recrute un(e) Assistant(e) commercial(e) (H/F) pour son showroom de Saint-Denis-sur-Loire. Vos missions : -Accueil des professionnels et des particuliers au comptoir - Conseil et accompagnement des clients dans leurs projets - Présentation des produits (pierre naturelle, carrelage, aménagem",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DLSQ"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "41470d01bc54bbba",
+   "title": "Assistant(e) Commercial(e) F/H",
+   "company": "A2MICILE EUROPE",
+   "location": "78 - Versailles",
+   "city": "Versailles",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "planning",
+    "suivi"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 14,
+   "date_posted": "2026-11-30",
+   "posted_at": "2026-11-30T16:21:55Z",
+   "salary": "Mensuel de 1900.0 Euros à 1900.0 Euros",
+   "description_snippet": "Vos missions : Nous recherchons un(e) Assistant(e) Commercial(e) pour notre agence Azaé Versailles. Vous intégrerez l'équipe en place, sous la supervision directe du/de la Responsable d'agence. Vous participerez activement au développement commercial et à l'évolution de l'agence, tout en bénéficiant de l'accompagnement et des ressources mise à disposition par le siège. Vos missions principales son",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BDYG"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "170d6d102c527694",
@@ -90849,7 +91194,7 @@
     "assistant_role"
    ],
    "score": 14,
-   "salary": "Horaire de 12.31 Euros - A négocier selon profil",
+   "salary": "Horaire de 12.51 Euros - A négocier selon profil",
    "description_snippet": "Vous assistez de manière sédentaire les commerciaux terrain dans leur démarche commerciale, vous assurez le suivi et les relations clients du devis à la facturation via notre logiciel de gestion Idéalement vous avez été amené(e) à utiliser le logiciel CHORUS pour le dépôt de facturation (entités administratives) et suivi de celles-ci.",
    "sources": [
     {
@@ -91188,6 +91533,38 @@
    "posted_at_assumed": true
   },
   {
+   "id": "d604a4dbab8b9ae0",
+   "title": "Assistant(e) Administration des Ventes (ADV)",
+   "company": "HORUS CONNECT",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [
+    "excel"
+   ],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T06:00:00Z",
+   "salary": null,
+   "description_snippet": "Assistant(e) Administration des Ventes (ADV) ### **Ce qu’on attend de vous 🧐** Vous êtes diplômé(e) d’un Bac+2 minimum (BTS Gestion PME-PMI, Assistant de Gestion, ou équivalent). Vous avez 2 à 3 ans d’expérience dans un poste similaire (ADV ou assistanat commercial). Vous maitrisez Excel, Outlook, Word et idéalement un ERP (ZOHO ou équivalent). Vous comprenez les produits techniques (caméras, câbl",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/horus-connect/jobs/assistante-administration-des-ventes-adv_roissy-en-france"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "9d17355e9a966bce",
    "title": "Assistant Commercial (H/F)",
    "company": "Noicompriamoauto.it",
@@ -91205,8 +91582,6 @@
     "assistant_role"
    ],
    "score": 12,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "**Description de l'entreprise** ------------------------------- Si tu as l'appétit des plus ambitieux, bienvenue dans notre aventure où nos promesses sont aussi grandes que nos projets ! AUTO1 Group, leader européen de l'achat et la vente de véhicules d'occasion, révolutionne le secteur depuis plus de 10 ans via ses marques Vendezvotrevoiture.fr, AUTO1.com et Autohero. En tant qu’Assistant Commerc",
    "sources": [
@@ -91216,6 +91591,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -91240,8 +91617,6 @@
     "assistant_role"
    ],
    "score": 12,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "2,300–2,800 EUR/monthly",
    "description_snippet": "Rattaché(e) au pôle Administratif et Comptable, vos missions s’articulent autour de deux axes principaux : administratif et commercial. Vous intégrez un service pivot de l’entreprise, intervenant sur les aspects administratifs, commerciaux et documentaires. Vous assurez au quotidien un support aux équipes opérationnelles ainsi qu’aux différentes fonctions supports de l’entreprise. Conditions du po",
    "sources": [
@@ -91251,6 +91626,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -91274,14 +91651,132 @@
     "english_jd"
    ],
    "score": 12,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "Quantum Machines (QM) build control systems for quantum computers. Our hardware and software are used to build and operate quantum processors around the world. As our customers scale from lab experiments to production systems, our relationships with them become long-term technical partnerships, spread across many teams and running on many timescales at once. We're looking for a Technical Customer ",
    "sources": [
     {
      "name": "Indeed",
      "url": "https://fr.indeed.com/viewjob?jk=4965e4317fbb32c2"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "ea156237ba5239c9",
+   "title": "Chargé(e) Marketing H/F – Marketing Digital & Opérationnel",
+   "company": "CMP",
+   "location": "Le Blanc-Mesnil",
+   "city": "Le Blanc-Mesnil",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 12,
+   "date_posted": "2026-12-10",
+   "posted_at": "2026-12-10T14:00:00Z",
+   "salary": null,
+   "description_snippet": "Chargé(e) Marketing H/F – Marketing Digital & Opérationnel Diplômé d'une formation de type bac +4 /+5 en Marketing/Marketing digital/Communication. Aisance sur le pack office (Excel et Powerpoint) et Canva Capacité d’analyse et de synthèses Dynamisme, réactivité et créativité Sens de l’écoute et esprit d’équipe",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/cmp-groupe/jobs/charge-marketing-h-f-marketing-digital-operationnel_le-blanc-mesnil"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "c23e4799a1bcd993",
+   "title": "Chargé Administratif - Bilingue Chinois H/F (H/F)",
+   "company": "GOFO FRANCE",
+   "location": "69 - Corbas",
+   "city": "69 - Corbas",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDD",
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international"
+   ],
+   "score": 12,
+   "date_posted": "2026-11-17",
+   "posted_at": "2026-11-17T12:54:43Z",
+   "salary": "Mensuel de 1900.0 Euros à 2300.0 Euros",
+   "description_snippet": "1.Achats et support supply chain - Gérer les achats locaux en France (consommables, équipements, matériel d'entrepôt), couvrant les sites en Île-de-France et en régions ; - Assister l'équipe achats en Chine dans la coordination des transports, le suivi des opérations de dédouanement et la communication avec les fournisseurs basés en Chine ; - Assurer la gestion administrative des contrats fourniss",
+   "sources": [
+    {
+     "name": "France Travail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/216MSYH"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "9585b3b83fd2a5bd",
+   "title": "Chargé de Marketing digital - Editeur de logiciel scientifique - F/H",
+   "company": "Forsk",
+   "location": "Blagnac",
+   "city": "Blagnac",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 12,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T17:00:00Z",
+   "salary": null,
+   "description_snippet": "Chargé de Marketing digital - Editeur de logiciel scientifique - F/H Titulaire d’un diplôme Bac+5 en marketing, vous justifiez d’une première expérience en **marketing digital** avec une approche **data-first**, idéalement dans un domaine technologique complexe en environnement B2B. Autonome et rigoureux(euse), vous avez une forte capacité d’organisation et d’analyse et êtes curieux de découvrir l",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/forsk/jobs/charge-de-marketing-digital-editeur-de-logiciel-scientifique-f-hr-de-lo_blagnac"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "f8062d0504c14951",
+   "title": "Assistant(e) Commercial (H/F)",
+   "company": "Atol les opticiens",
+   "location": "Beaune",
+   "city": "Beaune",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "assistant"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "assistant_role"
+   ],
+   "score": 12,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T22:59:59Z",
+   "salary": null,
+   "description_snippet": "Assistant(e) Commercial (H/F)",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/atol-les-opticiens/jobs/assistant-commercial-h-f_beaune_ALO_4RKK77r"
     }
    ],
    "first_seen": "2026-12-14",
@@ -91774,6 +92269,39 @@
     }
    ],
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ba0dbd93466b5622",
+   "title": "Responsable Training Expérience Client H/F",
+   "company": "SMCP",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "nps"
+   ],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 12,
+   "salary": null,
+   "description_snippet": "Paris 11/12/2026 ### **Descriptif de l'offre** ### **Description de l'entreprise** Depuis sa création à Paris en 1998, Maje a su construire son propre langage stylistique et esquisse un subtil écart entre la modernité et le décalé assumé, en misant sur de vraies pièces et des détails pointus. L'esprit Maje, c'est une silhouette résolument féminine, à la fois sobre, glamour et audacieuse. La marque",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=2914a32c7cb95bc0"
+    }
+   ],
+   "first_seen": "2026-12-12",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
+   "posted_at_assumed": true
   },
   {
    "id": "2ef48db69b93f020",
@@ -106007,14 +106535,86 @@
     "english_jd"
    ],
    "score": 10,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "4,000–8,000 SGD/monthly",
    "description_snippet": "Role Overview Acuutech is seeking a commercially driven and technically knowledgeable IT sales professional to drive new business acquisition and grow existing customer accounts across our portfolio of technology solutions and managed IT services. The ideal candidate will have experience working within a Systems Integrator (SI) or Managed Service Provider (MSP), with a good understanding of Micros",
    "sources": [
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=01835507f13da591"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "a88ebd27d654b1ae",
+   "title": "Customer Success Manager – SAAS création vidéo - (H/F) CDI",
+   "company": "2Emotion - CONTENT TO EMOTION",
+   "location": "Limonest, ARA, France",
+   "city": "Limonest",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "retention",
+    "satisfaction client"
+   ],
+   "bonus_tags": [
+    "video_content",
+    "international"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": "35,000–55,000 EUR/yearly",
+   "description_snippet": "**L'ENTREPRISE** **Chez 2Emotion, nous avons une ambition : rendre la création vidéo accessible à tous les professionnels, quelles que soient leurs compétences techniques ou créatives.** Communication interne, marketing, formation, réseaux sociaux… La vidéo est devenue incontournable dans les stratégies de communication des entreprises. Avec l'émergence de l'intelligence artificielle, elle connaît",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=bcc3876410b9502e"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "2f55eb235e82a880",
+   "title": "Manager, Sales Development",
+   "company": "Equinix",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [
+    "linkedin",
+    "outbound",
+    "pipeline",
+    "prospecting",
+    "salesforce"
+   ],
+   "bonus_tags": [
+    "english_jd"
+   ],
+   "score": 10,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "**Who are we?** Equinix is the world’s digital infrastructure company®, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. A place where bold ideas are welcomed, human connection is valued, and everyone has the opportunity to shape their future. A career at Equinix means being at the center of shaping what comes next and amplifying customer value t",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=be21d5914ee1ab42"
     }
    ],
    "first_seen": "2026-12-14",
@@ -106044,8 +106644,6 @@
     "english_jd"
    ],
    "score": 10,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,600–4,700 SGD/monthly",
    "description_snippet": "Job Description * Step into the driver’s seat of a brand’s digital presence — owning campaigns across social media, email, search engines, and web from day one * Develop a creative-meets-analytical mindset by producing content that captivates audiences while tracking exactly what drives performance * Build expertise in social media management by growing an engaged brand community across Instagram,",
    "sources": [
@@ -106055,7 +106653,69 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "f722f9c2c9289be8",
+   "title": "Responsable acquisition digitale | CDI | Paris",
+   "company": "ACE Education",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "performance_marketing"
+   ],
+   "skills": [
+    "acquisition",
+    "google ads",
+    "roi"
+   ],
+   "bonus_tags": [],
+   "score": 10,
+   "date_posted": "2026-12-04",
+   "posted_at": "2026-12-04T09:00:00Z",
+   "salary": null,
+   "description_snippet": "Responsable acquisition digitale | CDI | Paris ### Prérequis * Formation Bac+5 en marketing digital, école de commerce ou équivalent * 2 à 3 ans d'expérience en acquisition digitale ou performance marketing, chez l'annonceur ou en agence * Bonne maîtrise de Google Ads et de GA4 * Expérience des social ads (Meta au minimum) * Aisance avec les indicateurs de performance : CPL, CAC, ROI, attribution ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/ace-education/jobs/responsable-acquisition-digitale-cdi-paris_paris"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "648fb6beb91ce748",
+   "title": "CRM Manager B2B — HubSpot",
+   "company": "Slituo",
+   "location": "Levallois-Perret",
+   "city": "Levallois-Perret",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "remote",
+   "contract": "CDI",
+   "categories": [
+    "crm"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 10,
+   "date_posted": "2026-11-12",
+   "posted_at": "2026-11-12T18:00:00Z",
+   "salary": null,
+   "description_snippet": "CRM Manager B2B — HubSpot **Ton rôle** Tu es le point d'entrée de toutes les questions CRM chez nos clients. Un commercial ne retrouve pas un contact, un manager veut un nouveau rapport, la compta a besoin d'un champ, une équipe veut automatiser une relance : c'est toi qui réponds, qui ajustes, et qui fais en sorte que HubSpot reste propre, utile et utilisé par tout le monde. * Tu réponds aux dema",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/toboggan69/jobs/crm-manager-b2b-hubspot_levallois-perret_SLITU_XK6Z06a"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "21fdc11de0046109",
@@ -120381,8 +121041,6 @@
     "english_jd"
    ],
    "score": 8,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "3,000–4,000 SGD/monthly",
    "description_snippet": "**Responsibilities:** Pitch partnership ideas and benefits to new contacts. Approach businesses and potential partners for joint campaigns. Follow up on leads and partnership discussions. Arrange meetings between partners and the team. Keep lead trackers and contact lists updated. Help onboard new partners and prepare partnership documents. Support daily admin and coordination work. Work with the ",
    "sources": [
@@ -120392,6 +121050,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -120414,8 +121074,6 @@
     "english_jd"
    ],
    "score": 8,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "2,800–4,300 SGD/monthly",
    "description_snippet": "Entry Level Welcome | Hands-On Experience | Growth Opportunities Looking for a role that’s fast-paced, people-focused, and never boring? Join us as an Events Coordinator and gain real, on-the-ground experience running events and roadshows from start to finish. **What You Can Expect:** 📋 Support marketing campaign planning to increase brand awareness 🎪 Assist in brand management activities by ensur",
    "sources": [
@@ -120425,6 +121083,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -120449,8 +121109,6 @@
     "english_jd"
    ],
    "score": 8,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,000–3,500 SGD/monthly",
    "description_snippet": "**WHO WE ARE:** UKi Media & Events, a division of CloserStill Media Group, is a global leader in specialist B2B exhibitions, conferences, and publications spanning industries such as aerospace, automotive, and logistics. Based in the UK, we organize over 20 international events annually and publish 14 industry-leading magazines. We are seeking a motivated Sales Executive or Senior Sales Executive ",
    "sources": [
@@ -120460,6 +121118,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -120483,8 +121143,6 @@
     "assistant_role"
    ],
    "score": 8,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,000–4,000 SGD/monthly",
    "description_snippet": "Are you looking for a career launchpad that values your drive over your years of experience? We are a fast-growing brand solutions and marketing agency expanding our Singapore core team. We are seeking an ambitious Brand Marketing Assistant who wants to learn the business from the ground up and quickly transition into a leadership role. In this position, you won't be stuck behind a computer screen",
    "sources": [
@@ -120494,6 +121152,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -120517,8 +121177,6 @@
     "english_jd"
    ],
    "score": 8,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,300–3,800 SGD/monthly",
    "description_snippet": "Job Description Established F&B business seeking a proactive and organised Sales Operations Management Coordinator to support the company's daily business operations, coordinate sales activities and improve operational efficiency. Roles & Responsibilities * Coordinate and oversee daily sales and operational activities to ensure smooth business operations. * Monitor sales performance and prepare re",
    "sources": [
@@ -120528,6 +121186,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -120549,8 +121209,6 @@
     "english_jd"
    ],
    "score": 8,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": null,
    "description_snippet": "PIMCO is a global leader in active fixed income with deep expertise across public and private markets. We invest our clients’ capital across a range of fixed income and credit opportunities, leveraging our decades of experience navigating complex debt markets. Our flexible capital base and deep relationships with issuers have helped us become one of the world’s largest providers of traditional and",
    "sources": [
@@ -120560,7 +121218,101 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "5ed30ba93b2f61ba",
+   "title": "Responsable Acquisition",
+   "company": "Goalmap",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [
+    "hubspot",
+    "workflow"
+   ],
+   "bonus_tags": [],
+   "score": 8,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T11:00:00Z",
+   "salary": null,
+   "description_snippet": "Responsable Acquisition * Au moins 3 ans en CDI sur de l’acquisition B2B, du growth ou du marketing ops. * Maîtrise avancée de HubSpot : workflows complexes, intégrations, reporting sur mesure. * Aisance technique réelle : maîtrise avancée d'Excel / Google Sheet, API, webhooks, SQL ou scripting, outils d’enrichissement et d’automatisation. * Construction de tableaux de bord irréprochables : tu fai",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/goalmap/jobs/responsable-acquisition_paris"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "4a9f3b0f1bb68a48",
+   "title": "Consultant(e) Marketing Paiements & Banque (H/F)",
+   "company": "QUINTESS",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [
+    "go-to-market",
+    "positionnement"
+   ],
+   "bonus_tags": [],
+   "score": 8,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T16:00:00Z",
+   "salary": null,
+   "description_snippet": "Consultant(e) Marketing Paiements & Banque (H/F) **Expertise métier** * Au moins 3 ans d’expérience en banque ou dans les paiements, en entreprise ou en cabinet de conseil. * Paiements : SEPA, SCT Inst, cartes (émission et acquisition), DSP2, tokenisation, wallets. * Banque de détail : modèles de distribution, offres comptes et cartes, parcours clients. **Compétences marketing** * Marketing straté",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/quintess/jobs/consultant-marketing-paiements-banque-h-f_paris"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "dfb0770307b87443",
+   "title": "CRM Manager (BtoB & BtoC) F/H",
+   "company": "HelloAsso",
+   "location": "Bègles",
+   "city": "Begles",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "crm"
+   ],
+   "skills": [
+    "segmentation"
+   ],
+   "bonus_tags": [],
+   "score": 8,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T14:00:00Z",
+   "salary": null,
+   "description_snippet": "CRM Manager (BtoB & BtoC) F/H * Expérience de 5 ans minimum en CRM ou lifecycle marketing, idéalement auprès de cibles BtoB et BtoC. * Formation supérieure en marketing, communication ou équivalent. * Capacité à poser une vision stratégique de la relation aux utilisatrices et utilisateurs, et à la traduire en parcours concrets. * Excellent rédactionnel et sens aigu du ton : vous savez écrire juste",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/helloasso/jobs/crm-manager-btob-btoc-f-h_begles"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "692ac6ae11601e87",
@@ -121287,41 +122039,6 @@
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=83a954c612c5daa2"
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
-   "posted_at_assumed": true
-  },
-  {
-   "id": "c371a8bff30b8022",
-   "title": "Paid Search & Acquisition Manager (Self-Serve)",
-   "company": "Scaleway",
-   "location": "Paris, A8, France",
-   "city": "Paris",
-   "region": "paris",
-   "country": "FR",
-   "work_mode": "hybrid",
-   "contract": "CDI",
-   "categories": [
-    "marketing_operations",
-    "marketing_produit"
-   ],
-   "skills": [
-    "hubspot"
-   ],
-   "bonus_tags": [
-    "international",
-    "english_jd"
-   ],
-   "score": 8,
-   "salary": null,
-   "description_snippet": "**OUR STORY:** Join Scaleway and shape the sovereign cloud of tomorrow ! Since 1999, we have been designing secure, sustainable infrastructures aimed at supporting the most ambitious companies. Historically known for our dedicated servers (Dedibox), we made a strategic shift to cloud computing in 2015. Staying true to our principles of simplicity, flexibility, and technical excellence, we have bec",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=41332f25579ba0d8"
     }
    ],
    "first_seen": "2026-12-12",
@@ -130491,8 +131208,6 @@
     "english_jd"
    ],
    "score": 6,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": null,
    "description_snippet": "Company description: Sumitomo Mitsui Banking Corporation Job description: **Key responsibilities:** * Contribute to the growth of SMBC’s Transaction Banking business through the promotion of cash management solutions to Non-Japanese corporate clients across APAC. * Develop strategic account plans and execution strategies for priority clients, ensuring alignment with Corporate Bankers and Transacti",
    "sources": [
@@ -130502,6 +131217,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -130522,8 +131239,6 @@
     "english_jd"
    ],
    "score": 6,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "2,800–4,200 SGD/monthly",
    "description_snippet": "🎉 NO EXPERIENCE? NO PROBLEM! 🌟 Looking for an opportunity to develop new skills, meet new people and grow professionally? 🚀 We’re expanding our team and looking for individuals to join us as Event & Campaign Crew! **✨ What You’ll Get:** ✅ Supportive and engaging working environment ✈️ Travel and networking opportunities 🌱 Personal development, training & mentorship 📈 Career growth and progression ",
    "sources": [
@@ -130533,6 +131248,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -130559,8 +131276,6 @@
     "english_jd"
    ],
    "score": 6,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,500–5,500 SGD/monthly",
    "description_snippet": "About ThreatHunter ThreatHunter is a B2B enterprise cybercrime and business anti-fraud intelligence company with 10+ years of experience protecting leading internet, e-commerce, financial, and global brand clients against account abuse, brand impersonation, scams, and underground threats. As we expand our Singapore and APAC presence, we are hiring a bilingual B2B Software Sales Executive to drive ",
    "sources": [
@@ -130570,6 +131285,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -130595,8 +131312,6 @@
     "english_jd"
    ],
    "score": 6,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "2,900–3,300 SGD/monthly",
    "description_snippet": "AmLife Singapore | Recruitment Page Version ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ **Location:** Singapore **Employment:** Full-time **Department:** Marketing / Singapore Operations Want to build more than just social media posts? AmLife Singapore is looking for a Digital Marketing & Community Associate who enjoys social media, content, people and digital marketing — and wants to grow int",
    "sources": [
@@ -130606,6 +131321,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -130626,8 +131343,6 @@
     "english_jd"
    ],
    "score": 6,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,000–5,000 SGD/monthly",
    "description_snippet": "Entry Level Welcome | Hands-On Experience | Growth Opportunities Looking for a role that's fast-paced, people-focused, and never boring? Join us as an Events Coordinator and gain real, on-the-ground experience running events and roadshows from start to finish. What You Can Expect 🎪 Represent our clients' brands and create positive impressions at events and campaigns 📋 Support campaign activity to ",
    "sources": [
@@ -130637,6 +131352,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -130657,8 +131374,6 @@
     "english_jd"
    ],
    "score": 6,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,000–3,800 SGD/monthly",
    "description_snippet": "If you’re the friend who always takes the lead… 👀 Always the one making plans, starting conversations & getting things moving? Turn that confidence into a career in Sales, Marketing & Leadership. ✨ Face-to-face campaigns & events 💰 Uncapped performance earnings 🚀 Fast-track leadership opportunities 🌏 Overseas exposure 🔥 Training + mentorship provided No experience? We’ll train you. If you’re ambit",
    "sources": [
@@ -130668,6 +131383,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -130689,8 +131406,6 @@
     "assistant_role"
    ],
    "score": 6,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "2,800–2,800 SGD/monthly",
    "description_snippet": "**1.Administrative Support:** Manage the property agent’s calendar, schedule appointments and property viewings, prepare client packs, and handle correspondence and documents. **2.Telemarketing & Lead Generation:** Conduct outbound calls to homeowners and potential buyers, qualify leads, and schedule appointments for property consultations or viewings. **3.Marketing & Campaign Assistance:** Suppor",
    "sources": [
@@ -130700,7 +131415,126 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "c5c15d46b514e3e5",
+   "title": "Product Marketing Manager",
+   "company": "Batch",
+   "location": "Lyon",
+   "city": "Lyon",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international"
+   ],
+   "score": 6,
+   "date_posted": "2026-12-07",
+   "posted_at": "2026-12-07T10:00:00Z",
+   "salary": null,
+   "description_snippet": "Product Marketing Manager <strong>Expérience</strong></p><ul><li><p>3 à 5 ans en product marketing, idéalement en B2B SaaS ; une première expérience dans le CRM, la MarTech ou l'édition logicielle est un plus</p></li><li><p>Un track record concret de lancements produit menés de bout en bout</p></li></ul><p><strong>Compétences</strong></p><ul><li><p>Excellente plume, en français comme en anglais : ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/batch/jobs/product-marketing-manager"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "855b80ee69631717",
+   "title": "Community Manager - Assistant Chargé de Projet / Cinéma (H/F)",
+   "company": "Webedia",
+   "location": "Levallois-Perret",
+   "city": "Levallois-Perret",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "assistant"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "assistant_role"
+   ],
+   "score": 6,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T10:00:00Z",
+   "salary": null,
+   "description_snippet": "Community Manager - Assistant Chargé de Projet / Cinéma (H/F) * Bac+2 ou plus. Toute formation est acceptée. * A l’aise avec le digital et l'environnement Windows * Preneur d’initiatives, rigoureux et organisé * Convention de stage obligatoire - Durée de 5 à 6 mois. Pas de contrat pro/apprentissage/alternance possible. * Un niveau correct en anglais est un plus. **Infos utiles:** * Stage (Conventi",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/webedia/jobs/community-manager-assistant-charge-de-projet-cinema-h-f_levallois-perret"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "45f9ef09fb03613a",
+   "title": "Key Account Operations Manager H/F",
+   "company": "TRUSK",
+   "location": "St Ouen",
+   "city": "St Ouen",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T09:00:00Z",
+   "salary": null,
+   "description_snippet": "Key Account Operations Manager H/F ### **Ce poste est fait pour toi si... 🫵** * **Tu as le sens du business et du client :** Tu sais gérer un compte stratégique, comprendre ses enjeux et défendre tes idées. * **Tu as la culture du chiffre :** Un P&L ou un tableau de KPIs ne te fait pas peur, tu raisonnes ROI et optimisation. * **Tu es un leader tout-terrain :** À l'aise aussi bien en bottes de séc",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/trusk/jobs/key-account-operations-manager-h-f_st-ouen"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "174dab7032b9b384",
+   "title": "KEY ACCOUNT MANAGER H/F",
+   "company": "TRUSK",
+   "location": "St Ouen",
+   "city": "St Ouen",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 6,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T09:00:00Z",
+   "salary": null,
+   "description_snippet": "KEY ACCOUNT MANAGER H/F Nous sommes à la recherche de cette perle rare le plus rapidement possible • Avoir un excellent sens du contact et savoir t'adapter à différents types d'interlocuteur • Etre organisé et efficient . Justifier de minimum 5 ans d'expérience dans cette fonction • Etre capable d'analyser n'importe quelle situation, t'adapter, et prendre des décisions. • Bousculer les lignes par ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/trusk/jobs/key-account-manager-h-f_st-ouen_TRUSK_edOW34L"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "3239855034b66501",
@@ -130858,6 +131692,41 @@
    "posted_at_assumed": true
   },
   {
+   "id": "c371a8bff30b8022",
+   "title": "Paid Search & Acquisition Manager (Self-Serve)",
+   "company": "Scaleway",
+   "location": "Paris, A8, France",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "marketing_operations",
+    "marketing_produit"
+   ],
+   "skills": [
+    "hubspot"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 6,
+   "salary": null,
+   "description_snippet": "**OUR STORY:** Join Scaleway and shape the sovereign cloud of tomorrow ! Since 1999, we have been designing secure, sustainable infrastructures aimed at supporting the most ambitious companies. Historically known for our dedicated servers (Dedibox), we made a strategic shift to cloud computing in 2015. Staying true to our principles of simplicity, flexibility, and technical excellence, we have bec",
+   "sources": [
+    {
+     "name": "Indeed",
+     "url": "https://fr.indeed.com/viewjob?jk=41332f25579ba0d8"
+    }
+   ],
+   "first_seen": "2026-12-12",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
+   "posted_at_assumed": true
+  },
+  {
    "id": "30f80433ed6b5bb8",
    "title": "Responsable de Pôle - Marketing Produit H/F",
    "company": "L'Univers NOZ",
@@ -130884,39 +131753,6 @@
    "first_seen": "2026-12-12",
    "date_posted": "2026-12-11",
    "posted_at": "2026-12-11T22:59:59Z",
-   "posted_at_assumed": true
-  },
-  {
-   "id": "ba0dbd93466b5622",
-   "title": "Responsable Training Expérience Client H/F",
-   "company": "SMCP",
-   "location": "Paris, A8, France",
-   "city": "Paris",
-   "region": "paris",
-   "country": "FR",
-   "work_mode": "onsite",
-   "contract": "CDI",
-   "categories": [
-    "customer"
-   ],
-   "skills": [
-    "nps"
-   ],
-   "bonus_tags": [
-    "international"
-   ],
-   "score": 6,
-   "salary": null,
-   "description_snippet": "Depuis sa création à Paris en 1998, Maje a su construire son propre langage stylistique et esquisse un subtil écart entre la modernité et le décalé assumé, en misant sur de vraies pièces et des détails pointus. L'esprit Maje, c'est une silhouette résolument féminine, à la fois sobre, glamour et audacieuse. La marque poursuit avec succès son développement international et compte plus de 600 points ",
-   "sources": [
-    {
-     "name": "Indeed",
-     "url": "https://fr.indeed.com/viewjob?jk=71ab1468df7a6113"
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -145393,8 +146229,6 @@
     "english_jd"
    ],
    "score": 4,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": null,
    "description_snippet": "Meet the Team Join Cisco's Customer Success organization, where we help customers unlock the full potential of their technology investments. Working at the intersection of technology, customer experience, and business strategy, our team drives software adoption, customer value realization, and long-term growth. We partner closely with customers and multi-functional teams across Cisco to turn techn",
    "sources": [
@@ -145404,6 +146238,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -145422,8 +146258,6 @@
    "skills": [],
    "bonus_tags": [],
    "score": 4,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": null,
    "description_snippet": "Product Marketing Manager",
    "sources": [
@@ -145433,6 +146267,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -145456,8 +146292,6 @@
     "english_jd"
    ],
    "score": 4,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "2,600–3,000 SGD/monthly",
    "description_snippet": "We are looking for a Customer Success & ComplianceManager who will be responsible for ensuring excellent customer experiences,maintaining strong customer relationships, and ensuring that the company'sbusiness operations comply with applicable Singapore laws, regulations,internal policies and operating procedures. The successful candidate will act as the link betweencustomers, employees, management",
    "sources": [
@@ -145467,6 +146301,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -145492,8 +146328,6 @@
     "english_jd"
    ],
    "score": 4,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": null,
    "description_snippet": "**What we offer** At Evonik, you’re part of a global chemical company working in many sectors that go beyond chemistry. From lipids for tomorrow’s medicines, biosurfactants for green detergents, additives for plastics recycling or membranes to help drive forward the energy transition, you’ll play an essential part in helping the world’s most essential industries succeed. Our success hinges on a di",
    "sources": [
@@ -145503,7 +146337,68 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
+  },
+  {
+   "id": "d1ffa4068e3d45be",
+   "title": "Product Marketing Manager (F/H)",
+   "company": "Younited",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "hybrid",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 4,
+   "date_posted": "2026-11-30",
+   "posted_at": "2026-11-30T14:00:00Z",
+   "salary": null,
+   "description_snippet": "Product Marketing Manager (F/H) * You have **at least 5 years of experience** in B2B Product Marketing, Product Marketing or a related role. * You know how to conduct market research, analyse competition and turn customer and market insights into clear, actionable recommendations. * You are comfortable working across several products, audiences and business priorities. * You understand Sales and P",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/younited-credit/jobs/product-marketing-manager-f-h_paris"
+    }
+   ],
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "5b8d81306aca334c",
+   "title": "Chef de produits IARD F/H - Paris",
+   "company": "Groupe BPCE",
+   "location": "Paris",
+   "city": "Paris",
+   "region": "paris",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": "CDI",
+   "categories": [
+    "marketing_produit"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 4,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T16:00:00Z",
+   "salary": null,
+   "description_snippet": "Chef de produits IARD F/H - Paris <h2 style=\"text-align: justify;\"><span style=\"font-size: 14px;\">Votre profil</span></h2> <p style=\"text-align: justify;\"><span style=\"font-size: 14px;\">Vous êtes titulaire d'une formation supérieure de niveau Bac+4/5, idéalement en école de commerce. Vous appréciez les environnements transverses et savez faire avancer des projets en coordonnant des interlocuteurs ",
+   "sources": [
+    {
+     "name": "Welcome to the Jungle",
+     "url": "https://www.welcometothejungle.com/fr/companies/groupe-bpce/jobs/chef-de-produits-iard-f-h-paris_paris"
+    }
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "5e7671bcd87187b5",
@@ -162043,8 +162938,6 @@
     "english_jd"
    ],
    "score": 2,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "3,500–4,200 SGD/monthly",
    "description_snippet": "Company Overview VISION MANPOWER PTE LTD is a Singapore-based manpower agency specializing in recruitment and workforce solutions across various industries. Job Summary Drive new business growth and manage key accounts in hotels, F&B, dormitories, and schools by building relationships, securing contracts, and supporting trade marketing initiatives. Responsibilities Identify and target hotels, rest",
    "sources": [
@@ -162054,6 +162947,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
    "posted_at_assumed": true
   },
   {
@@ -162076,14 +162971,48 @@
     "english_jd"
    ],
    "score": 2,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": null,
    "description_snippet": "**Position:** Graphic Designer **Job Level:** Executive **Reporting to:** Art Director **Proposed Date:** 11 August 2025 **About Morrow Health** Morrow Health is redefining preventive healthcare by integrating precision medicine, digital tools, and lifestyle interventions in a seamless ecosystem. Our flagship centre in Singapore combines a medical clinic with a next-generation lifestyle facility, ",
    "sources": [
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=2a0a1c0b242ecc94"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "47f204bff6b1724d",
+   "title": "Customer Success Manager (Korean speaking)",
+   "company": "Asana",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "customer"
+   ],
+   "skills": [
+    "churn"
+   ],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 2,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "**Customer Success Manager (Korean speaking)** ============================================== Our Customer Success team is committed to helping customers maximize the value of Asana as both a technology platform and a holistic approach to collaboration. From high touch to scalable success, our goal is to deepen the usage of the whole work graph, resulting in delivering unmatched value with scalabi",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=d5f67800df57718f"
     }
    ],
    "first_seen": "2026-12-14",
@@ -162110,8 +163039,6 @@
     "english_jd"
    ],
    "score": 2,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,200–5,000 SGD/monthly",
    "description_snippet": "Our esteemed client in the Food Manufacturing industry is seeking a Key Account Executive **to join their dynamic team:** **Employment Type:** Permanent **Position:** Key Account Executive **Location:** Lentor (Transport provided from designated pickup locations) **Working Hours:** Monday to Friday, 8am to 5.45pm **Salary Package:** Up to $5,000 + Transport & Mobile Allowance + KPI-based Performan",
    "sources": [
@@ -162121,6 +163048,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -162178,14 +163107,72 @@
     "english_jd"
    ],
    "score": 2,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "3,500–5,500 SGD/monthly",
    "description_snippet": "Job Description & Requirements Job Responsibilities Cold calling and lead generation to source for new residential and commercial carpentry / renovation projects. Meet potential clients , understand their renovation requirements, space usage, design preferences, budget, and timeline. Prepare sales quotations and proposals for carpentry works such as kitchen cabinets, wardrobes, feature walls, TV c",
    "sources": [
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=ed138f957e6a9f09"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "3ef01f2a9885f35e",
+   "title": "Chef de projet Digital Workplace H/F",
+   "company": "HELPLINE",
+   "location": "Lyon (69)",
+   "city": "Lyon",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 2,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T22:59:59Z",
+   "salary": null,
+   "description_snippet": "",
+   "sources": [
+    {
+     "name": "Isarta",
+     "url": "https://isarta.fr/?job=77076"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "1375cc2bc27cb94e",
+   "title": "Communauté de talents - chef de projet digital - Marseille",
+   "company": "Digital Prod",
+   "location": "La Penne-sur-Huveaune (13)",
+   "city": "La Penne-Sur-Huveaune",
+   "region": "other",
+   "country": "FR",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "marketing_operations"
+   ],
+   "skills": [],
+   "bonus_tags": [],
+   "score": 2,
+   "date_posted": "2026-11-13",
+   "posted_at": "2026-11-13T22:59:59Z",
+   "salary": null,
+   "description_snippet": "",
+   "sources": [
+    {
+     "name": "Isarta",
+     "url": "https://isarta.fr/?job=77069"
     }
    ],
    "first_seen": "2026-12-14",
@@ -162312,8 +163299,6 @@
     "english_jd"
    ],
    "score": 2,
-   "date_posted": "2026-12-12",
-   "posted_at": "2026-12-12T23:59:59Z",
    "salary": null,
    "description_snippet": "**Job Description** **About Us** IFM Investors is a global asset manager, founded and owned by pension funds, with capabilities in infrastructure equity and debt, private equity, private credit, real estate and listed equities. Our purpose is to invest, protect and grow the long-term retirement savings of working people. We believe healthy returns depend on healthy economic, environmental and soci",
    "sources": [
@@ -162323,6 +163308,8 @@
     }
    ],
    "first_seen": "2026-12-13",
+   "date_posted": "2026-12-12",
+   "posted_at": "2026-12-12T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167611,14 +168598,108 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-14",
-   "posted_at": "2026-12-14T02:37:57Z",
    "salary": "2,900–4,800 SGD/monthly",
    "description_snippet": "Your ability to connect with people could become one of your most valuable career skills. At Strike Talents, we help businesses connect with customers through personalised, face-to-face marketing experiences. We are looking for individuals who enjoy conversations, understand the importance of listening and want to develop their professional confidence. Your Responsibilities Build customer trust th",
    "sources": [
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=d22329717f3da529"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T02:37:57Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "36f7f4e3305bb543",
+   "title": "Office Manager",
+   "company": "PAN & COMPANY PTE. LTD.",
+   "location": "Orchard Road, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": "6,000–8,000 SGD/monthly",
+   "description_snippet": "**Key Responsibilities:** * Oversee day-to-day office administration, facilities management, and operational workflows to ensure a productive working environment. * Manage office supplies, equipment maintenance, and vendor relationships to optimize administrative costs. * Coordinate internal communications, corporate hospitality events, and logistical arrangements for wine tastings and client meet",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=b4d19cd126eaf295"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "c8b5bc0f63c6603b",
+   "title": "Manager, Finance Operations",
+   "company": "2C2P",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "**About the Role** We are looking for a hands-on Customer Fund Manager to join our team in Singapore. This role manages daily fund operations for designated accounts, entities or business portfolios, covering bank account administration, reconciliation, liquidity monitoring and cross-border settlement. You will implement established procedures, coordinate daily team activities, resolve routine iss",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=b7b99810fb24a33c"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "3e9e8cc5b36582aa",
+   "title": "Commercial Account Manager",
+   "company": "Equinix",
+   "location": "Singapore, S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "hybrid",
+   "contract": null,
+   "categories": [
+    "account_management"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "international",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-14",
+   "posted_at": "2026-12-14T07:37:04Z",
+   "salary": null,
+   "description_snippet": "**Who are we?** Equinix is the world’s digital infrastructure company®, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. A place where bold ideas are welcomed, human connection is valued, and everyone has the opportunity to shape their future. A career at Equinix means being at the center of shaping what comes next and amplifying customer value t",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=761c09b4c3ce63b8"
     }
    ],
    "first_seen": "2026-12-14",
@@ -167642,8 +168723,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "6,500–8,500 SGD/monthly",
    "description_snippet": "Company Overview U Gateway, established in 2001, is a leading distributor in the nails, beauty, and spa industry across Asia. The company is renowned for quality service and products that enhance beauty and meet customer needs in the region. Job Summary Drive business growth by generating leads, acquiring clients, and managing relationships in the beauty and AI software sectors, focusing on the My",
    "sources": [
@@ -167653,6 +168732,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167673,8 +168754,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "3,300–4,200 SGD/monthly",
    "description_snippet": "Accounts Executive **Company:** Corrosion Proof Construction (Asia) Pte Ltd **Department:** Finance & Accounting **Employment Type:** Full-Time **Reports to:** Head of Finance Job Description Corrosion Proof Construction (Asia) Pte Ltd is seeking a responsible, meticulous and proactive Accounts Executive to join our Finance & Accounting team. The successful candidate will be responsible for handli",
    "sources": [
@@ -167684,6 +168763,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167704,8 +168785,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": null,
    "description_snippet": "At Julius Baer, we celebrate and value the individual qualities you bring, enabling you to be impactful, to be entrepreneurial, to be empowered, and to create value beyond wealth. Let’s shape the future of wealth management together. Global Products & Solutions plays a central role in shaping client-focused investment strategies, developing innovative financial products, and providing expert advis",
    "sources": [
@@ -167715,6 +168794,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167735,8 +168816,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-13",
-   "posted_at": "2026-12-13T23:59:59Z",
    "salary": "6,500–14,000 SGD/monthly",
    "description_snippet": "Business Development Manager – Singapore Job Summary Lead the development and execution of business growth strategies to achieve revenue targets. Identify new markets and clients, negotiate contracts, and collaborate across teams to expand market presence and drive business performance. Responsibilities Develop and implement business development strategies to achieve company revenue and growth tar",
    "sources": [
@@ -167746,6 +168825,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-13",
+   "posted_at": "2026-12-13T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167799,8 +168880,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-12",
-   "posted_at": "2026-12-12T23:59:59Z",
    "salary": "2,295–3,000 SGD/monthly",
    "description_snippet": "We are seeking a passionate, creative and hands-on Chef to lead the culinary operations of a Taiwanese concept bistro. The successful candidate will be responsible for preparing authentic Taiwanese dishes, maintaining consistent food quality, managing kitchen operations and ensuring operational profitability. The candidate should possess strong knowledge of Chinese/Taiwanese cuisine, culinary tech",
    "sources": [
@@ -167810,6 +168889,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-12",
+   "posted_at": "2026-12-12T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167830,8 +168911,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "4,700–5,700 SGD/monthly",
    "description_snippet": "**Job Responsibilities:** Manage and develop relationships with large corporate clients. Conduct client visits, identify financing needs, propose suitable credit structures and follow up on business opportunities and loan applications. Prepare and process new credit applications and facility renewals. Conduct borrower due diligence, analyse financial statements, cash flow, repayment capacity and i",
    "sources": [
@@ -167841,6 +168920,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167861,8 +168942,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "3,000–3,500 SGD/monthly",
    "description_snippet": "**Employment Details:** **Pay Range:** SGD 3,000 – SGD 3500 **Hiring Type:** Direct Hiring by Company (No agency fees involved) **Location:** Prime CBD location at Raffles Place ( 3-minute walk from Raffles Place MRT) **Core Responsibilities:** **Shipping & Trade Documentation:** Prepare, verify, and manage import/export shipping documents (e.g., Commercial Invoices, Packing Lists, Bills of Lading",
    "sources": [
@@ -167872,6 +168951,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167891,8 +168972,6 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "18,000–22,000 SGD/monthly",
    "description_snippet": "Don’t come for an easy career. Stay for a rewarding one. At Santos, we do work that matters and always have. When you join us, so will you. As a global energy company, we’re committed to providing reliable and affordable energy to help create a better world for everyone. To make it happen, we work as One Team and ask ourselves, “How can we?” (Even when others say, “We can’t.”) We’re proud of our h",
    "sources": [
@@ -167902,6 +168981,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
@@ -167922,14 +169003,47 @@
     "english_jd"
    ],
    "score": 0,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "8,000–10,000 SGD/monthly",
    "description_snippet": "About the role Multimax Shipping Pte. Ltd. is looking for a Chartering Manager for its MPP (multi-purpose) / project cargo and dry bulk section in Singapore. You will be a skilled salesperson and deal maker who sells physical freight, negotiates fixtures, protects the company's commercial position, and works with operations and technical teams to make each voyage efficient and profitable. The role",
    "sources": [
     {
      "name": "Indeed SG",
      "url": "https://sg.indeed.com/viewjob?jk=988ffe0db00489fe"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
+   "posted_at_assumed": true
+  },
+  {
+   "id": "0cf0916fe9753e50",
+   "title": "Sales Executive (4Pt1qv)",
+   "company": "Erast Pte Ltd",
+   "location": "S00, Singapore",
+   "city": "Singapore",
+   "region": "singapore",
+   "country": "SG",
+   "work_mode": "onsite",
+   "contract": null,
+   "categories": [
+    "business_development"
+   ],
+   "skills": [],
+   "bonus_tags": [
+    "chinese",
+    "international",
+    "english_jd"
+   ],
+   "score": 0,
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
+   "salary": "3,000–4,300 SGD/monthly",
+   "description_snippet": "**About the Roles** Join as a Sales Executive supporting the transport refrigeration system business, with responsibilities carried out islandwide and an office based in Gul Ln. This is a permanent position on a 5.5-day work schedule, from 8.30AM to 5.30PM on Mondays to Fridays and 8.30AM to 12.30PM on alternate Saturdays. The role offers an attractive **Basic + Commission + Margin Sharing** packa",
+   "sources": [
+    {
+     "name": "Indeed SG",
+     "url": "https://sg.indeed.com/viewjob?jk=63b34c9553bb286a"
     }
    ],
    "first_seen": "2026-12-14",
@@ -179929,8 +181043,6 @@
     "english_jd"
    ],
    "score": -8,
-   "date_posted": "2026-12-11",
-   "posted_at": "2026-12-11T23:59:59Z",
    "salary": "11,500–18,000 SGD/monthly",
    "description_snippet": "**Job Summary:** Responsible for the management and statutory reporting of the legal entity. Ensure that financial reporting is in line with statutory regulations and legislations. Provide both internal and external parties with meaningful, accurate and timely legal entity financial information and ensure that the books are closed in a timely manner and according to the required quality standard s",
    "sources": [
@@ -179940,6 +181052,8 @@
     }
    ],
    "first_seen": "2026-12-14",
+   "date_posted": "2026-12-11",
+   "posted_at": "2026-12-11T23:59:59Z",
    "posted_at_assumed": true
   },
   {
