@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import collections
 import logging
+import re
 import os
 import time
 
@@ -146,6 +147,13 @@ def _to_job(o: dict) -> dict:
     contrat = o.get("typeContrat") or None  # CDI / CDD / MIS(intérim)…
     if contrat == "MIS":
         contrat = "Intérim"
+    elif contrat == "CDD":
+        # typeContratLibelle 帶期間（「CDD - 3 Mois」「Contrat à durée déterminée - 15 Jour(s)」）：
+        # 整理成「CDD 3 mois」交給 enrich，據此擋掉不到 6 個月的
+        m = re.search(r"(\d+)\s*(mois|semaine|jour)", str(o.get("typeContratLibelle") or "").lower())
+        if m:
+            n, unit = int(m.group(1)), m.group(2)
+            contrat = f"CDD {n} mois" if unit == "mois" else f"CDD {n if unit == 'semaine' else max(1, round(n / 7))} semaines"
     partner = _partner(o)
     origine = o.get("origineOffre") or {}
     # APEC 的職缺標成 APEC、連到 apec.fr 的那則職缺：網站的 APEC 篩選與統計照舊適用，

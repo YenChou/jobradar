@@ -151,3 +151,36 @@ def test_senior_and_director_titles_are_excluded():
               "Assistant(e) de direction", "Chargé de marketing direct", "Account Manager", "Responsable export",
               "Chef de projet CRM"):
         assert not enrich.excluded_title(t, CFG), t
+
+
+def test_short_cdd_is_excluded():
+    from scraper.util import norm
+    short = ["CDD 3 mois", "CDD de 2 mois, renouvelable", "CDD - 3 Mois", "en CDD d'une durée de 4 mois",
+             "CDD pour 5 mois", "(EN CDD 3 MOIS) F/H", "Type de contrat : CDD. Durée : 3 mois", "CDD de 8 semaines",
+             "pour une durée de 4 mois", "3-month fixed-term contract", "contrat de 5 mois"]
+    keep = ["CDD 6 mois", "CDD de 12 mois", "CDD pour 6 mois minimum", "CDD de 3 à 6 mois", "CDD de 18 mois",
+            "Durée : à partir de 6 mois", "CDD à pourvoir dès que possible", "CDD, 2 jours de télétravail",
+            "CDD 35h, 3 ans d'expérience", "CDD de 30 semaines", "CDD de remplacement"]
+    for t in short:
+        assert enrich.short_cdd("CDD", norm(t)), t
+        assert not enrich.short_cdd("CDI", norm(t)) and not enrich.short_cdd("Intérim", norm(t)), t
+    for t in keep:
+        assert not enrich.short_cdd("CDD", norm(t)), t
+    base = {"title": "Assistant Export", "company": "X", "location": "Nantes", "source": "France Travail", "url": "u",
+            "description": "export international anglais"}
+    assert enrich.classify(base | {"contract": "CDD - 3 Mois"}, CFG) is None
+    assert enrich.classify(base | {"contract": "CDD - 6 Mois"}, CFG)["contract"] == "CDD"
+    assert enrich.classify(base | {"contract": "CDD"}, CFG)["contract"] == "CDD"
+    assert enrich.classify(base | {"contract": "CDD", "description": "export. CDD de 4 mois."}, CFG) is None
+
+
+def test_france_travail_passes_cdd_duration():
+    from scraper.sources import france_travail as ft
+    job = lambda lib: ft._to_job({"id": "1", "intitule": "Assistant Export", "typeContrat": "CDD", "typeContratLibelle": lib})
+    assert job("CDD - 3 Mois")["contract"] == "CDD 3 mois"
+    assert job("Contrat à durée déterminée - 15 Jour(s)")["contract"] == "CDD 2 semaines"
+    assert job("Contrat à durée déterminée - 12 Mois")["contract"] == "CDD 12 mois"
+    assert job(None)["contract"] == "CDD"
+    c = enrich.classify(job("CDD - 12 Mois") | {"description": "export international anglais"}, CFG)
+    assert c["contract"] == "CDD"
+    assert enrich.classify(job("CDD - 3 Mois") | {"description": "export international anglais"}, CFG) is None
