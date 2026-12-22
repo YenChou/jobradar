@@ -56,6 +56,37 @@ def residents_only(text_n: str, country: str) -> bool:
     return country == "SG" and bool(RESIDENTS_ONLY_PAT.search(text_n))
 
 
+# CDD 的期間。比對 norm() 過的文字（小寫、無重音）。
+_NUM = r"(\d{1,2})(?:\s*(?:a|-|ou|/|to)\s*(\d{1,2}))?\s*(mois|semaines?|months?|weeks?)\b"
+_LINK = r"(?:\s*(?:\(|:|-|de|d'|du|pour|sur|une|duree|d'une|minimum|min|environ|a partir de|of|for))*\s*"
+CDD_DURATION_PATS = [re.compile(p) for p in (
+    rf"\bcdd\b{_LINK}{_NUM}",                                   # CDD 3 mois／CDD de 3 mois／CDD d'une durée de 3 mois
+    rf"\bcontrat\b{_LINK}{_NUM}",                               # contrat de 3 mois
+    rf"\bduree\b(?:\s+(?:du contrat|du cdd|du poste|de la mission))?{_LINK}{_NUM}",   # durée : 3 mois
+    rf"\bfixed[- ]term(?:\s+contract)?{_LINK}{_NUM}",            # fixed-term contract of 3 months
+    r"\b(\d{1,2})()[- ](months?|weeks?)\s+(?:fixed[- ]term|contract|cdd)\b",   # 3-month contract
+)]
+MIN_CDD_MONTHS = 6
+
+
+def cdd_months(text_n: str) -> float | None:
+    """文字裡寫的 CDD 期間（月）；沒寫就回 None。寫成範圍（3 à 6 mois）的取上限。"""
+    for rx in CDD_DURATION_PATS:
+        m = rx.search(text_n)
+        if m:
+            n = max(int(x) for x in m.group(1, 2) if x)
+            return n / 4.345 if m.group(3).startswith(("sem", "week")) else float(n)
+    return None
+
+
+def short_cdd(contract: str | None, text_n: str) -> bool:
+    """明寫期間不到 6 個月的 CDD。沒寫期間的 CDD 照收（不知道就不擋）。"""
+    if contract != "CDD":
+        return False
+    months = cdd_months(text_n)
+    return months is not None and months < MIN_CDD_MONTHS
+
+
 def classify(job: dict, cfg: dict) -> dict | None:
     """回傳補完欄位的職缺；被硬性排除時回傳 None。"""
     title_n = norm(job.get("title"))
@@ -106,6 +137,9 @@ def classify(job: dict, cfg: dict) -> dict | None:
     contract = _detect_contract(clean_str(job.get("contract")), text_n, title_n)
     if not contract and any(cfg["bonus_tags"].get(k, {}).get("from_contract") == "Freelance" for k in bonus_tags):
         contract = "Freelance"   # 來源沒給合約、內文明講 mission freelance／TJM 的，合約也算 Freelance
+    # 不到 6 個月的 CDD 不收。來源的合約欄位也看（France Travail 寫成「CDD - 3 Mois」）
+    if short_cdd(contract, f"{norm(job.get('contract'))} \n {text_n}"):
+        return None
     if contract:
         score += 4
     # 合約判斷成 Freelance 的，也掛 Freelance 標籤（標籤可以跟其他篩選疊著用）

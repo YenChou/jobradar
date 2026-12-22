@@ -168,6 +168,7 @@ def history_keeps(j: dict, cfg: dict, cutoff: str, today: str) -> bool:
             and not enrich.excluded_title(j.get("title", ""), cfg,
                                           requires_chinese="chinese" in (j.get("bonus_tags") or []),
                                           country=j.get("country") or "FR")
+            and not enrich.short_cdd(j.get("contract"), norm(f"{j.get('title', '')} {j.get('description_snippet', '')}"))
             # 存下來的只有摘要前 400 字，能擋多少算多少；完整內文在抓取時由 classify 把關
             and not enrich.residents_only(norm(f"{j.get('title', '')} {j.get('description_snippet', '')}"),
                                           j.get("country") or "FR"))
